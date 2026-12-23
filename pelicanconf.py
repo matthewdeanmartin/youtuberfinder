@@ -85,7 +85,8 @@ PAGE_SAVE_AS = '{slug}/index.html'
 ARTICLE_URL = 'reviews/{slug}/'
 ARTICLE_SAVE_AS = 'reviews/{slug}/index.html'
 
-DIRECT_TEMPLATES = ['index', 'tags']
+DIRECT_TEMPLATES = ['index', 'tags', 'sitemap']
+SITEMAP_SAVE_AS = 'sitemap.xml'
 ARCHIVES_SAVE_AS = ''
 AUTHOR_SAVE_AS = ''
 AUTHORS_SAVE_AS = ''
