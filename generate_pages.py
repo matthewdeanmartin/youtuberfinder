@@ -659,7 +659,7 @@ def generate_category_page(category: str, youtubers: list[dict]) -> str:
     if collection and collection.get("url"):
         url = html.escape(collection["url"], quote=True)
         collection_block = (
-            '<aside class="topic-collection">'
+            '<aside class="topic-collection" aria-label="Starter set">'
             '<p><strong>Prefer a smaller starter set?</strong> '
             f'<a href="{url}" rel="external">Follow the {html.escape(collection["name"])} Collection on Mastodon</a>. '
             "It contains up to 25 recently active creators from this topic.</p>"
