@@ -9,11 +9,11 @@
     "quality": "npm run quality:html && npm run quality:browser && npm run quality:a11y"
   },
   "devDependencies": {
-    "doiuse": "^6.0.5",
-    "glob": "^11.0.3",
-    "html-validate": "^9.7.1",
-    "pa11y": "^9.0.1",
-    "postcss": "^8.5.6"
+    "doiuse": "^6.0.6",
+    "glob": "^11.1.0",
+    "html-validate": "^9.7.2",
+    "pa11y": "^9.1.1",
+    "postcss": "^8.5.35"
   },
   "browserslist": [
     "> 0.5%",
