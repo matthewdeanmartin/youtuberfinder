@@ -1,5 +1,7 @@
 # YouTubers on Mastodon
 
+[Product page](https://matthewdeanmartin.github.io/youtuberfinder/)
+
 A static directory of YouTube creators and channel feeds found through Mastodon profile evidence.
 
 This website makes it easier to find YouTube creators on Mastodon and distinguish creator-run
