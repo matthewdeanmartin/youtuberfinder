@@ -5,19 +5,19 @@
    flow, used by BOTH the dedicated /mastodon-follow/ tool and the
    inline "Follow" buttons on category/listing pages.
 
-   Security model (unchanged from the original tool):
+   Security model:
    • PKCE: a random code_verifier (sessionStorage, transient) is
      hashed to a code_challenge for the authorize request, protecting
      the authorization code in transit.
    • The app's client_id + client_secret are cached per-instance in
-     localStorage. Mastodon's /oauth/token requires the secret even
+     sessionStorage. Mastodon's /oauth/token requires the secret even
      with PKCE (it has no secret-less public clients); omitting it
      returns 401 invalid_client. These are app credentials, not the
-     user's password.
+     user's password. localStorage is off limits for secrets: every
+     project on this github.io origin can read it.
    • The access token lives ONLY in sessionStorage — per browser tab.
-     It survives navigation between pages in the same tab but is not
-     shared with other tabs, and is dropped when the tab closes. This
-     keeps it isolated from scripts on other same-origin pages/tabs.
+     It survives navigation. Other projects on the same origin in
+     this tab can also access it, so sign out when finished.
 
    "Connect in place" model:
    • Every page that loads this script can start the OAuth flow with
@@ -38,8 +38,8 @@
 
   function log(msg, level) { try { _log(msg, level || "info"); } catch (e) {} }
 
-  /* ── Instance (kept in memory + localStorage, no DOM dependency) ── */
-  var LS_INSTANCE_KEY = "mf-pack:lastInstance";
+  /* ── Instance (kept in memory + sessionStorage, no DOM dependency) ── */
+  var INSTANCE_KEY = "mf-pack:lastInstance";
   var _instance = "";
 
   function normalizeInstance(raw) {
@@ -47,11 +47,11 @@
   }
   function setInstance(raw) {
     _instance = normalizeInstance(raw);
-    if (_instance) localStorage.setItem(LS_INSTANCE_KEY, _instance);
+    if (_instance) sessionStorage.setItem(INSTANCE_KEY, _instance);
     return _instance;
   }
   function getInstance() {
-    if (!_instance) _instance = normalizeInstance(localStorage.getItem(LS_INSTANCE_KEY) || "");
+    if (!_instance) _instance = normalizeInstance(sessionStorage.getItem(INSTANCE_KEY) || "");
     return _instance;
   }
   function instanceBase() {
@@ -68,13 +68,22 @@
   }
 
   /* ── Storage ─────────────────────────────────────────────────── */
-  function lsAppKey(inst) { return "mf-pack:" + inst + ":app"; }
+  function appKey(inst) { return "mf-pack:" + inst + ":app"; }
+
+  // Older versions kept app credentials in localStorage. Remove them.
+  try {
+    localStorage.removeItem(INSTANCE_KEY);
+    Object.keys(localStorage).forEach(function (key) {
+      if (/^mf-pack:.+:app$/.test(key)) localStorage.removeItem(key);
+    });
+  } catch (e) { /* storage blocked; nothing to clean */ }
+
   function getApp(inst) {
-    var raw = localStorage.getItem(lsAppKey(inst));
+    var raw = sessionStorage.getItem(appKey(inst));
     return raw ? JSON.parse(raw) : null;
   }
   function setApp(inst, app) {
-    localStorage.setItem(lsAppKey(inst), JSON.stringify(app));
+    sessionStorage.setItem(appKey(inst), JSON.stringify(app));
   }
 
   function getToken() {
@@ -196,7 +205,7 @@
     var inst = getInstance();
     var expectedState = getOAuthState();
     var returnedState = url.searchParams.get("state");
-    if (expectedState && returnedState !== expectedState) {
+    if (!expectedState || returnedState !== expectedState) {
       clearVerifier(); clearOAuthState();
       throw new Error("OAuth state mismatch – possible CSRF. Aborting.");
     }
@@ -396,7 +405,7 @@
     clearVerifier();
     clearOAuthState();
     clearPendingFollow();
-    localStorage.removeItem(lsAppKey(inst));
+    sessionStorage.removeItem(appKey(inst));
     log("Session and cached app credentials cleared for " + inst + ".");
   }
 

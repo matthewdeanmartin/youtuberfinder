@@ -75,12 +75,13 @@ stubs-force:
 html:
     uv run python -m pelican content -o output -s pelicanconf.py
 
-# Copy hand-crafted static pages into output/ after Pelican runs.
+# Copy hand-crafted static pages into output/ after Pelican runs, then add the CSP.
 # HTML files have {{SITEURL}} placeholders substituted with the real base URL
 # so the page works under subdirectories (e.g. /youtuberfinder/ on GitHub Pages).
 # Usage: just copy-static "" (dev) or just copy-static "/youtuberfinder" (prod)
 copy-static siteurl="":
     uv run python scripts/copy_static.py "{{siteurl}}"
+    uv run python scripts/add_csp.py
 
 # Full build: regenerate pages into a clean output directory.
 build: generate-pages

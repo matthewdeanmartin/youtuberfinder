@@ -81,7 +81,7 @@
 
   function login() {
     // Ask which Mastodon instance to authorize against. follow-core stores it
-    // in localStorage, so a returning visitor is only prompted once.
+    // in sessionStorage so the callback uses this tab’s chosen instance.
     var current = MF.getInstance();
     var raw = window.prompt(
       "Your Mastodon server (e.g. mastodon.social):",

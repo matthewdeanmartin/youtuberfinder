@@ -65,5 +65,6 @@ quality: build quality-python quality-node
 
 copy-static:
 	$(UV) run python scripts/copy_static.py /youtuberfinder
+	$(UV) run python scripts/add_csp.py --site-dir "$(OUTPUTDIR)"
 
 .PHONY: help generate-pages stubs build html clean serve devserver publish copy-static quality-python quality-node quality

@@ -161,11 +161,13 @@ def sync_follow_tool(youtubers: list[dict]) -> None:
             "acct": _mastodon_account(creator["mastodon_url"]),
             "niche": creator.get("description") or "",
         }
-        rows.append(f"    {json.dumps(row, ensure_ascii=False)},")
+        # JSON is embedded inside a script element. Keep data out of HTML syntax.
+        encoded = json.dumps(row, ensure_ascii=False).replace("<", r"\u003c")
+        rows.append(f"    {encoded},")
     replacement = "/* DATA:START */\n  const STARTER_ACCOUNTS = [\n" + "\n".join(rows) + "\n  ];\n  /* DATA:END */"
     updated, count = re.subn(
         r"/\* DATA:START \*/.*?/\* DATA:END \*/",
-        replacement,
+        lambda _: replacement,
         text,
         flags=re.DOTALL,
     )

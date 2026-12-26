@@ -59,6 +59,11 @@ jobs:
       - name: Install Node dependencies
         run: npm ci
 
+      - name: Test OAuth storage and page policies
+        run: |
+          node --test tests/follow-storage.test.mjs
+          uv run python -X utf8 -m unittest discover -s tests -p test_csp.py
+
       - name: Generate pages from data
         run: uv run python generate_pages.py
 
@@ -72,6 +77,9 @@ jobs:
         # {{SITEURL}} placeholders in HTML are substituted with the production base
         # URL so CSS and nav links resolve correctly under the /youtuberfinder/ prefix.
         run: uv run python scripts/copy_static.py /youtuberfinder
+
+      - name: Add Content-Security-Policy
+        run: uv run python scripts/add_csp.py
 
       - name: Run Python quality gates
         run: |
