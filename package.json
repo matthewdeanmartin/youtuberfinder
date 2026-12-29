@@ -25,5 +25,8 @@
     "not kaios 3.0-3.1",
     "not and_qq 14.9",
     "not and_uc 15.5"
-  ]
+  ],
+  "allowScripts": {
+    "puppeteer@24.43.1": true
+  }
 }
