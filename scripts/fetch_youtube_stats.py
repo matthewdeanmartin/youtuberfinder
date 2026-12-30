@@ -6,7 +6,7 @@ subscriber/video/view counts from the YouTube Data API v3 and writes them onto
 each record:
 
     youtube_channel_id, subscriber_count, hidden_subscriber_count,
-    video_count, view_count, stats_fetched_at
+    video_count, view_count, stats_fetched_at, video_language
 
 The API key is read from ``YOUTUBE_API_KEY`` (loaded from a local ``.env`` if
 present). Run with ``--dry-run`` to preview without writing.
@@ -113,6 +113,13 @@ def main() -> int:
 
     updated = apply_stats(scope, stats)
     print(f"Applied stats to {updated} creators")
+
+    print("Fetching the language of recent videos…")
+    languages = youtube_stats.fetch_video_languages(channel_ids, api_key)
+    for creator in scope:
+        if creator.get("youtube_channel_id") in languages:
+            creator["video_language"] = languages[creator["youtube_channel_id"]]
+    print(f"  known for {len(languages)} channels")
 
     with_subs = sum(1 for c in scope if isinstance(c.get("subscriber_count"), int))
     print(f"  {with_subs} creators now have a subscriber_count")

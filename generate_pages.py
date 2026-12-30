@@ -109,6 +109,11 @@ def _external(url: str, content: str, css: str = "") -> str:
     return f'<a{classes} href="{_attr(url)}" target="_blank" rel="noopener noreferrer">{content}</a>'
 
 
+def _name(creator: dict) -> str:
+    """The name, tagged if the account calls itself 18+."""
+    return html.escape(creator["name"]) + (' <span class="usa-tag">18+</span>' if creator.get("adult") else "")
+
+
 def _number(value: int) -> str:
     return f'<span data-number="{value}">{value:,}</span>'
 
@@ -130,6 +135,12 @@ def _creator_page_url(creator: dict) -> str:
     GitHub Pages subpath in production, without hardcoding a base.
     """
     return f"{{filename}}creator/{_attr(creator['id'])}.md"
+
+
+def _languages(creator: dict) -> list[str]:
+    """The profile's language and the videos', which often differ: many German
+    channels have an English profile."""
+    return list(dict.fromkeys([creator.get("language") or "en", creator.get("video_language") or creator.get("language") or "en"]))
 
 
 def _natives(youtubers: list[dict]) -> list[dict]:
@@ -234,7 +245,7 @@ def _item_attributes(creator: dict) -> str:
     followers = creator.get("followers")
     subscribers = creator.get("subscriber_count")
     return (
-        f'data-item data-lang="{_attr(creator.get("language") or "en")}" '
+        f'data-item data-lang="{" ".join(_languages(creator))}" '
         f'data-name="{_attr(creator.get("name", "").casefold())}" '
         f'data-score="{popularity_score(creator):.6g}" '
         f'data-followers="{followers if isinstance(followers, int) else -1}" '
@@ -257,7 +268,7 @@ def _creator_li(creator: dict, recent_videos: list | None = None) -> str:
     return (
         f'<li class="usa-collection__item" {_item_attributes(creator)}><div class="usa-collection__body">'
         f'<h3 class="usa-collection__heading"><a class="usa-link" href="{_creator_page_url(creator)}">'
-        f"{html.escape(creator['name'])}</a></h3>"
+        f"{_name(creator)}</a></h3>"
         + (f'<p class="usa-collection__description" lang="{language}">{description}</p>' if description else "")
         + latest
         + '<ul class="usa-collection__meta">'
@@ -295,11 +306,15 @@ def _listing(body: str, *, page_size: int, sorts: bool = True) -> str:
         '<select class="usa-select" id="list-language">'
         f'<option value="" data-i18n="list.all_languages">{STRINGS["list.all_languages"]}</option></select></div>'
         f"</div>{sort_buttons}</div>"
-        '<p data-count role="status"></p>'
+        f'{SCOPE_NOTE}<p data-count role="status"></p>'
         f"{body}"
         '<nav class="usa-pagination" data-pager hidden '
         f'aria-label="{STRINGS["pager.label"]}" data-i18n-aria-label="pager.label"></nav></div>'
     )
+
+
+# Says which language the page is narrowed to (see creators.js). One per page.
+SCOPE_NOTE = '<p class="scope" data-scope role="status" hidden></p>'
 
 
 def _collection_list(items: list[str]) -> str:
@@ -308,10 +323,10 @@ def _collection_list(items: list[str]) -> str:
 
 def _bulk_follow_block(youtubers: list[dict], scope: str, heading: str = "") -> str:
     """Handles to copy or import, BATCH_SIZE at a time (see bulk-follow.js)."""
-    handles = [f"@{_acct(item)}" for item in _by_score(_natives(youtubers))]
+    handles = [(f"@{_acct(item)}", " ".join(_languages(item))) for item in _by_score(_natives(youtubers))]
     if not handles:
         return ""
-    first = handles[:BATCH_SIZE]
+    first = [handle for handle, _ in handles[:BATCH_SIZE]]
     return (
         f'<section data-bulk="{_attr(scope)}" data-handles="{_attr(json.dumps(handles))}">'
         f"{heading}{tag('lists.intro', 'p')}"
@@ -342,16 +357,21 @@ def _page(title: str, slug: str, body: str, *, key: str = "", topics: bool = Fal
 
 
 def generate_home_page(youtubers: list[dict]) -> str:
-    counts = Counter(item.get("category", "other") for item in _natives(youtubers))
+    languages: dict[str, Counter] = {slug: Counter() for slug in CATEGORY_SORTORDER}
+    totals: Counter = Counter()
+    for item in _natives(youtubers):
+        totals[item.get("category", "other")] += 1
+        languages[item.get("category", "other")].update(_languages(item))
     cards = "".join(
-        f'<li><h3><a class="usa-link" href="{{filename}}{slug}.md">{tag(f"cat.{slug}")}</a></h3>'
-        f"{tag('list.count', n=counts[slug])}</li>"
-        for slug in CATEGORY_SORTORDER
-        if counts[slug]
+        f'<li data-counts="{_attr(json.dumps(counts))}">'
+        f'<h3><a class="usa-link" href="{{filename}}{slug}.md">{tag(f"cat.{slug}")}</a></h3>'
+        f"{tag('list.count', n=totals[slug])}</li>"
+        for slug, counts in languages.items()
+        if counts
     )
     body = (
         f"{tag('home.intro', 'p', 'usa-intro', n=len(youtubers))}"
-        f"{tag('home.topics', 'h2')}<ul class=\"topic-cards\">{cards}</ul>"
+        f"{tag('home.topics', 'h2')}{SCOPE_NOTE}<ul class=\"topic-cards\">{cards}</ul>"
         f"{tag('home.follow', 'h2')}{tag('home.follow_text', 'p')}"
         '<p class="row">'
         f'<a class="usa-button" href="{{filename}}mastodon-follow.md">{tag("nav.follow")}</a>'
@@ -381,7 +401,7 @@ def generate_youtubers_page(youtubers: list[dict]) -> str:
         kind = ACCOUNT_TYPE_KEYS.get(creator.get("account_type", "native"), "type.native")
         rows.append(
             f'<tr {_item_attributes(creator)}><th scope="row"><a class="usa-link" href="{_creator_page_url(creator)}">'
-            f"{html.escape(creator['name'])}</a></th>"
+            f"{_name(creator)}</a></th>"
             f"<td>{tag(f'cat.{category}')}</td><td>{tag(kind)}</td>"
             f"<td>{_number(followers) if isinstance(followers, int) else ''}</td>"
             f"<td>{_external(creator['mastodon_url'], '@' + html.escape(_acct(creator)))}</td></tr>"
@@ -421,8 +441,8 @@ def generate_category_page(category: str, youtubers: list[dict]) -> str:
     parts.append(tag("topic.accounts", "h2"))
     parts.append(_listing(_collection_list([_creator_li(c, creator_videos(c)) for c in native]), page_size=PAGE_SIZE))
     if bridged:
-        parts.append(tag("topic.bridged", "h2"))
-        parts.append(_collection_list([_creator_li(c, creator_videos(c)) for c in _by_score(bridged)]))
+        entries = _collection_list([_creator_li(c, creator_videos(c)) for c in _by_score(bridged)])
+        parts.append(f"<section data-group>{tag('topic.bridged', 'h2')}{entries}</section>")
     parts.append(_bulk_follow_block(native, category, tag("nav.lists", "h2")))
     label = CATEGORY_LABELS[category]
     return _page(label, category, "\n".join(parts), key=f"cat.{category}", topics=True,
@@ -461,6 +481,7 @@ def generate_creator_page(creator: dict, videos: list | None = None) -> str:
     category = creator.get("category", "other")
     language = _attr(creator.get("language") or "en")
     acct = _attr(_acct(creator))
+    adult = ' · <span class="usa-tag">18+</span>' if creator.get("adult") else ""
     stats = "".join(
         f"<div>{tag(key, 'dt')}<dd>{_number(value)}</dd></div>"
         for key, value in (
@@ -475,7 +496,7 @@ def generate_creator_page(creator: dict, videos: list | None = None) -> str:
     body = "\n".join(
         part
         for part in (
-            f'<p><a class="usa-link" href="{{filename}}/pages/{category}.md">{tag(f"cat.{category}")}</a> · {tag(ACCOUNT_TYPE_KEYS.get(creator.get("account_type"), "type.native"))}</p>',
+            f'<p><a class="usa-link" href="{{filename}}/pages/{category}.md">{tag(f"cat.{category}")}</a> · {tag(ACCOUNT_TYPE_KEYS.get(creator.get("account_type"), "type.native"))}{adult}</p>',
             f'<p lang="{language}">{description}</p>' if description else "",
             f"<p>{profile} · {channel}</p>",
             f'<dl class="stats">{stats}</dl>' if stats else "",
@@ -500,19 +521,19 @@ def generate_creator_page(creator: dict, videos: list | None = None) -> str:
 def generate_bots_page(youtubers: list[dict]) -> str:
     """Collect every automated feed/bot account on one page, grouped by topic."""
     bots = [item for item in youtubers if item.get("account_type") in BOT_ACCOUNT_TYPES]
-    parts = [tag("bots.intro", "p", n=len(bots))]
+    parts = [tag("bots.intro", "p", n=len(bots)), SCOPE_NOTE]
     for category in CATEGORY_SORTORDER:
         group = [item for item in bots if item.get("category") == category]
         if group:
-            parts.append(tag(f"cat.{category}", "h2"))
-            parts.append(_collection_list([_creator_li(creator) for creator in _by_score(group)]))
+            entries = _collection_list([_creator_li(creator) for creator in _by_score(group)])
+            parts.append(f"<section data-group>{tag(f'cat.{category}', 'h2')}{entries}</section>")
     return _page(STRINGS["nav.bots"], "bots", "\n".join(parts), key="nav.bots", topics=True,
                  summary=STRINGS["bots.intro"].format(n=len(bots)))
 
 
 def generate_bulk_follow_page(youtubers: list[dict]) -> str:
     link = f'<p><a class="usa-link" href="{{filename}}mastodon-follow.md">{tag("nav.follow")}</a></p>'
-    return _page(STRINGS["nav.lists"], "bulk-follow", _bulk_follow_block(youtubers, "all") + link,
+    return _page(STRINGS["nav.lists"], "bulk-follow", SCOPE_NOTE + _bulk_follow_block(youtubers, "all") + link,
                  key="nav.lists", summary=STRINGS["lists.intro"])
 
 
@@ -524,7 +545,7 @@ def generate_follow_page(youtubers: list[dict]) -> str:
         items.append(
             f'<li class="usa-checkbox" {_item_attributes(creator)}>'
             f'<input class="usa-checkbox__input" id="pick-{index}" type="checkbox" value="{acct}" />'
-            f'<label class="usa-checkbox__label" for="pick-{index}">{html.escape(creator["name"])}'
+            f'<label class="usa-checkbox__label" for="pick-{index}">{_name(creator)}'
             f"<small>@{acct}</small></label><small class=\"state\"></small></li>"
         )
 

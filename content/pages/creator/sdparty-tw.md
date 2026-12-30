@@ -1,0 +1,19 @@
+Title: 社會民主黨
+Date: 2026-06-20
+Slug: sdparty-tw
+Summary: 社會民主黨 on YouTube and Mastodon (@sdparty_tw@mastodon.social).
+Topics: yes
+save_as: creator/sdparty-tw/index.html
+url: creator/sdparty-tw/
+status: hidden
+Category_Slug: news-society
+
+<div>
+<p><a class="usa-link" href="{filename}/pages/news-society.md"><span data-i18n="cat.news-society">News, Politics &amp; Society</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="zh">Taiwan Social Democracy Party 台灣社會民主黨😽🌹😻 Politics for a better life! 政治，是為了更好的生活！</p>
+<p><a href="https://mastodon.social/@sdparty_tw" target="_blank" rel="noopener noreferrer">@sdparty_tw@mastodon.social</a> · <a href="https://www.youtube.com/channel/UCICZqWqYDD4zfwQ9_7Kw-2g" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="435">435</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="109">109</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="sdparty_tw@mastodon.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="83duwL1s29A" data-video-title="《拉鋸地圖》給你更直觀的選區呈現"><img src="https://i.ytimg.com/vi/83duwL1s29A/mqdefault.jpg" alt="《拉鋸地圖》給你更直觀的選區呈現" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/83duwL1s29A" target="_blank" rel="noopener noreferrer">《拉鋸地圖》給你更直觀的選區呈現</a><time datetime="2026-11-17">2026-11-17</time></li><li><button type="button" data-video-id="IAuogWc5iqk" data-video-title="2026-0210-苗博雅聲援黎智英判決案宣講"><img src="https://i.ytimg.com/vi/IAuogWc5iqk/mqdefault.jpg" alt="2026-0210-苗博雅聲援黎智英判決案宣講" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=IAuogWc5iqk" target="_blank" rel="noopener noreferrer">2026-0210-苗博雅聲援黎智英判決案宣講</a><time datetime="2026-02-13">2026-02-13</time></li><li><button type="button" data-video-id="WpbYwdyeHIE" data-video-title="用議題做表演 用表演做議題 芳宇的劇場實踐之路｜劉芳宇｜【社會民主六條通】EP008"><img src="https://i.ytimg.com/vi/WpbYwdyeHIE/mqdefault.jpg" alt="用議題做表演 用表演做議題 芳宇的劇場實踐之路｜劉芳宇｜【社會民主六條通】EP008" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=WpbYwdyeHIE" target="_blank" rel="noopener noreferrer">用議題做表演 用表演做議題 芳宇的劇場實踐之路｜劉芳宇｜【社會民主六條通】EP008</a><time datetime="2026-02-04">2026-02-04</time></li><li><button type="button" data-video-id="1nsIdUfaCe4" data-video-title="聽到「我考考你」就想翻白眼？拆解常見的男性說教！｜劉芳宇、徐雍｜【社會民主六條通】EP006"><img src="https://i.ytimg.com/vi/1nsIdUfaCe4/mqdefault.jpg" alt="聽到「我考考你」就想翻白眼？拆解常見的男性說教！｜劉芳宇、徐雍｜【社會民主六條通】EP006" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=1nsIdUfaCe4" target="_blank" rel="noopener noreferrer">聽到「我考考你」就想翻白眼？拆解常見的男性說教！｜劉芳宇、徐雍｜【社會民主六條通】EP006</a><time datetime="2026-01-03">2026-01-03</time></li><li><button type="button" data-video-id="i8lZA07L_Ts" data-video-title="2025-1126-苗博雅-討論烏克蘭戰爭樣貌(字幕)"><img src="https://i.ytimg.com/vi/i8lZA07L_Ts/mqdefault.jpg" alt="2025-1126-苗博雅-討論烏克蘭戰爭樣貌(字幕)" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=i8lZA07L_Ts" target="_blank" rel="noopener noreferrer">2025-1126-苗博雅-討論烏克蘭戰爭樣貌(字幕)</a><time datetime="2025-12-10">2025-12-10</time></li></ul>
+<section data-creator-live="sdparty_tw@mastodon.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

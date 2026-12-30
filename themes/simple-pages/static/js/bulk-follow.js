@@ -6,10 +6,19 @@
   var section = document.querySelector("[data-bulk]");
   if (!section) return;
 
-  var handles = JSON.parse(section.dataset.handles);
+  var entries = JSON.parse(section.dataset.handles); // [address, language]
+  var handles;
   var text = section.querySelector("textarea");
   var copy = section.querySelector("[data-copy]");
   var start = 0;
+
+  function choose() {
+    handles = entries
+      .filter(function (entry) { return Creators.allows(entry[1]); })
+      .map(function (entry) { return entry[0]; });
+    start = 0;
+    show();
+  }
 
   function batch() { return handles.slice(start, start + BATCH); }
 
@@ -19,6 +28,7 @@
       from: start + 1, to: start + batch().length, total: handles.length,
     });
     I18n.set(copy, "lists.copy", "Copy addresses");
+    next.hidden = handles.length <= BATCH;
   }
 
   copy.addEventListener("click", async function () {
@@ -42,11 +52,12 @@
   });
 
   var next = section.querySelector("[data-next]");
-  next.hidden = handles.length <= BATCH;
   next.addEventListener("click", function () {
     start = start + BATCH < handles.length ? start + BATCH : 0;
     show();
   });
 
+  document.addEventListener("creatorschange", choose);
   section.querySelector("[data-buttons]").hidden = false;
+  choose();
 })();

@@ -1,0 +1,19 @@
+Title: HateAid
+Date: 2026-06-20
+Slug: hateaid
+Summary: HateAid on YouTube and Mastodon (@hateaid@troet.cafe).
+Topics: yes
+save_as: creator/hateaid/index.html
+url: creator/hateaid/
+status: hidden
+Category_Slug: news-society
+
+<div>
+<p><a class="usa-link" href="{filename}/pages/news-society.md"><span data-i18n="cat.news-society">News, Politics &amp; Society</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="de">Denn Menschenrecht gilt auch digital. Wir engagieren uns für Betroffene von Online-Hass und die Demokratie im Netz.</p>
+<p><a href="https://troet.cafe/@hateaid" target="_blank" rel="noopener noreferrer">@hateaid@troet.cafe</a> · <a href="https://www.youtube.com/channel/UCvs1sSbuKrkxMIsrUkpbQSQ" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="988">988</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="6465">6,465</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="hateaid@troet.cafe" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="8BUftJMlGe4" data-video-title="Wir müssen Trump einen Schritt voraus sein"><img src="https://i.ytimg.com/vi/8BUftJMlGe4/mqdefault.jpg" alt="Wir müssen Trump einen Schritt voraus sein" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/8BUftJMlGe4" target="_blank" rel="noopener noreferrer">Wir müssen Trump einen Schritt voraus sein</a><time datetime="2026-12-21">2026-12-21</time></li><li><button type="button" data-video-id="JVm4G6QbRBw" data-video-title="2025 Recap Time!"><img src="https://i.ytimg.com/vi/JVm4G6QbRBw/mqdefault.jpg" alt="2025 Recap Time!" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=JVm4G6QbRBw" target="_blank" rel="noopener noreferrer">2025 Recap Time!</a><time datetime="2026-12-15">2026-12-15</time></li><li><button type="button" data-video-id="vuRyB-nPbgc" data-video-title="Warum das Internet dich als Angel braucht!"><img src="https://i.ytimg.com/vi/vuRyB-nPbgc/mqdefault.jpg" alt="Warum das Internet dich als Angel braucht!" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/vuRyB-nPbgc" target="_blank" rel="noopener noreferrer">Warum das Internet dich als Angel braucht!</a><time datetime="2026-12-15">2026-12-15</time></li><li><button type="button" data-video-id="xTVXUD-IaIU" data-video-title="Warum das Internet dich als Angel braucht!"><img src="https://i.ytimg.com/vi/xTVXUD-IaIU/mqdefault.jpg" alt="Warum das Internet dich als Angel braucht!" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=xTVXUD-IaIU" target="_blank" rel="noopener noreferrer">Warum das Internet dich als Angel braucht!</a><time datetime="2026-12-14">2026-12-14</time></li><li><button type="button" data-video-id="0hmrrAhUyXI" data-video-title="2025 Recap Time!"><img src="https://i.ytimg.com/vi/0hmrrAhUyXI/mqdefault.jpg" alt="2025 Recap Time!" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/0hmrrAhUyXI" target="_blank" rel="noopener noreferrer">2025 Recap Time!</a><time datetime="2026-12-09">2026-12-09</time></li></ul>
+<section data-creator-live="hateaid@troet.cafe"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

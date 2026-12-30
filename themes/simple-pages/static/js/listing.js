@@ -34,7 +34,7 @@
   function filter() {
     var query = plain(search.value.trim());
     matches = items.filter(function (item) {
-      return names.get(item).includes(query) && (!language.value || item.dataset.lang === language.value);
+      return names.get(item).includes(query) && Creators.allows(item.dataset.lang);
     });
     page = 1;
     show();
@@ -121,19 +121,21 @@
 
   /* The creators' languages, named in the site's language. */
   function drawLanguages() {
-    var chosen = language.value;
     var names = new Intl.DisplayNames([I18n.language], { type: "language" });
     var tally = {};
-    items.forEach(function (item) { tally[item.dataset.lang] = (tally[item.dataset.lang] || 0) + 1; });
+    items.forEach(function (item) {
+      item.dataset.lang.split(" ").forEach(function (tag) { tally[tag] = (tally[tag] || 0) + 1; });
+    });
     var options = Object.keys(tally)
       .map(function (tag) { return new Option(names.of(tag) + " (" + tally[tag].toLocaleString(I18n.language) + ")", tag); })
       .sort(function (a, b) { return a.text.localeCompare(b.text, I18n.language); });
     language.replaceChildren.apply(language, [language.options[0]].concat(options));
-    language.value = chosen;
+    language.value = Creators.language();
   }
 
   search.addEventListener("input", filter);
-  language.addEventListener("change", filter);
+  language.addEventListener("change", function () { Creators.set(language.value); });
+  document.addEventListener("creatorschange", function () { language.value = Creators.language(); filter(); });
   sorts.forEach(function (button) {
     button.addEventListener("click", function () { sort(button.dataset.sort); });
   });

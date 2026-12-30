@@ -30,7 +30,7 @@ class VideoTests(unittest.TestCase):
 
 class PeerTubeTests(unittest.TestCase):
     def test_lemmy_community_is_not_a_channel(self) -> None:
-        self.assertIsNone(canonical_peertube_url("https://beehaw.org/c/space"))
+        self.assertIsNone(canonical_peertube_url("https://lemmy.example.org/c/space"))
 
 
 class LanguageTests(unittest.TestCase):
@@ -42,9 +42,12 @@ class RemovalTests(unittest.TestCase):
     def test_removed_account_is_dropped_and_remembered(self) -> None:
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "removed.json"
+            overrides = Path(folder) / "overrides.json"
+            overrides.write_text('{"a@example.org": {}, "b@example.org": {}}', encoding="utf-8")
             creators = [{"id": "a", "mastodon_acct": "a@example.org"}, {"id": "b", "mastodon_acct": "b@example.org"}]
             with (
                 mock.patch.object(removals, "REMOVED_PATH", path),
+                mock.patch.object(removals, "OVERRIDES_PATH", overrides),
                 mock.patch.object(removals, "CREATOR_PAGES", Path(folder)),
                 mock.patch.object(youtuber_store, "load", return_value=creators),
                 mock.patch.object(youtuber_store, "save") as save,
@@ -52,10 +55,34 @@ class RemovalTests(unittest.TestCase):
                 self.assertEqual(removals.remove("@A@example.org"), 1)
                 save.assert_called_once_with([creators[1]])
                 self.assertTrue(removals.is_removed("a@example.org", removals.load()))
+            self.assertEqual(json.loads(overrides.read_text(encoding="utf-8")), {"b@example.org": {}})
             self.assertNotIn("example", path.read_text(encoding="utf-8"))
 
 
+class DecisionTests(unittest.TestCase):
+    def test_reasons_are_kept_out_of_git(self) -> None:
+        ignored = (ROOT / ".gitignore").read_text(encoding="utf-8").splitlines()
+        self.assertIn("/data/decisions.local.json", ignored)
+        self.assertIn("/data/reviews/", ignored)
+        self.assertEqual(removals.DECISIONS_PATH, ROOT / "data" / "decisions.local.json")
+
+
+class PageIdTests(unittest.TestCase):
+    def test_names_in_other_scripts_use_the_username(self) -> None:
+        self.assertEqual(publish_candidates.page_id("ゴールドバイン", "GOLDVINE@misskey.io"), "goldvine")
+        self.assertEqual(publish_candidates.page_id("ポケモンYouTubeチャンネル", "youtube_PokemonCoJp@x.org"), "pokemoncojp")
+        self.assertEqual(publish_candidates.page_id("Tabea Rößner 🌻", "TabeaRoessner@x.org"), "tabea-rossner")
+
+
 class PublishGuardTests(unittest.TestCase):
+    def test_add_only_keeps_current_entries_as_they_are(self) -> None:
+        def entry(acct: str, followers: int) -> dict:
+            return {"mastodon_acct": acct, "name": acct, "category": "music", "account_type": "native", "followers": followers}
+
+        current = [entry("a@x.org", 5), entry("b@x.org", 5)]
+        merged = publish_candidates.add_new(current, [entry("A@x.org", 1), entry("c@x.org", 1)])
+        self.assertEqual([(i["mastodon_acct"], i["followers"]) for i in merged], [("a@x.org", 5), ("b@x.org", 5), ("c@x.org", 1)])
+
     def test_empty_database_does_not_wipe_the_catalog(self) -> None:
         with (
             mock.patch.object(publish_candidates, "build_catalog", return_value=[]),

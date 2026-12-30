@@ -136,7 +136,7 @@ Superset of the rubric output plus the enrichment fields the user asked for:
   list). For excluded/errored creators they are `null` / `[]`.
 - `category` must be one of the project taxonomy slugs:
   `technology, gaming, science-education, music, art-making, news-society,
-  culture-entertainment, lifestyle-hobbies, other`.
+  culture-entertainment, lifestyle-hobbies, institutions, other`.
 - `subcategory` is a free-text short label (model's own words, ≤40 chars).
 - `error` is `null` on success, else a short string (validation/HTTP). When
   `error` is set, the decision fields are best-effort/empty and the record is

@@ -18,6 +18,10 @@ CATEGORY_LABELS = {
     "news-society": "News, Politics & Society",
     "culture-entertainment": "Culture & Entertainment",
     "lifestyle-hobbies": "Lifestyle, Travel & Hobbies",
+    # Governments, universities, research bodies, libraries, museums, foundations.
+    # Chosen by a person or the reviewer: keywords cannot tell a university from
+    # a professor who names one.
+    "institutions": "Institutions",
     "other": "Other",
 }
 

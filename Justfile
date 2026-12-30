@@ -53,13 +53,13 @@ categorize-mastodon:
     uv run python -m pipeline.discover_mastodon classify
 
 # Publish the categorized candidate catalog to data/youtubers.json.
-publish-candidates:
-    uv run python -m pipeline.publish_candidates
+publish-candidates *args:
+    uv run python -m pipeline.publish_candidates {{args}}
 
-# Remove someone who asked to be removed, and never list them again.
-# Usage: just forget user@server
-forget acct:
-    uv run python -m pipeline.removals {{acct}}
+# Remove an account, and never list it again.
+# Usage: just forget user@server "reason" (the reason stays on this machine)
+forget acct reason="":
+    uv run python -m pipeline.removals {{acct}} --reason="{{reason}}"
 
 # Preview or apply the monthly Mastodon Collection reconciliation.
 # Dry-run is the default; pass --apply only when live changes are intended.

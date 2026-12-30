@@ -6,10 +6,10 @@ Topics: yes
 save_as: creator/dataplant/index.html
 url: creator/dataplant/
 status: hidden
-Category_Slug: science-education
+Category_Slug: institutions
 
 <div>
-<p><a class="usa-link" href="{filename}/pages/science-education.md"><span data-i18n="cat.science-education">Science &amp; Education</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p><a class="usa-link" href="{filename}/pages/institutions.md"><span data-i18n="cat.institutions">Institutions</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
 <p lang="en">Services and infrastructures to support # FAIRData science and good data management practices within the plant basic research community. # NFDI .</p>
 <p><a href="https://nfdi.social/@nfdi4plants" target="_blank" rel="noopener noreferrer">@nfdi4plants@nfdi.social</a> · <a href="https://www.youtube.com/channel/UCrTBwQWOa0-aWYkwoY104Wg" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
 <dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="28">28</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="123">123</span></dd></div></dl>

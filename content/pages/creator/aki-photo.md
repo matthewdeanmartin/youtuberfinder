@@ -1,0 +1,19 @@
+Title: あき / 写真で癒すYouTuber
+Date: 2026-06-20
+Slug: aki-photo
+Summary: あき / 写真で癒すYouTuber on YouTube and Mastodon (@aki_photo@misskey.io).
+Topics: yes
+save_as: creator/aki-photo/index.html
+url: creator/aki-photo/
+status: hidden
+Category_Slug: art-making
+
+<div>
+<p><a class="usa-link" href="{filename}/pages/art-making.md"><span data-i18n="cat.art-making">Art, Design &amp; Making</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="ja">写真好きでオタクで理系（工学系）なお仕事してる私です✨ カメラとか理系分野とか好きな方は絡みましょー ‼️ YouTubeもやってたり...よかったら見てね 💖</p>
+<p><a href="https://misskey.io/@aki_photo" target="_blank" rel="noopener noreferrer">@aki_photo@misskey.io</a> · <a href="https://www.youtube.com/@aki_photo" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="2540">2,540</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="32">32</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="aki_photo@misskey.io" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="BRu5Qv5Qvac" data-video-title="【歴史】あまり見ない(？)マクロレンズがとても使いやすい"><img src="https://i.ytimg.com/vi/BRu5Qv5Qvac/mqdefault.jpg" alt="【歴史】あまり見ない(？)マクロレンズがとても使いやすい" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=BRu5Qv5Qvac" target="_blank" rel="noopener noreferrer">【歴史】あまり見ない(？)マクロレンズがとても使いやすい</a><time datetime="2026-12-25">2026-12-25</time></li><li><button type="button" data-video-id="KhDDIEhABnA" data-video-title="【科学】SpaceXの巨大ロケットStarshipのブースター、地上への帰還とキャッチを比較してみた"><img src="https://i.ytimg.com/vi/KhDDIEhABnA/mqdefault.jpg" alt="【科学】SpaceXの巨大ロケットStarshipのブースター、地上への帰還とキャッチを比較してみた" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/KhDDIEhABnA" target="_blank" rel="noopener noreferrer">【科学】SpaceXの巨大ロケットStarshipのブースター、地上への帰還とキャッチを比較してみた</a><time datetime="2026-12-22">2026-12-22</time></li><li><button type="button" data-video-id="lEz9jebFmM4" data-video-title="【レトロ】珍しい超望遠レンズを持って、光の足りない動物園で撮影すると…？"><img src="https://i.ytimg.com/vi/lEz9jebFmM4/mqdefault.jpg" alt="【レトロ】珍しい超望遠レンズを持って、光の足りない動物園で撮影すると…？" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=lEz9jebFmM4" target="_blank" rel="noopener noreferrer">【レトロ】珍しい超望遠レンズを持って、光の足りない動物園で撮影すると…？</a><time datetime="2026-12-20">2026-12-20</time></li><li><button type="button" data-video-id="L2UEONHGBQg" data-video-title="ロケットの打ち上げ、比較してみた！"><img src="https://i.ytimg.com/vi/L2UEONHGBQg/mqdefault.jpg" alt="ロケットの打ち上げ、比較してみた！" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/L2UEONHGBQg" target="_blank" rel="noopener noreferrer">ロケットの打ち上げ、比較してみた！</a><time datetime="2026-12-20">2026-12-20</time></li><li><button type="button" data-video-id="ynytrTp2JUE" data-video-title="【技術】こんごう型護衛艦の代わりが建造されないと… #shorts"><img src="https://i.ytimg.com/vi/ynytrTp2JUE/mqdefault.jpg" alt="【技術】こんごう型護衛艦の代わりが建造されないと… #shorts" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/ynytrTp2JUE" target="_blank" rel="noopener noreferrer">【技術】こんごう型護衛艦の代わりが建造されないと… #shorts</a><time datetime="2026-12-16">2026-12-16</time></li></ul>
+<section data-creator-live="aki_photo@misskey.io"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

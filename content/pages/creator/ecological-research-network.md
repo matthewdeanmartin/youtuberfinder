@@ -6,10 +6,10 @@ Topics: yes
 save_as: creator/ecological-research-network/index.html
 url: creator/ecological-research-network/
 status: hidden
-Category_Slug: science-education
+Category_Slug: institutions
 
 <div>
-<p><a class="usa-link" href="{filename}/pages/science-education.md"><span data-i18n="cat.science-education">Science &amp; Education</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p><a class="usa-link" href="{filename}/pages/institutions.md"><span data-i18n="cat.institutions">Institutions</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
 <p lang="de">Transdisziplinäre # Nachhaltigkeitsforschung im Netzwerk: @ wupperinst | @ oekoinstitut | Ecologic Institut | ifeu | @ ioew | @ isoewikom | IZT | @ ufu</p>
 <p><a href="https://mastodon.social/@Ecornet" target="_blank" rel="noopener noreferrer">@Ecornet@mastodon.social</a> · <a href="https://www.youtube.com/channel/UCNZgoxZTMUMFQJm1Pf0mwQA" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
 <dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="15">15</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="241">241</span></dd></div></dl>

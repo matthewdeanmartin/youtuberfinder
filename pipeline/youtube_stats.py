@@ -17,13 +17,17 @@ page and caches the result on disk.
 """
 from __future__ import annotations
 
+from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 
 import requests
 
 from . import youtube_feed
+from .language import video_language
 
-API_URL = "https://www.googleapis.com/youtube/v3/channels"
+API_ROOT = "https://www.googleapis.com/youtube/v3"
+API_URL = f"{API_ROOT}/channels"
 
 # Hard API limit: at most 50 ids per channels.list call.
 MAX_IDS_PER_REQUEST = 50
@@ -82,6 +86,33 @@ def fetch_stats(channel_ids: list[str], api_key: str, *, timeout: float = 30.0) 
                 view_count=_to_int(stats.get("viewCount")),
             )
     return out
+
+
+def fetch_video_languages(channel_ids: list[str], api_key: str, *, timeout: float = 30.0) -> dict[str, str]:
+    """The main language of each channel's last ten uploads, where it is known.
+
+    Costs one quota unit per channel, out of 10,000 a day.
+    """
+    def uploads(channel_id: str) -> tuple[str, list[str]]:
+        params = {"part": "contentDetails", "playlistId": f"UU{channel_id[2:]}", "maxResults": 10, "key": api_key}
+        response = requests.get(f"{API_ROOT}/playlistItems", params=params, timeout=timeout)
+        if response.status_code == 404:  # no uploads
+            return channel_id, []
+        response.raise_for_status()
+        return channel_id, [item["contentDetails"]["videoId"] for item in response.json().get("items", [])]
+
+    with ThreadPoolExecutor(8) as pool:
+        owner = {video: channel for channel, videos in pool.map(uploads, dict.fromkeys(channel_ids)) for video in videos}
+    found: dict[str, list[tuple[str, str]]] = defaultdict(list)
+    for batch in _chunked(list(owner), MAX_IDS_PER_REQUEST):
+        params = {"part": "snippet", "id": ",".join(batch), "key": api_key}
+        response = requests.get(f"{API_ROOT}/videos", params=params, timeout=timeout)
+        response.raise_for_status()
+        for item in response.json().get("items", []):
+            snippet = item["snippet"]
+            found[owner[item["id"]]].append((snippet.get("defaultAudioLanguage") or "", snippet.get("title") or ""))
+    languages = {channel: video_language(videos) for channel, videos in found.items()}
+    return {channel: tag for channel, tag in languages.items() if tag}
 
 
 def resolve_channel_id(youtube_url: str) -> str | None:

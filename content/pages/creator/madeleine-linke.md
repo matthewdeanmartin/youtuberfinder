@@ -12,7 +12,7 @@ Category_Slug: news-society
 <p><a class="usa-link" href="{filename}/pages/news-society.md"><span data-i18n="cat.news-society">News, Politics &amp; Society</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
 <p lang="de">Landesvorsitzende Bündnis 90/Die Grünen Sachsen-Anhalt &amp; Fraktionsvorsitzende Grüne/future! Magdeburg</p>
 <p><a href="https://mastodon.social/@LinkeMadeleine" target="_blank" rel="noopener noreferrer">@LinkeMadeleine@mastodon.social</a> · <a href="https://www.youtube.com/channel/UCZQsHS3keWq6T8GtsUfPmOg" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
-<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="56">56</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="59">59</span></dd></div></dl>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="69">69</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="59">59</span></dd></div></dl>
 <p class="follow-line"><button type="button" class="usa-button" data-follow="LinkeMadeleine@mastodon.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
 <h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="d_gfDPkxVTE" data-video-title="Energiewende passiert nicht von allein. Sie braucht Menschen, die sie möglich machen. 💚
 

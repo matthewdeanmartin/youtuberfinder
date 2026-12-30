@@ -1,0 +1,19 @@
+Title: Vous avez le droit
+Date: 2026-06-20
+Slug: vous-avez-le-droit
+Summary: Vous avez le droit on YouTube and Mastodon (@vousavezledroit@mamot.fr).
+Topics: yes
+save_as: creator/vous-avez-le-droit/index.html
+url: creator/vous-avez-le-droit/
+status: hidden
+Category_Slug: news-society
+
+<div>
+<p><a class="usa-link" href="{filename}/pages/news-society.md"><span data-i18n="cat.news-society">News, Politics &amp; Society</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="fr">Le droit est un truc beaucoup trop sérieux pour le laisser aux juristes...</p>
+<p><a href="https://mamot.fr/@vousavezledroit" target="_blank" rel="noopener noreferrer">@vousavezledroit@mamot.fr</a> · <a href="https://www.youtube.com/channel/UCynBu7PDfJsCXeCSqT1QUQw" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="347000">347,000</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="1838">1,838</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="vousavezledroit@mamot.fr" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="0HTPCFsDUZQ" data-video-title="Puni pour avoir refusé un mariage ?"><img src="https://i.ytimg.com/vi/0HTPCFsDUZQ/mqdefault.jpg" alt="Puni pour avoir refusé un mariage ?" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/0HTPCFsDUZQ" target="_blank" rel="noopener noreferrer">Puni pour avoir refusé un mariage ?</a><time datetime="2026-12-20">2026-12-20</time></li><li><button type="button" data-video-id="E8_vAVEWwN8" data-video-title="La police a plus de droits ?"><img src="https://i.ytimg.com/vi/E8_vAVEWwN8/mqdefault.jpg" alt="La police a plus de droits ?" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/E8_vAVEWwN8" target="_blank" rel="noopener noreferrer">La police a plus de droits ?</a><time datetime="2026-12-16">2026-12-16</time></li><li><button type="button" data-video-id="VjZyi5NIZQE" data-video-title="Un MAIRE peut faire ça ?"><img src="https://i.ytimg.com/vi/VjZyi5NIZQE/mqdefault.jpg" alt="Un MAIRE peut faire ça ?" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=VjZyi5NIZQE" target="_blank" rel="noopener noreferrer">Un MAIRE peut faire ça ?</a><time datetime="2026-12-15">2026-12-15</time></li><li><button type="button" data-video-id="u9KOFPkPcL0" data-video-title="Qui surveille la police ?"><img src="https://i.ytimg.com/vi/u9KOFPkPcL0/mqdefault.jpg" alt="Qui surveille la police ?" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/u9KOFPkPcL0" target="_blank" rel="noopener noreferrer">Qui surveille la police ?</a><time datetime="2026-12-14">2026-12-14</time></li><li><button type="button" data-video-id="l6KoGiBrFxs" data-video-title="Vincent Bolloré baffé ?"><img src="https://i.ytimg.com/vi/l6KoGiBrFxs/mqdefault.jpg" alt="Vincent Bolloré baffé ?" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/l6KoGiBrFxs" target="_blank" rel="noopener noreferrer">Vincent Bolloré baffé ?</a><time datetime="2026-12-10">2026-12-10</time></li></ul>
+<section data-creator-live="vousavezledroit@mamot.fr"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

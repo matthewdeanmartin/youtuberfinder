@@ -60,6 +60,9 @@ def _script_language(text: str) -> str | None:
     # A few decorative glyphs in an English bio do not count.
     if counts.total() < 4 or counts.total() <= 0.15 * len(letters):
         return None
+    # Persian uses the Arabic script with letters of its own.
+    if counts.most_common(1)[0][0] == "ar" and any(char in "پچژگکی" for char in letters):
+        return "fa"
     # Japanese mixes kanji with kana; Chinese has no kana at all.
     return "ja" if counts["ja"] else counts.most_common(1)[0][0]
 
@@ -71,6 +74,29 @@ def _stopword_language(text: str) -> str | None:
     english = hits.pop("en")
     best = max(hits, key=lambda language: hits[language])
     return best if hits[best] >= STOPWORD_THRESHOLD and hits[best] > english else None
+
+
+# YouTube's spelling of a language, and ours. None: no spoken language.
+_AUDIO_TAGS = {"iw": "he", "nb": "no", "nn": "no", "cmn": "zh", "yue": "zh", "zxx": None, "und": None, "mul": None}
+
+
+def video_language(videos: list[tuple[str, str]]) -> str | None:
+    """The main language of ``(audio language label, title)`` pairs, if known.
+
+    Uploaders pick the label, and some leave English on for videos that are not
+    in English, so titles in another language win over an English label.
+    """
+    labels: Counter[str] = Counter()
+    for label, _ in videos:
+        tag = label.split("-")[0].lower()
+        tag = _AUDIO_TAGS.get(tag, tag)
+        if tag:
+            labels[tag] += 1
+    label = labels.most_common(1)[0][0] if labels else None
+    if label and label != "en":
+        return label
+    text = unicodedata.normalize("NFKC", " ".join(title for _, title in videos))
+    return _script_language(text) or _stopword_language(text) or label
 
 
 def detect_language(creator: dict) -> str:

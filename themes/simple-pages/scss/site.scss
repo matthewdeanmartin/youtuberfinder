@@ -5,7 +5,8 @@
 [hidden] { display: none !important; }
 body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; overflow-wrap: anywhere; }
 main { flex: 1; padding-block: units(4) units(7); }
-main:focus { outline: none; }
+// Focusable only for the skip link. [tabindex] is needed to outrank the USWDS focus ring.
+main[tabindex]:focus { outline: none; }
 h1, h2, h3 { font-family: family("heading"); color: color("primary-darker"); line-height: 1.25; text-wrap: balance; }
 h1 { font-size: 2.1rem; margin: 0 0 units(2); }
 h2 { font-size: 1.45rem; margin: units(4) 0 units(1.5); }
@@ -51,7 +52,7 @@ p { max-width: 68ch; }
 .toolbar .usa-label { margin-top: 0; }
 .toolbar .sorts { margin-top: units(2); gap: units(1); }
 .toolbar .sorts .usa-button { padding: 10px 14px; }
-.listing:focus { outline: none; }
+.listing[tabindex]:focus { outline: none; }
 .usa-collection__item .follow-line { margin: units(1.5) 0 0; }
 .usa-collection__meta-item { display: inline-block; margin-inline: 0 units(2); }
 .usa-pagination__button { cursor: pointer; background: none; }

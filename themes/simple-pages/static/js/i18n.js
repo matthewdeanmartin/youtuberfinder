@@ -26,6 +26,7 @@
 
   var I18n = window.I18n = {
     language: "en",
+    preferred: "en", // chosen earlier, or the browser's
     t: function (key, text, values) { return fill(strings[key] || text, values); },
     set: function (element, key, text, values) {
       english[key] = text;
@@ -93,5 +94,6 @@
     });
   });
   document.querySelector("[data-languages]").hidden = false;
-  use(preferred()).catch(report);
+  I18n.preferred = preferred();
+  use(I18n.preferred).catch(report);
 })();

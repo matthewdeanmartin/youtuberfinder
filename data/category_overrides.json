@@ -8,11 +8,7 @@
     "reason": "Topic chosen from the public profile."
   },
   "6G_SNS@eupolicy.social": {
-    "category": "news-society",
-    "reason": "Topic chosen from the public profile."
-  },
-  "7amleh@mastodon.social": {
-    "category": "news-society",
+    "category": "institutions",
     "reason": "Topic chosen from the public profile."
   },
   "a_watch@bewegung.social": {
@@ -37,6 +33,10 @@
     "category": "lifestyle-hobbies",
     "reason": "Topic chosen from the public profile."
   },
+  "ADFCKoeln@social.cologne": {
+    "category": "lifestyle-hobbies",
+    "reason": "Topic chosen from the public profile."
+  },
   "afelia@chaos.social": {
     "category": "news-society",
     "reason": "Topic chosen from the public profile.",
@@ -51,6 +51,10 @@
     "category": "lifestyle-hobbies",
     "reason": "Topic chosen from the public profile.",
     "language": "de"
+  },
+  "AktionsbuendnisBrandenburg@mastodon.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
   },
   "alain92@mastodon.social": {
     "language": "fr"
@@ -69,16 +73,16 @@
   "amilgz@mastodon.gal": {
     "language": "gl"
   },
+  "aneca@mastodon.social": {
+    "language": "es",
+    "category": "institutions"
+  },
   "anildash@me.dm": {
     "category": "technology",
     "reason": "Topic chosen from the public profile."
   },
   "anthrocon@furrycon.social": {
     "category": "culture-entertainment",
-    "reason": "Topic chosen from the public profile."
-  },
-  "anyways@urbanists.social": {
-    "category": "lifestyle-hobbies",
     "reason": "Topic chosen from the public profile."
   },
   "article19@mastodon.world": {
@@ -89,22 +93,55 @@
     "category": "technology",
     "reason": "Topic chosen from the public profile."
   },
+  "association@helmholtz.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "astroIAP@social.numerique.gouv.fr": {
-    "language": "fr"
+    "language": "fr",
+    "category": "institutions"
+  },
+  "astron@mastodon.nl": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "ATHENECenter@wisskomm.social": {
-    "category": "technology",
+    "category": "institutions",
     "reason": "Topic chosen from the public profile."
   },
-  "AurelieGries@mastodon.top": {
+  "AufstandLastGen@climatejustice.social": {
     "category": "news-society",
     "reason": "Topic chosen from the public profile."
+  },
+  "auposte@piaille.fr": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "auschwitzmuseum@mastodon.world": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "AvispaMidia@mastodon.social": {
     "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
   "avtonom_org@todon.eu": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "awhamburg@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "awi@helmholtz.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "awm_muenster@muenster.im": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "awp_de@awp.news": {
     "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
@@ -123,6 +160,18 @@
   "badumlisa@gruene.social": {
     "language": "de"
   },
+  "BAMResearch@social.bund.de": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "base@social.bund.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "BaselStadt@tooting.ch": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
   "Basenotes@mastodon.social": {
     "category": "lifestyle-hobbies",
     "reason": "Topic chosen from the public profile."
@@ -131,26 +180,77 @@
     "category": "culture-entertainment",
     "reason": "Topic chosen from the public profile."
   },
+  "BayerischerLandtag@social.bund.de": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "BBAW@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "bea_aviation@mastodon.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
   "belett@mamot.fr": {
     "language": "fr"
   },
   "BertelsmannStiftung@stiftungen.social": {
-    "language": "de"
+    "language": "de",
+    "category": "institutions"
+  },
+  "bfr@social.bund.de": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "BiBerlin@biplus.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
   },
   "bibliocon@openbiblio.social": {
     "category": "science-education",
     "reason": "Topic chosen from the public profile.",
     "language": "de"
   },
+  "bibverband@openbiblio.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "bidt@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "bij12@social.overheid.nl": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "bioeg@social.bund.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
   "biomejs@fosstodon.org": {
     "category": "technology",
     "reason": "Topic chosen from the public profile."
   },
+  "BistumAugsburg@katholisch.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "bistumpassau@katholisch.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
   "bistumtrier@katholisch.social": {
-    "language": "de"
+    "language": "de",
+    "category": "institutions"
   },
   "bistumwuerzburg@kirche.social": {
-    "language": "de"
+    "language": "de",
+    "category": "institutions"
+  },
+  "BKG@social.bund.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
   },
   "blast_info@mamot.fr": {
     "language": "fr"
@@ -158,6 +258,42 @@
   "BlenderStudio@mastodon.social": {
     "category": "art-making",
     "reason": "Topic chosen from the public profile."
+  },
+  "bmftr_bund@social.bund.de": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "bmi@social.bund.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "BMWSB_Bund@social.bund.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "bnd@social.bund.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "BNetzA@social.bund.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "bonpoteofficiel@mamot.fr": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "Boomtownshakedown@mastodon.social": {
+    "category": "music",
+    "reason": "Topic chosen from the public profile."
+  },
+  "bouletcorp2@mastodon.social": {
+    "category": "art-making",
+    "reason": "Topic chosen from the public profile."
+  },
+  "bpb@social.bund.de": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "breitcord@norden.social": {
     "category": "culture-entertainment",
@@ -169,20 +305,37 @@
     "reason": "Topic chosen from the public profile."
   },
   "bruxellesmobilite@info.mobilite-mobiliteit.brussels": {
-    "category": "news-society",
+    "category": "institutions",
     "reason": "Topic chosen from the public profile.",
     "language": "fr"
   },
+  "bsi@social.bund.de": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "BSR@berlin.social": {
-    "language": "de"
+    "language": "de",
+    "category": "institutions"
   },
   "buerstadt@gruene.social": {
     "language": "de"
+  },
+  "Bundesregierung@social.bund.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
   },
   "bundsachsen@dresden.network": {
     "category": "news-society",
     "reason": "Topic chosen from the public profile.",
     "language": "de"
+  },
+  "BVBH@mastodon.social": {
+    "category": "lifestyle-hobbies",
+    "reason": "Topic chosen from the public profile."
+  },
+  "BVL_Bund@social.bund.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
   },
   "caren_lay@mastodon.social": {
     "category": "news-society",
@@ -193,15 +346,36 @@
     "category": "gaming",
     "reason": "Topic chosen from the public profile."
   },
+  "CBSstatistiek@social.overheid.nl": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile.",
+    "language": "nl"
+  },
+  "CCitiesOrg@verkehrswende.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
   "cdn@fediscience.org": {
-    "category": "science-education",
+    "category": "institutions",
     "reason": "Topic chosen from the public profile."
   },
   "centos@fosstodon.org": {
     "category": "technology",
     "reason": "Topic chosen from the public profile."
   },
+  "ChariteBerlin@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "che@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "chrismessina@mastodon.xyz": {
+    "category": "technology",
+    "reason": "Topic chosen from the public profile."
+  },
+  "christin@lsbt.me": {
     "category": "technology",
     "reason": "Topic chosen from the public profile."
   },
@@ -211,11 +385,15 @@
     "language": "de"
   },
   "cinemathequebzh@mastodon.social": {
-    "category": "culture-entertainment",
+    "category": "institutions",
     "reason": "Topic chosen from the public profile."
   },
   "cirosantilli@mastodon.social": {
     "category": "technology",
+    "reason": "Topic chosen from the public profile."
+  },
+  "citylabberlin@mastodontech.de": {
+    "category": "institutions",
     "reason": "Topic chosen from the public profile."
   },
   "classless@mstdn.social": {
@@ -223,7 +401,24 @@
     "reason": "Topic chosen from the public profile."
   },
   "cnes@social.numerique.gouv.fr": {
-    "category": "science-education",
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "cnrs@social.numerique.gouv.fr": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "CompGen@genealogie.social": {
+    "category": "lifestyle-hobbies",
+    "reason": "Topic chosen from the public profile."
+  },
+  "computerspielemuseum@bildung.social": {
+    "category": "gaming",
+    "reason": "Topic chosen from the public profile.",
+    "language": "de"
+  },
+  "connichi@animexx.de": {
+    "category": "culture-entertainment",
     "reason": "Topic chosen from the public profile."
   },
   "contreattaque@mastodon.social": {
@@ -236,7 +431,7 @@
     "language": "ca"
   },
   "CopernicusECMWF@masto.ai": {
-    "category": "science-education",
+    "category": "institutions",
     "reason": "Topic chosen from the public profile."
   },
   "cpb@pub.communistparty.org.uk": {
@@ -252,7 +447,7 @@
     "reason": "Topic chosen from the public profile."
   },
   "crailsheim@vhs.social": {
-    "category": "science-education",
+    "category": "institutions",
     "reason": "Topic chosen from the public profile.",
     "language": "de"
   },
@@ -260,14 +455,22 @@
     "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
+  "Curia@curia.social-network.europa.eu": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "Curia_fr@curia.social-network.europa.eu": {
-    "category": "news-society",
+    "category": "institutions",
     "reason": "Topic chosen from the public profile."
   },
   "czstatistika@mastodonczech.cz": {
-    "category": "news-society",
+    "category": "institutions",
     "reason": "Topic chosen from the public profile.",
     "language": "cs"
+  },
+  "dai_weltweit@social.bund.de": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "datawrapper@vis.social": {
     "category": "technology",
@@ -277,18 +480,70 @@
     "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
+  "dejan@d-64.social": {
+    "category": "science-education",
+    "reason": "Topic chosen from the public profile."
+  },
+  "dernahverkehr@norden.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
   "derpostillon@mastodon.social": {
     "category": "culture-entertainment",
     "reason": "Topic chosen from the public profile."
   },
+  "destatis@social.bund.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
   "detektorfm@social.detektor.fm": {
     "language": "de"
+  },
+  "DeutscherBildungsserver@bildung.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "DeutscherWetterdienst@social.bund.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "deutschestechnikmuseum@mastodon.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "dfg_public@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "diakonie@social.schleswig-holstein.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "DIE_Bonn@bildung.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "dielinkebonn@nrw.social": {
     "language": "de"
   },
   "DiePARTEINRW@nrw.social": {
     "language": "de"
+  },
+  "digiges@chaos.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "DIMR_Berlin@social.bund.de": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "DLR@social.bund.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "dlr_next@social.bund.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
   },
   "doblajevideojuegos@tkz.one": {
     "category": "gaming",
@@ -302,17 +557,46 @@
     "category": "technology",
     "reason": "Topic chosen from the public profile."
   },
+  "DPGPhysik@wisskomm.social": {
+    "category": "science-education",
+    "reason": "Topic chosen from the public profile."
+  },
   "drattzy@mastodon.gamedev.place": {
     "category": "gaming",
     "reason": "Topic chosen from the public profile."
+  },
+  "droughtcenter@mastodon.world": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "dsmz@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "dtg@dtg.social": {
     "category": "culture-entertainment",
     "reason": "Topic chosen from the public profile.",
     "language": "de"
   },
+  "Duesseldorf@nrw.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "EconoCabreado@mastodon.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
   "Ecornet@mastodon.social": {
-    "language": "de"
+    "language": "de",
+    "category": "institutions"
+  },
+  "EDPS@social.edps.europa.eu": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "EGAarchive@genomic.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "eigenbaukombinat@chaos.social": {
     "language": "de"
@@ -321,7 +605,8 @@
     "language": "de"
   },
   "EKFStiftung@wisskomm.social": {
-    "language": "de"
+    "language": "de",
+    "category": "institutions"
   },
   "elektra_42@mastodon.social": {
     "category": "culture-entertainment",
@@ -335,6 +620,10 @@
     "category": "culture-entertainment",
     "reason": "Topic chosen from the public profile."
   },
+  "ElSaltoDiario@mastodon.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
   "embat@mas.to": {
     "category": "news-society",
     "reason": "Topic chosen from the public profile.",
@@ -344,17 +633,49 @@
     "category": "technology",
     "reason": "Topic chosen from the public profile."
   },
+  "ende_gelaende@climatejustice.global": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
   "epfl@social.epfl.ch": {
-    "category": "science-education",
+    "category": "institutions",
     "reason": "Topic chosen from the public profile."
   },
   "epicenter_works@chaos.social": {
     "language": "de"
   },
+  "ERC_Research@respublicae.eu": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "eskensaskia@mastodon.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "esoastronomy@mastodon.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "EUA@eupolicy.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "EUauditors@mastodon.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "EUCommission@ec.social-network.europa.eu": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "euskarabildua@mastodon.eus": {
     "category": "science-education",
     "reason": "Topic chosen from the public profile.",
     "language": "eu"
+  },
+  "Ev_Akademie_Boll@mastodon.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "eventphone@chaos.social": {
     "category": "technology",
@@ -362,6 +683,18 @@
   },
   "EvoMRI@mastodon.social": {
     "category": "science-education",
+    "reason": "Topic chosen from the public profile."
+  },
+  "FAU@todon.eu": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "fernunihagen@bildung.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "fff@chaos.social": {
+    "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
   "FFF_Frankfurt@climatejustice.global": {
@@ -373,8 +706,16 @@
     "reason": "Topic chosen from the public profile.",
     "language": "it"
   },
+  "filmkreis@darmstadt.social": {
+    "category": "culture-entertainment",
+    "reason": "Topic chosen from the public profile."
+  },
+  "finanzen@social.hessen.de": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "fiz_karlsruhe@wisskomm.social": {
-    "category": "science-education",
+    "category": "institutions",
     "reason": "Topic chosen from the public profile.",
     "language": "de"
   },
@@ -382,29 +723,80 @@
     "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
+  "fm_bot@feuerwehr.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
   "formalabsaudio@mastodon.social": {
     "category": "music",
     "reason": "Topic chosen from the public profile."
   },
-  "Fraunhofer_IOF@wisskomm.social": {
-    "category": "science-education",
+  "forumstandaardisatie@social.overheid.nl": {
+    "category": "institutions",
     "reason": "Topic chosen from the public profile."
   },
+  "FOSSGISeV@mastodon.online": {
+    "category": "technology",
+    "reason": "Topic chosen from the public profile."
+  },
+  "Fraunhofer_IOF@wisskomm.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "FraunhoferFOKUS@social.bund.de": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "fraunhofergesellschaft@wisskomm.social": {
-    "language": "de"
+    "language": "de",
+    "category": "institutions"
+  },
+  "FraunhoferHHI@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "fraunhoferimm@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "FraunhoferIOSB@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "fraunhofersit@wisskomm.social": {
-    "language": "de"
+    "language": "de",
+    "category": "institutions"
   },
   "Freedom_Press@kolektiva.social": {
     "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
+  "freiburg@bawü.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "freieuniversitaet@berlin.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "freifunk@social.freifunk.net": {
+    "category": "technology",
+    "reason": "Topic chosen from the public profile."
+  },
+  "Freiheitsrechte@chaos.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
   "fsmt@mastodon.social": {
-    "language": "de"
+    "language": "de",
+    "category": "institutions"
   },
   "funk@social.funk.net": {
     "language": "de"
+  },
+  "FVABW@bawü.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "g_reichenbach@hessen.social": {
     "category": "news-society",
@@ -435,6 +827,22 @@
     "reason": "Topic chosen from the public profile.",
     "language": "de"
   },
+  "GEI_Bildungsmedien@eduresearch.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "gemeenteamsterdam@amsterdam.nl": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "gemeentedenhaag@social.overheid.nl": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "geomar_de@helmholtz.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "georgetakei@universeodon.com": {
     "category": "culture-entertainment",
     "reason": "Topic chosen from the public profile."
@@ -443,12 +851,20 @@
     "category": "science-education",
     "reason": "Topic chosen from the public profile."
   },
+  "gioenia@mstdn.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "glsbank@ruhr.social": {
     "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
   "godotengine@mastodon.gamedev.place": {
     "category": "technology",
+    "reason": "Topic chosen from the public profile."
+  },
+  "Graswurzelrevolution@dju.social": {
+    "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
   "grazianodurso@mastodon.social": {
@@ -464,10 +880,26 @@
     "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
+  "greenpeace_de@greenpeace.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "GreenPlanet_nrg@mastodon.green": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "GRS@social.bund.de": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "gruene_md@gruene.social": {
     "category": "news-society",
     "reason": "Topic chosen from the public profile.",
     "language": "de"
+  },
+  "GrueneBeate@gruene.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
   },
   "GUSTAVOEGATOTV@mstdn.io": {
     "language": "es"
@@ -476,25 +908,117 @@
     "category": "technology",
     "reason": "Topic chosen from the public profile."
   },
+  "hab_wf@openbiblio.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "hacklabor@chaos.social": {
     "language": "de"
   },
   "hacksaar@social.saarland": {
     "language": "de"
   },
+  "HAIT_TUD@bildung.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "Hasso_Plattner_Institute@hpi.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "hateaid@troet.cafe": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "heigit@mastodon.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "heimatbundsh@social.schleswig-holstein.de": {
+    "category": "culture-entertainment",
+    "reason": "Topic chosen from the public profile."
+  },
   "HeinrichBoellStiftungBW@det.social": {
     "language": "de"
+  },
+  "heiseautos@social.heise.de": {
+    "category": "lifestyle-hobbies",
+    "reason": "Topic chosen from the public profile."
+  },
+  "heisec@social.heise.de": {
+    "category": "technology",
+    "reason": "Topic chosen from the public profile."
+  },
+  "heisedeveloper@social.heise.de": {
+    "category": "technology",
+    "reason": "Topic chosen from the public profile."
+  },
+  "heiseonline@social.heise.de": {
+    "category": "technology",
+    "reason": "Topic chosen from the public profile."
+  },
+  "heiseonline_TopNews@social.heise.de": {
+    "category": "technology",
+    "reason": "Topic chosen from the public profile."
+  },
+  "helmholtz@helmholtz.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "Helmholtz_HZI@helmholtz.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
   },
   "herrengedeck@mastodon.social": {
     "category": "music",
     "reason": "Topic chosen from the public profile.",
     "language": "de"
   },
+  "hertie_stiftung@stiftungen.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "hessen@piratenpartei.social": {
     "language": "de"
   },
+  "HessischerLandtag@social.bund.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "hikoberlin@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "hikosaar@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "hochbahn@norden.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "Hochschule_Reutlingen@bawü.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "HochschuleWorms@m.it.hs-worms.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
   "HoernchenCecile@todon.eu": {
     "language": "de"
+  },
+  "hsanhalt@mastodon.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "hszg@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "HumboldtUni@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "hvdsomp@w3c.social": {
     "category": "technology",
@@ -505,13 +1029,29 @@
     "reason": "Topic chosen from the public profile.",
     "language": "de"
   },
+  "HZDR@helmholtz.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "IfADo@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "iFixit@mastodon.social": {
     "category": "technology",
     "reason": "Topic chosen from the public profile."
   },
+  "igblibrary@openbiblio.social": {
+    "language": "de",
+    "category": "institutions"
+  },
   "ignfrance@social.numerique.gouv.fr": {
-    "category": "science-education",
+    "category": "institutions",
     "reason": "Topic chosen from the public profile."
+  },
+  "IHIEurope@mastodon.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "Ikusgela@mastodon.eus": {
     "language": "eu"
@@ -520,13 +1060,33 @@
     "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
+  "InfostellePeru@berlin.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
   "InseeFr@social.numerique.gouv.fr": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "inter_linke@mastodon.bida.im": {
     "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
   "internetarchive@mastodon.archive.org": {
     "category": "technology",
     "reason": "Topic chosen from the public profile."
+  },
+  "ioer@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "ioew@mastodon.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "IPN_Kiel@eduresearch.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "IreneMihalic@gruene.social": {
     "language": "de"
@@ -538,12 +1098,28 @@
   "ismail_kupeli@digitalcourage.social": {
     "language": "de"
   },
+  "ITAS_KIT@bawü.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "itzbund@social.bund.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
   "jackrhysider@infosec.exchange": {
     "category": "technology",
     "reason": "Topic chosen from the public profile."
   },
+  "jbo@jbo.social": {
+    "category": "music",
+    "reason": "Topic chosen from the public profile."
+  },
   "jeypawlik@mastodon.art": {
     "category": "art-making",
+    "reason": "Topic chosen from the public profile."
+  },
+  "JFMWagner@mastodontech.de": {
+    "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
   "jkottke@saturation.social": {
@@ -554,8 +1130,16 @@
     "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
+  "joachimherzstiftung@stiftungen.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "joeran@mastodon.social": {
     "category": "science-education",
+    "reason": "Topic chosen from the public profile."
+  },
+  "kargstiftung@stiftungen.social": {
+    "category": "institutions",
     "reason": "Topic chosen from the public profile."
   },
   "karmel80@norrebro.space": {
@@ -563,12 +1147,32 @@
     "reason": "Topic chosen from the public profile.",
     "language": "da"
   },
+  "karpi@chaos.social": {
+    "category": "culture-entertainment",
+    "reason": "Topic chosen from the public profile."
+  },
   "karsten_h@mastodon.social": {
     "category": "technology",
     "reason": "Topic chosen from the public profile."
   },
   "kazkassukompais@kasdopuods.lt": {
     "language": "lt"
+  },
+  "kbnationalebibliotheek@mastodon.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "kdsz_bayern@katholisch.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "kelly_stiftung@gruene.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "kiesraad@social.overheid.nl": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
   },
   "kleptones@mastodon.social": {
     "category": "music",
@@ -578,6 +1182,26 @@
     "category": "news-society",
     "reason": "Topic chosen from the public profile.",
     "language": "de"
+  },
+  "klimavoracht@mastodon.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "KM_BW@bawü.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "knightcolumbia@mastodon.online": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "knmi@social.overheid.nl": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "koerberstiftung@stiftungen.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "KonstantinNotz@gruene.social": {
     "category": "news-society",
@@ -589,23 +1213,103 @@
     "reason": "Topic chosen from the public profile.",
     "language": "eu"
   },
+  "Krefeld@nrw.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "kremkau@machteburch.social": {
+    "category": "other",
+    "reason": "Topic chosen from the public profile."
+  },
+  "ktstiftung@mastodon.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "Kueperpunk@social.anoxinon.de": {
+    "category": "culture-entertainment",
+    "reason": "Topic chosen from the public profile."
+  },
+  "kummerkasten@queer-lexikon.net": {
+    "category": "science-education",
+    "reason": "Topic chosen from the public profile."
+  },
+  "Kwink@mastodon.social": {
+    "category": "culture-entertainment",
+    "reason": "Topic chosen from the public profile."
+  },
+  "landdertiere@mastodon.social": {
+    "category": "lifestyle-hobbies",
+    "reason": "Topic chosen from the public profile."
+  },
+  "LandesarchivBW@bawü.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "landesregierung@social.hessen.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "landesseniorenrat@bawü.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "Landtag_BW@bawü.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
   "lastfmstatus@mastodon.world": {
     "category": "music",
+    "reason": "Topic chosen from the public profile."
+  },
+  "laurencedecock1@mamot.fr": {
+    "category": "science-education",
     "reason": "Topic chosen from the public profile."
   },
   "LaurenzSommerlad@mastodon.social": {
     "category": "technology",
     "reason": "Topic chosen from the public profile."
   },
+  "LDH_Fr@piaille.fr": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "leibnizgemeinschaft@wisskomm.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "LeibnizIGB@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "lemonde@mastodon.social": {
     "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
+  "LeMuseum@reseauculture.fr": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "LennartQuiring@gruene.social": {
     "language": "de"
   },
+  "LernendeSysteme@social.bund.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "lesjoursfr@mamot.fr": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "lessoulevements@piaille.fr": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
   "letibus@mastodon.gamedev.place": {
     "category": "gaming",
+    "reason": "Topic chosen from the public profile."
+  },
+  "letscastfm@mastodon.social": {
+    "category": "technology",
     "reason": "Topic chosen from the public profile."
   },
   "letterformarchive@typo.social": {
@@ -636,6 +1340,10 @@
     "reason": "Topic chosen from the public profile.",
     "language": "de"
   },
+  "linxxnet@don.linxx.net": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
   "llvm@mastodon.social": {
     "category": "technology",
     "reason": "Topic chosen from the public profile."
@@ -647,18 +1355,54 @@
   "lohro@radiosocial.de": {
     "language": "de"
   },
+  "lpb_saar@bildung.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "LT_Nds@social.bund.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "ltv@mastodon.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "ludwigshafen_de@mastodon.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
   "lukhash@mastodon.social": {
     "category": "music",
+    "reason": "Topic chosen from the public profile."
+  },
+  "lvbayern@piraten-partei.social": {
+    "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
   "MacSourcePorts@mastodon.social": {
     "category": "technology",
     "reason": "Topic chosen from the public profile."
   },
+  "mainz_de@mastodon.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "mannheim@bawü.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "marcuwekling@cultur.social": {
+    "category": "culture-entertainment",
+    "reason": "Topic chosen from the public profile."
+  },
   "marienschule@kirche.social": {
-    "category": "science-education",
+    "category": "institutions",
     "reason": "Topic chosen from the public profile.",
     "language": "de"
+  },
+  "MarineMicrobio@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "MarionKuchenny@hessen.social": {
     "language": "de"
@@ -671,6 +1415,10 @@
     "category": "science-education",
     "reason": "Topic chosen from the public profile."
   },
+  "maxplanckgesellschaft@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "mc_frontalot@mastodon.cloud": {
     "category": "music",
     "reason": "Topic chosen from the public profile."
@@ -678,12 +1426,57 @@
   "MdB@nrw.social": {
     "language": "de"
   },
+  "MdbKLeipzig@mastodon.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "MDC_Berlin@social.bund.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile.",
+    "language": "de"
+  },
+  "mediapart@mediapart.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "medicointernational@mastodon.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "MetadeChoc@mastodon.social": {
+    "category": "science-education",
+    "reason": "Topic chosen from the public profile."
+  },
   "metalamerica@mastodon.social": {
     "category": "music",
     "reason": "Topic chosen from the public profile."
   },
+  "mid_lsa@social.sachsen-anhalt.de": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "mikrotik@mikrotik.social": {
     "category": "technology",
+    "reason": "Topic chosen from the public profile."
+  },
+  "minbzk@social.overheid.nl": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "minfinancien@social.overheid.nl": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "MinisterieEZK@social.overheid.nl": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "missio@kirche.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "mixed_pixels@hessen.social": {
+    "category": "institutions",
     "reason": "Topic chosen from the public profile."
   },
   "mnni@krassestegang.social": {
@@ -693,22 +1486,49 @@
     "category": "music",
     "reason": "Topic chosen from the public profile."
   },
+  "momomorui07@misskey.io": {
+    "adult": true
+  },
   "MontgomeryCountyMDDOT@urbanists.social": {
-    "category": "lifestyle-hobbies",
+    "category": "institutions",
     "reason": "Topic chosen from the public profile."
+  },
+  "mpi_astro@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "MPI_ScienceOfLight@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "mr_zvbr@kolektiva.social": {
     "category": "culture-entertainment",
     "reason": "Topic chosen from the public profile.",
     "language": "pl"
   },
+  "MunichQuantum@mastodon.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "murau@misskey.io": {
+    "category": "other",
+    "reason": "Topic chosen from the public profile."
+  },
   "muzej@mastodon.social": {
-    "category": "science-education",
+    "category": "institutions",
     "reason": "Topic chosen from the public profile.",
     "language": "sl"
   },
+  "NABU@nabu.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
   "nasa@social.beachcom.org": {
-    "category": "science-education",
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "nationalstiftung@stiftungen.social": {
+    "category": "institutions",
     "reason": "Topic chosen from the public profile."
   },
   "neauoire@merveilles.town": {
@@ -716,12 +1536,32 @@
     "reason": "Topic chosen from the public profile."
   },
   "neorsd@mastodon.online": {
-    "category": "news-society",
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "Netzausbau@social.bund.de": {
+    "category": "institutions",
     "reason": "Topic chosen from the public profile."
   },
   "netzpolitik_feed@chaos.social": {
     "category": "news-society",
     "reason": "Topic chosen from the public profile."
+  },
+  "neustadtpiraten@dresden.network": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "NFDI4Chem@nfdi.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "nfdi4plants@nfdi.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "NFDI@nfdi.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "nicosemsrott@mastodon.social": {
     "category": "news-society",
@@ -741,6 +1581,10 @@
     "category": "lifestyle-hobbies",
     "reason": "Topic chosen from the public profile."
   },
+  "nszwangsarbeit@berlin.social": {
+    "language": "de",
+    "category": "institutions"
+  },
   "nzakas@fosstodon.org": {
     "category": "technology",
     "reason": "Topic chosen from the public profile."
@@ -749,6 +1593,14 @@
     "category": "news-society",
     "reason": "Topic chosen from the public profile.",
     "language": "de"
+  },
+  "oekoinstitut@mastodon.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "okfde@chaos.social": {
+    "category": "technology",
+    "reason": "Topic chosen from the public profile."
   },
   "okfn@fosstodon.org": {
     "category": "technology",
@@ -762,6 +1614,10 @@
     "reason": "Topic chosen from the public profile.",
     "language": "he"
   },
+  "opendata@social.bund.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
   "OpendataCH@mastodon.social": {
     "category": "technology",
     "reason": "Topic chosen from the public profile."
@@ -770,12 +1626,39 @@
     "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
+  "oratoiredulouvre@piaille.fr": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "originalerhalt@mastodon.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "OSBA@social.osb-alliance.de": {
     "language": "de"
+  },
+  "osgeonl@fosstodon.org": {
+    "language": "nl"
+  },
+  "OttoBrennerStiftung@mastodon.online": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "PadreSJ@twit.social": {
     "category": "culture-entertainment",
     "reason": "Topic chosen from the public profile."
+  },
+  "palaisdetokyo@reseauculture.fr": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "parents4future@climatejustice.global": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "parismusees@reseauculture.fr": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "partit_pirata@mastodont.cat": {
     "category": "news-society",
@@ -785,6 +1668,17 @@
     "category": "gaming",
     "reason": "Topic chosen from the public profile."
   },
+  "PCsfueralle@wien.rocks": {
+    "category": "technology",
+    "reason": "Topic chosen from the public profile."
+  },
+  "PEI_Germany@social.bund.de": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "peyangu485@misskey.io": {
+    "adult": true
+  },
   "picolaton@jasette.facil.services": {
     "category": "science-education",
     "reason": "Topic chosen from the public profile."
@@ -793,14 +1687,30 @@
     "category": "science-education",
     "reason": "Topic chosen from the public profile."
   },
+  "PIK_climate@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "pinakographos@mapstodon.space": {
     "category": "art-making",
+    "reason": "Topic chosen from the public profile."
+  },
+  "piraten@nrw.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "piraten_saarland@mastodon.social": {
+    "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
   "piratenpartei@piratenpartei.social": {
     "category": "news-society",
     "reason": "Topic chosen from the public profile.",
     "language": "de"
+  },
+  "PiratenSH@piraten-partei.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
   },
   "piratpartiet@mastodon.social": {
     "category": "news-society",
@@ -810,12 +1720,51 @@
     "category": "science-education",
     "reason": "Topic chosen from the public profile."
   },
-  "planet4589@mastodon.social": {
-    "category": "science-education",
+  "PlanetariumBochum@mastodon.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "plasmaphysik@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "PocketOperaCompany@artsandculture.social": {
+    "language": "de"
+  },
+  "politis@piaille.fr": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "Polizei_BW@bawü.social": {
+    "category": "institutions",
     "reason": "Topic chosen from the public profile."
   },
   "poul_polimi@mastodon.uno": {
     "category": "technology",
+    "reason": "Topic chosen from the public profile."
+  },
+  "PRIF@social.bund.de": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "provinciedrenthe@social.overheid.nl": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "provincieflevoland@social.overheid.nl": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "provincienoordbrabant@social.overheid.nl": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "provincieoverijssel@social.overheid.nl": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "ProvincieZeeland@social.overheid.nl": {
+    "category": "institutions",
     "reason": "Topic chosen from the public profile."
   },
   "pulseofeurope@mastodon.social": {
@@ -823,8 +1772,16 @@
     "reason": "Topic chosen from the public profile.",
     "language": "de"
   },
+  "QueerLexikon@queer-lexikon.net": {
+    "category": "science-education",
+    "reason": "Topic chosen from the public profile."
+  },
   "radiatoryang@mastodon.gamedev.place": {
     "category": "gaming",
+    "reason": "Topic chosen from the public profile."
+  },
+  "RadlobbyOOE@verkehrswende.social": {
+    "category": "lifestyle-hobbies",
     "reason": "Topic chosen from the public profile."
   },
   "ralphruthe@troet.cafe": {
@@ -832,27 +1789,108 @@
     "reason": "Topic chosen from the public profile.",
     "language": "de"
   },
+  "Rathaus_Bremen@norden.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
   "rbf@chaos.social": {
     "category": "culture-entertainment",
+    "reason": "Topic chosen from the public profile."
+  },
+  "rbreich@masto.ai": {
+    "category": "news-society",
+    "reason": "Political and economic commentary"
+  },
+  "rdi@social.overheid.nl": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "RegierungBW@bawü.social": {
+    "category": "institutions",
     "reason": "Topic chosen from the public profile."
   },
   "relay@relayfm.social": {
     "category": "culture-entertainment",
     "reason": "Topic chosen from the public profile."
   },
+  "Reporterre@mastodon.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "republica@berlin.social": {
+    "category": "technology",
+    "reason": "Topic chosen from the public profile."
+  },
   "resnijars@mastodon.gamedev.place": {
     "category": "gaming",
-    "reason": "Topic chosen from the public profile."
+    "reason": "Topic chosen from the public profile.",
+    "adult": true
   },
   "Resonite@mastodon.social": {
     "category": "gaming",
     "reason": "Topic chosen from the public profile."
   },
-  "revisionparty@icosahedron.website": {
-    "category": "gaming",
+  "reutlingen@bawü.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "RheinNeckarKreis@bawü.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "rivm@social.overheid.nl": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "RKI@social.bund.de": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "RobertBoschStiftung@stiftungen.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "robin_wood@bewegung.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "roodsocialistischejongeren@mastodon.nl": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "RPFreiburg@bawü.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "rudolfaugsteinstiftung@stiftungen.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "RWSverkeersinfo@social.overheid.nl": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "rwthaachenuniversity@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "schachjugend@schach.social": {
+    "category": "lifestyle-hobbies",
     "reason": "Topic chosen from the public profile."
   },
   "ScientistRebellion@social.rebellion.global": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "seebruecke@mastodon.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "sfb1567@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "SheDrivesMobility@norden.social": {
     "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
@@ -864,11 +1902,35 @@
     "category": "art-making",
     "reason": "Topic chosen from the public profile."
   },
+  "SIB@mstdn.science": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "Sicherheitspod@mastodontech.de": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
   "simmervalenciana@mastodont.cat": {
     "language": "ca"
   },
+  "slubdresden@openbiblio.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "smk@expressional.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "snjcgt@mastodon.social": {
     "language": "fr"
+  },
+  "snsf_ch@social.anoxinon.de": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "SoftwareSaved@mastodon.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "sommobilitat@mastodon.social": {
     "category": "lifestyle-hobbies",
@@ -879,11 +1941,35 @@
     "reason": "Topic chosen from the public profile.",
     "language": "de"
   },
+  "spdmv@spd.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
   "splann@mamot.fr": {
     "language": "fr"
   },
+  "Sporthochschule@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "sr@social.lol": {
     "category": "technology",
+    "reason": "Topic chosen from the public profile."
+  },
+  "stabi_berlin@openbiblio.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "stadtdortmund@ruhr.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "StadtLahr@mastodon.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "stadtrheinfelden@bawü.social": {
+    "category": "institutions",
     "reason": "Topic chosen from the public profile."
   },
   "staipa@mastodon.uno": {
@@ -895,7 +1981,24 @@
     "reason": "Topic chosen from the public profile."
   },
   "stbspringe@openbiblio.social": {
-    "language": "de"
+    "language": "de",
+    "category": "institutions"
+  },
+  "studiwerk@berlin.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "stuttgart@bawü.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "sup_recherche@social.numerique.gouv.fr": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "surplusmagazin@mastodon.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
   },
   "t_matam_t@det.social": {
     "language": "de"
@@ -913,11 +2016,23 @@
     "category": "culture-entertainment",
     "reason": "Spanish-language review and criticism channel."
   },
+  "tdh@mstdn.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
   "Techaltar@mas.to": {
     "category": "technology",
     "reason": "Topic chosen from the public profile."
   },
   "techhut@fosstodon.org": {
+    "category": "technology",
+    "reason": "Topic chosen from the public profile."
+  },
+  "technologiestiftungberlin@mastodontech.de": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "temporaerhaus@chaos.social": {
     "category": "technology",
     "reason": "Topic chosen from the public profile."
   },
@@ -932,15 +2047,28 @@
   "theaterulm@bawü.social": {
     "language": "de"
   },
+  "thoerren@ruhr.social": {
+    "category": "science-education",
+    "reason": "Topic chosen from the public profile."
+  },
   "Thoth_metadata@hcommons.social": {
     "category": "technology",
     "reason": "Topic chosen from the public profile."
   },
-  "tibhannover@openbiblio.social": {
-    "language": "de"
+  "thueringerlandtag@social.bund.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "thw@social.bund.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
   },
   "TodePond@mas.to": {
     "category": "technology",
+    "reason": "Topic chosen from the public profile."
+  },
+  "TommyKrappweis@mastodon.social": {
+    "category": "culture-entertainment",
     "reason": "Topic chosen from the public profile."
   },
   "tonline@mastodon.social": {
@@ -954,12 +2082,52 @@
     "category": "technology",
     "reason": "Topic chosen from the public profile."
   },
+  "tu_freiberg@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "tu_muenchen@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "tuberlin@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "tuchemnitz@mastodon.social": {
-    "category": "science-education",
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "tudresden@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "Tweakers@mastodon.social": {
+    "category": "technology",
     "reason": "Topic chosen from the public profile."
   },
   "typo3@typo3.social": {
     "category": "technology",
+    "reason": "Topic chosen from the public profile."
+  },
+  "ubleipzig@openbiblio.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "ufz@helmholtz.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "Umweltbundesamt@social.bund.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "umwelthessen@social.hessen.de": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "UN_NERV@unnerv.jp": {
+    "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
   "Una@front-end.social": {
@@ -967,23 +2135,99 @@
     "reason": "Topic chosen from the public profile."
   },
   "uni_regensburg@wisskomm.social": {
-    "language": "de"
+    "language": "de",
+    "category": "institutions"
+  },
+  "Uni_Stuttgart@bawü.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "uni_wuppertal@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "unibremen@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "unibwm@social.bund.de": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
+  "unigoettingen@academiccloud.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "unigreifswald@mastodon.social": {
-    "language": "de"
+    "language": "de",
+    "category": "institutions"
   },
   "unihannover@wisskomm.social": {
-    "language": "de"
+    "language": "de",
+    "category": "institutions"
+  },
+  "uniheidelberg@bawü.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "uniinnsbruck@social.uibk.ac.at": {
+    "language": "de",
+    "category": "institutions"
+  },
+  "unijena@mastodon.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "unikassel@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "unikonstanz@bawü.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "unileipzig@wisskomm.social": {
-    "language": "de"
+    "language": "de",
+    "category": "institutions"
+  },
+  "unimannheim@bawü.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "unipotsdam@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "unituebingen@bawü.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "univbordeaux@mastodon.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "UniversitedeLiege@mastodon.online": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "universiteitleiden@mastodon.nl": {
+    "language": "nl",
+    "category": "institutions"
   },
   "unseenjapan@mstdn.jp": {
     "category": "culture-entertainment",
     "reason": "Topic chosen from the public profile."
   },
+  "unserezeit@mastodon.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
   "veloren@floss.social": {
     "category": "gaming",
+    "reason": "Topic chosen from the public profile."
+  },
+  "verdegaia@mastodon.gal": {
+    "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
   "verge@mastodon.social": {
@@ -995,7 +2239,7 @@
     "reason": "Topic chosen from the public profile."
   },
   "vhsreutlingen@vhs.social": {
-    "category": "science-education",
+    "category": "institutions",
     "reason": "Topic chosen from the public profile.",
     "language": "de"
   },
@@ -1012,7 +2256,19 @@
     "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
+  "villedelorient@mastodon.social": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
   "volker_beck@mastodon.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "volkswagenstiftung@stiftungen.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "voltdeutschland@mstdn.social": {
     "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
@@ -1020,8 +2276,20 @@
     "category": "news-society",
     "reason": "Topic chosen from the public profile."
   },
+  "voltnederland@mastodon.nl": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "vousavezledroit@mamot.fr": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
   "VQuaschning@mastodon.green": {
     "language": "de"
+  },
+  "vvnbda@mastodon.social": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
   },
   "w_sk@gruene.social": {
     "language": "de"
@@ -1042,16 +2310,37 @@
     "category": "technology",
     "reason": "Topic chosen from the public profile."
   },
+  "Weizenbaum_Institut@social.bund.de": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "wikitolica@mastodon.social": {
     "category": "culture-entertainment",
     "reason": "Topic chosen from the public profile."
   },
+  "wirtschaftsministerium@social.schleswig-holstein.de": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "wissenschaftimdialog@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
   "WissRat@wisskomm.social": {
-    "language": "de"
+    "language": "de",
+    "category": "institutions"
+  },
+  "wsa_buendnis@climatejustice.global": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
   },
   "WSJ@flipboard.com": {
     "category": "news-society",
     "reason": "Topic chosen from the public profile."
+  },
+  "WZB_Berlin@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "Xbergklimaneutral@mastodon.social": {
     "language": "de"
@@ -1063,6 +2352,18 @@
   "xoxo@xoxo.zone": {
     "category": "culture-entertainment",
     "reason": "Topic chosen from the public profile."
+  },
+  "xrfrance@social.rebellion.global": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "xrgermany@social.rebellion.global": {
+    "category": "news-society",
+    "reason": "Topic chosen from the public profile."
+  },
+  "YaleDivinitySchool@mstdn.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "youtube_atlustube@rss-mstdn.studiofreesia.com": {
     "category": "gaming",
@@ -1079,18 +2380,120 @@
   "youtube_capcom@rss-mstdn.studiofreesia.com": {
     "language": "ja"
   },
+  "youtube_conan_anime@rss-mstdn.studiofreesia.com": {
+    "category": "culture-entertainment",
+    "reason": "Topic chosen from the public profile."
+  },
+  "youtube_denfami@rss-mstdn.studiofreesia.com": {
+    "category": "gaming",
+    "reason": "Topic chosen from the public profile."
+  },
+  "youtube_HakuiKoyori@rss-mstdn.studiofreesia.com": {
+    "category": "gaming",
+    "reason": "Topic chosen from the public profile."
+  },
+  "youtube_HyakumantenbaraSalome@rss-mstdn.studiofreesia.com": {
+    "category": "gaming",
+    "reason": "Topic chosen from the public profile."
+  },
+  "youtube_InugamiKorone@rss-mstdn.studiofreesia.com": {
+    "category": "gaming",
+    "reason": "Topic chosen from the public profile."
+  },
+  "youtube_jcpmovie@rss-mstdn.studiofreesia.com": {
+    "language": "ja"
+  },
   "youtube_mbsnews@rss-mstdn.studiofreesia.com": {
+    "language": "ja"
+  },
+  "youtube_megido72_official@rss-mstdn.studiofreesia.com": {
     "language": "ja"
   },
   "youtube_NHK@rss-mstdn.studiofreesia.com": {
     "language": "ja"
   },
+  "youtube_OozoraSubaru@rss-mstdn.studiofreesia.com": {
+    "category": "gaming",
+    "reason": "Topic chosen from the public profile."
+  },
   "youtube_PlayStationJapan@rss-mstdn.studiofreesia.com": {
+    "language": "ja"
+  },
+  "youtube_ReutersJapan@rss-mstdn.studiofreesia.com": {
+    "language": "ja"
+  },
+  "youtube_Robocosan@rss-mstdn.studiofreesia.com": {
+    "language": "ja"
+  },
+  "youtube_SakuraMiko@rss-mstdn.studiofreesia.com": {
+    "category": "gaming",
+    "reason": "Topic chosen from the public profile."
+  },
+  "youtube_squareenix@rss-mstdn.studiofreesia.com": {
+    "category": "gaming",
+    "reason": "Topic chosen from the public profile."
+  },
+  "youtube_TakaneLui@rss-mstdn.studiofreesia.com": {
+    "category": "gaming",
+    "reason": "Topic chosen from the public profile."
+  },
+  "youtube_TsunomakiWatame@rss-mstdn.studiofreesia.com": {
+    "category": "gaming",
+    "reason": "Topic chosen from the public profile."
+  },
+  "youtube_TTYO@rss-mstdn.studiofreesia.com": {
+    "language": "ja"
+  },
+  "youtube_usadapekora@rss-mstdn.studiofreesia.com": {
+    "category": "gaming",
+    "reason": "Topic chosen from the public profile."
+  },
+  "youtube_videomainichi@rss-mstdn.studiofreesia.com": {
     "language": "ja"
   },
   "youtubewiki@mastodon.social": {
     "category": "culture-entertainment",
     "reason": "Topic chosen from the public profile."
+  },
+  "ZALF_leibniz@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "zas_berlin@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "ZBMED@mastodon.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "ZBW_MediaTalk@openbiblio.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "ZDF@zdf.social": {
+    "category": "culture-entertainment",
+    "reason": "Topic chosen from the public profile."
+  },
+  "zdfmagazin@edi.social": {
+    "category": "culture-entertainment",
+    "reason": "Topic chosen from the public profile."
+  },
+  "zeitstiftungbucerius@stiftungen.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "zemki@sciences.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "zhbluzern@openbiblio.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
+  },
+  "ZOiS@wisskomm.social": {
+    "reason": "Topic chosen from the public profile.",
+    "category": "institutions"
   },
   "zoneminder@fosstodon.org": {
     "category": "technology",
@@ -1104,12 +2507,16 @@
     "reason": "Topic chosen from the public profile.",
     "language": "sk"
   },
+  "zuid_holland@social.overheid.nl": {
+    "category": "institutions",
+    "reason": "Topic chosen from the public profile."
+  },
   "zvandijk@mastodon.social": {
     "category": "science-education",
     "reason": "Topic chosen from the public profile."
   },
-  "rbreich@masto.ai": {
-    "category": "news-society",
-    "reason": "Political and economic commentary"
+  "Zythom@mamot.fr": {
+    "category": "technology",
+    "reason": "Topic chosen from the public profile."
   }
 }

@@ -123,6 +123,7 @@ won't list.
   | `news-society` | news, politics, society, activism, journalism |
   | `culture-entertainment` | film, TV, comedy, pop culture, podcasts |
   | `lifestyle-hobbies` | travel, food, fitness, vlogs, hobbies |
+  | `institutions` | official accounts of governments, public agencies, cities, universities, research bodies, libraries, museums, foundations, dioceses; not people who work there, parties, campaigns or companies |
   | `other` | none of the above fits |
 
 - `subcategory` — a short free-text label in your own words (≤ 40 chars), e.g.

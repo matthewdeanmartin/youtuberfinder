@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import unittest
 
-from pipeline.language import detect_language
+from pipeline.language import detect_language, video_language
 
 
 class LanguageDetectionTests(unittest.TestCase):
@@ -64,6 +64,17 @@ class LanguageDetectionTests(unittest.TestCase):
 
     def test_empty_defaults_to_english(self) -> None:
         self.assertEqual(self._detect("", ""), "en")
+
+
+class VideoLanguageTests(unittest.TestCase):
+    def test_label_wins_unless_it_is_english_and_the_titles_are_not(self) -> None:
+        self.assertEqual(video_language([("de-DE", "Interview"), ("de", "Trailer")]), "de")
+        self.assertEqual(video_language([("en", "Wir sind für das Klima auf der Straße")]), "de")
+        self.assertEqual(video_language([("en-US", "How to fix the boat")]), "en")
+        self.assertEqual(video_language([("", "ゲーム実況 第一回")]), "ja")
+        self.assertEqual(video_language([("", "موسیقی ایرانی گیتار")]), "fa")
+        self.assertEqual(video_language([("", "أخبار اليوم من القاهرة")]), "ar")
+        self.assertIsNone(video_language([("zxx", "Ambient 4")]))
 
 
 if __name__ == "__main__":

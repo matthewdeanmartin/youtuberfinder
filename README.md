@@ -9,7 +9,7 @@ profiles from automated channel feeds.
 
 ## Features
 
-- **Topic categories**: Browse technology, gaming, education, music, art, news, culture, and hobbies.
+- **Topic categories**: Browse technology, gaming, education, music, art, news, culture, hobbies, and institutions.
 - **Every language**: Creators are listed whatever language they use, and can be filtered by it.
 - **Translated interface**: English, Spanish, French, German, Portuguese, Japanese, Chinese, Russian and Arabic.
 - **Follow tool and lists**: Follow, copy or download at most 50 accounts at a time.
@@ -119,25 +119,28 @@ packs; automated channel feeds remain discoverable in the directory but are clea
 
 Automatic categories are intentionally reviewable. Add durable human corrections to
 `data/category_overrides.json`, keyed by the full `user@server` Mastodon address; publishing marks
-those classifications as `curated`. An entry can also correct a wrongly guessed `language`.
+those classifications as `curated`. An entry can also correct a wrongly guessed `language`, or
+set `"adult": true` to tag the account 18+.
 
 Publishing stops if more than a fifth of the current creators would disappear, which usually means the
-local database is incomplete. Run `just seed-mastodon` first, or pass `--allow-shrink`.
+local database is incomplete. Run `just seed-mastodon` first, or pass
+`--allow-shrink`. If the database is out of date, `--add-only` adds new creators and leaves the current ones alone.
 
 ## Removing someone
 
 ```bash
-just forget user@server
+just forget user@server "reason"
 just build
 ```
 
-This deletes the entry and adds a SHA-256 hash of the address to `data/removed_accounts.json`, so that
+Use this when someone asks to be removed, or when you do not want to list them. The reason is
+kept in `data/decisions.local.json`, which git ignores: back it up yourself. The command deletes the entry and adds a SHA-256 hash of the address to `data/removed_accounts.json`, so that
 publishing never adds the account again. The hash hides the name from casual readers only: anyone can
 hash a known address and compare. Earlier entries also remain in the git history.
 
 ## Mastodon Collections
 
-The `@youtuberfinder@mastodon.social` account publishes one Collection for each directory topic.
+The `@youtuberfinder@mastodon.social` account publishes one Collection for each directory topic except Institutions.
 Membership is intentionally selective: a creator must use a native account, upload to YouTube
 within the last 365 days, post on Mastodon within the last 90 days, and permit public automatic
 Collection inclusion. Eligible incumbents remain in place; vacancies are filled by a balanced

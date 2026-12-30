@@ -63,7 +63,7 @@
     </div>
 </footer>
 {# BUILD_ID changes on every build, so a deploy never mixes old and new scripts. #}
-{% for script in ["i18n", "listing", "bulk-follow", "follow-core", "header-auth", "creator-profile", "follow-inline"] + (["follow-page"] if slug == "mastodon-follow" else []) %}
+{% for script in ["i18n", "creators", "listing", "bulk-follow", "follow-core", "header-auth", "creator-profile", "follow-inline"] + (["follow-page"] if slug == "mastodon-follow" else []) %}
 <script src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/js/{{ script }}.js?v={{ BUILD_ID }}"></script>
 {% endfor %}
 </body>

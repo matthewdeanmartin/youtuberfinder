@@ -14,7 +14,7 @@ from pipeline.language import detect_language
 # Filled in by scripts/fetch_youtube_stats.py; kept while the channel is the same.
 STATS_FIELDS = (
     "youtube_channel_id", "subscriber_count", "hidden_subscriber_count",
-    "video_count", "view_count", "stats_fetched_at",
+    "video_count", "view_count", "stats_fetched_at", "video_language",
 )
 # A new catalog smaller than this share of the old one needs --allow-shrink.
 MIN_KEPT = 0.8
@@ -46,10 +46,18 @@ def is_active(last_status_at, *, now: datetime | None = None) -> bool:
 
 
 def slugify(value: str) -> str:
-    normalized = unicodedata.normalize("NFKD", value)
+    normalized = unicodedata.normalize("NFKD", value.replace("ß", "ss"))
     ascii_value = normalized.encode("ascii", "ignore").decode("ascii").casefold()
     slug = re.sub(r"[^a-z0-9]+", "-", ascii_value).strip("-")
     return slug or "creator"
+
+
+def page_id(name: str, acct: str) -> str:
+    """The creator's page address: from the name, or from the username if the
+    name has letters that are not Latin and would be lost."""
+    if any(char.isalpha() and not unicodedata.name(char, "").startswith(("LATIN", "FULLWIDTH LATIN")) for char in name):
+        return slugify(acct.split("@")[0].removeprefix("youtube_"))
+    return slugify(name)
 
 
 def clean_name(value: str, acct: str) -> str:
@@ -130,7 +138,7 @@ def build_catalog(db: sqlite3.Connection) -> list[dict]:
         mastodon_url = profile_url(account)
         old = existing_by_mastodon.get(mastodon_url.casefold(), {})
         name = clean_name(str(account.get("display_name") or ""), acct)
-        base_id = old.get("id") or slugify(name)
+        base_id = old.get("id") or page_id(name, acct)
         creator_id = base_id
         suffix = 2
         while creator_id in used_ids or (not old and creator_id in published_ids):
@@ -161,6 +169,9 @@ def build_catalog(db: sqlite3.Connection) -> list[dict]:
         }
         # Every language is listed. This is only a label for the site's filter.
         entry["language"] = override.get("language") or detect_language(entry)
+        # Accounts that call themselves 18+ get a tag on the site.
+        if override.get("adult"):
+            entry["adult"] = True
         if old.get("youtube_url") == entry["youtube_url"]:
             entry.update({field: old[field] for field in STATS_FIELDS if field in old})
         catalog.append(entry)
@@ -168,6 +179,16 @@ def build_catalog(db: sqlite3.Connection) -> list[dict]:
     if inactive_dropped:
         print(f"Dropped {inactive_dropped} inactive accounts (no post in the last year).")
 
+    return in_order(catalog)
+
+
+def add_new(current: list[dict], catalog: list[dict]) -> list[dict]:
+    """The current entries, unchanged, plus those in ``catalog`` that are new."""
+    listed = {item["mastodon_acct"].casefold() for item in current}
+    return in_order(current + [item for item in catalog if item["mastodon_acct"].casefold() not in listed])
+
+
+def in_order(catalog: list[dict]) -> list[dict]:
     return sorted(
         catalog,
         key=lambda item: (
@@ -185,9 +206,16 @@ def main() -> int:
     parser.add_argument(
         "--allow-shrink", action="store_true", help="Publish even if many current creators would disappear"
     )
+    parser.add_argument(
+        "--add-only",
+        action="store_true",
+        help="Keep every current entry as it is and only add new ones, for a database that is out of date",
+    )
     args = parser.parse_args()
     db = mastodon_discovery.connect(args.db)
     catalog = build_catalog(db)
+    if args.add_only:
+        catalog = add_new(youtuber_store.load(), catalog)
     if args.dry_run:
         counts: dict[tuple[str, str], int] = {}
         for item in catalog:

@@ -1,0 +1,19 @@
+Title: J.B.O.
+Date: 2026-06-20
+Slug: j-b-o
+Summary: J.B.O. on YouTube and Mastodon (@jbo@jbo.social).
+Topics: yes
+save_as: creator/j-b-o/index.html
+url: creator/j-b-o/
+status: hidden
+Category_Slug: music
+
+<div>
+<p><a class="usa-link" href="{filename}/pages/music.md"><span data-i18n="cat.music">Music</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="de">Die Verteidiger des Blöedsinns, die Kickers of Ass, die fränkische Antwort auf die Frage, die niemand je zu stellen wagte…</p>
+<p><a href="https://jbo.social/@jbo" target="_blank" rel="noopener noreferrer">@jbo@jbo.social</a> · <a href="https://www.youtube.com/channel/UCGYRpOIeqtuxcmPfx5OHeXw" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="42700">42,700</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="1939">1,939</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="jbo@jbo.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="IppoBWBKJCo" data-video-title="Ein guter Hämatom zum Sterben… oder so… 😁💞"><img src="https://i.ytimg.com/vi/IppoBWBKJCo/mqdefault.jpg" alt="Ein guter Hämatom zum Sterben… oder so… 😁💞" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/IppoBWBKJCo" target="_blank" rel="noopener noreferrer">Ein guter Hämatom zum Sterben… oder so… 😁💞</a><time datetime="2026-10-22">2026-10-22</time></li><li><button type="button" data-video-id="11CSFXWigUk" data-video-title="Mega Lager Fund: Historische Tourshirts, einmalige Sonderaktion!"><img src="https://i.ytimg.com/vi/11CSFXWigUk/mqdefault.jpg" alt="Mega Lager Fund: Historische Tourshirts, einmalige Sonderaktion!" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=11CSFXWigUk" target="_blank" rel="noopener noreferrer">Mega Lager Fund: Historische Tourshirts, einmalige Sonderaktion!</a><time datetime="2026-09-18">2026-09-18</time></li><li><button type="button" data-video-id="ogJNe9_LHHw" data-video-title="Wenn Du Hirn hast wie Sieb… 😅"><img src="https://i.ytimg.com/vi/ogJNe9_LHHw/mqdefault.jpg" alt="Wenn Du Hirn hast wie Sieb… 😅" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/ogJNe9_LHHw" target="_blank" rel="noopener noreferrer">Wenn Du Hirn hast wie Sieb… 😅</a><time datetime="2026-05-19">2026-05-19</time></li><li><button type="button" data-video-id="fXIL-XzPB74" data-video-title="OUT NOW"><img src="https://i.ytimg.com/vi/fXIL-XzPB74/mqdefault.jpg" alt="OUT NOW" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/fXIL-XzPB74" target="_blank" rel="noopener noreferrer">OUT NOW</a><time datetime="2026-01-09">2026-01-09</time></li><li><button type="button" data-video-id="Qqn0pevkHnA" data-video-title="Haus of the Rising Fun!"><img src="https://i.ytimg.com/vi/Qqn0pevkHnA/mqdefault.jpg" alt="Haus of the Rising Fun!" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/Qqn0pevkHnA" target="_blank" rel="noopener noreferrer">Haus of the Rising Fun!</a><time datetime="2025-12-16">2025-12-16</time></li></ul>
+<section data-creator-live="jbo@jbo.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

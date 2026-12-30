@@ -1,0 +1,19 @@
+Title: AWI
+Date: 2026-06-20
+Slug: awi
+Summary: AWI on YouTube and Mastodon (@awi@helmholtz.social).
+Topics: yes
+save_as: creator/awi/index.html
+url: creator/awi/
+status: hidden
+Category_Slug: institutions
+
+<div>
+<p><a class="usa-link" href="{filename}/pages/institutions.md"><span data-i18n="cat.institutions">Institutions</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="de">Alfred-Wegener-Institut, Helmholtz-Zentrum für Polar- und Meeresforschung Wir forschen zu Eis, Meer und Klima.</p>
+<p><a href="https://helmholtz.social/@awi" target="_blank" rel="noopener noreferrer">@awi@helmholtz.social</a> · <a href="https://www.youtube.com/channel/UCANsLK2kHR1w5q4dhDGE8vQ" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="7980">7,980</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="2863">2,863</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="awi@helmholtz.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="9CQOH3MW79Y" data-video-title="AWI Season´s Greetings 2026/2027"><img src="https://i.ytimg.com/vi/9CQOH3MW79Y/mqdefault.jpg" alt="AWI Season´s Greetings 2026/2027" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=9CQOH3MW79Y" target="_blank" rel="noopener noreferrer">AWI Season´s Greetings 2026/2027</a><time datetime="2026-12-14">2026-12-14</time></li><li><button type="button" data-video-id="-7_WAoo253w" data-video-title="Arctic Pulse 2027 (Project Teaser)"><img src="https://i.ytimg.com/vi/-7_WAoo253w/mqdefault.jpg" alt="Arctic Pulse 2027 (Project Teaser)" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=-7_WAoo253w" target="_blank" rel="noopener noreferrer">Arctic Pulse 2027 (Project Teaser)</a><time datetime="2026-12-07">2026-12-07</time></li><li><button type="button" data-video-id="zdyXr2CujnE" data-video-title="Melanie Bergmann klärt Plastik-Myhten auf"><img src="https://i.ytimg.com/vi/zdyXr2CujnE/mqdefault.jpg" alt="Melanie Bergmann klärt Plastik-Myhten auf" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/zdyXr2CujnE" target="_blank" rel="noopener noreferrer">Melanie Bergmann klärt Plastik-Myhten auf</a><time datetime="2026-07-06">2026-07-06</time></li><li><button type="button" data-video-id="lGmY0KJsk4o" data-video-title="More icebergs in the Arctic"><img src="https://i.ytimg.com/vi/lGmY0KJsk4o/mqdefault.jpg" alt="More icebergs in the Arctic" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/lGmY0KJsk4o" target="_blank" rel="noopener noreferrer">More icebergs in the Arctic</a><time datetime="2026-06-12">2026-06-12</time></li><li><button type="button" data-video-id="ZT8eC-V_Ba4" data-video-title="Flexible Research Platform"><img src="https://i.ytimg.com/vi/ZT8eC-V_Ba4/mqdefault.jpg" alt="Flexible Research Platform" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=ZT8eC-V_Ba4" target="_blank" rel="noopener noreferrer">Flexible Research Platform</a><time datetime="2026-05-11">2026-05-11</time></li></ul>
+<section data-creator-live="awi@helmholtz.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>
