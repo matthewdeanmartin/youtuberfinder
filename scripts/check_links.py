@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import argparse
 import sys
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urldefrag, urljoin, urlparse
@@ -59,8 +59,7 @@ def local_target(site_dir: Path, source: Path, url: str, siteurl_prefix: str = "
         path = unquote(parsed.path)
         # Strip the sub-path prefix (e.g. /youtuberfinder) so that
         # /youtuberfinder/theme/css/style.css resolves under site_dir directly.
-        if siteurl_prefix and path.startswith(siteurl_prefix):
-            path = path[len(siteurl_prefix):] or "/"
+        path = path.removeprefix(siteurl_prefix) or "/"
         target = site_dir / path.lstrip("/")
     elif parsed.path:
         target = source.parent / unquote(parsed.path)
@@ -76,6 +75,9 @@ def local_target(site_dir: Path, source: Path, url: str, siteurl_prefix: str = "
 def check_local_link(site_dir: Path, documents: dict[Path, LinkParser], link: Link, siteurl_prefix: str = "") -> str | None:
     target, fragment = local_target(site_dir, link.source, link.url, siteurl_prefix)
     rel_source = link.source.relative_to(site_dir)
+
+    if link.url.startswith("/") and not link.url.startswith(f"{siteurl_prefix}/"):
+        return f"{rel_source}: {link.url} -> outside the site, which is under {siteurl_prefix}/"
 
     if not target.exists():
         return f"{rel_source}: {link.url} -> missing local target {target}"
@@ -139,13 +141,13 @@ def main() -> int:
     parser.add_argument(
         "--siteurl",
         default="",
-        help="Sub-path prefix used in production (e.g. /youtuberfinder). "
-             "Must match the value passed to copy_static.py.",
+        help="The site's address in production. Links to it are checked as local links.",
     )
     args = parser.parse_args()
 
-    # Normalise: strip trailing slash, keep leading slash (or empty string).
-    siteurl_prefix = args.siteurl.rstrip("/")
+    siteurl = args.siteurl.rstrip("/")
+    siteurl_prefix = urlparse(siteurl).path
+    origin = siteurl.removesuffix(siteurl_prefix)
 
     site_dir = args.site_dir.resolve()
     if not site_dir.exists():
@@ -173,6 +175,8 @@ def main() -> int:
     print(f"Auditing {len(links)} links in {len(documents)} HTML documents...")
 
     for link in links:
+        if origin and f"{link.url}/".startswith(f"{siteurl}/"):
+            link = replace(link, url=link.url.removeprefix(origin))
         parsed = urlparse(link.url)
         if parsed.scheme in SKIPPED_SCHEMES:
             continue

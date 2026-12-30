@@ -1,25 +1,19 @@
 Title: Wojtek Żubr Boliński
 Date: 2026-06-20
 Slug: wojtek-zubr-bolinski
+Summary: Wojtek Żubr Boliński on YouTube and Mastodon (@mr_zvbr@kolektiva.social).
+Topics: yes
 save_as: creator/wojtek-zubr-bolinski/index.html
 url: creator/wojtek-zubr-bolinski/
 status: hidden
-Summary: Culture & Entertainment creator Wojtek Żubr Boliński on YouTube and Mastodon.
+Category_Slug: culture-entertainment
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Culture &amp; Entertainment</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/c/gilotynaTV" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://kolektiva.social/@mr_zvbr" target="_blank" rel="noopener noreferrer">@mr_zvbr@kolektiva.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>7,390</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>1995</strong></p>
-<p class="creator-profile__bio">Robię opiniotwórczy program o charakterze egalitarnym. Mimo, że to chyba bardziej prywatne niż gilotynowe konto, to i tak muszę ostrzec, że znajdziesz tu pewnie dużo polityki i innych nieprzyjemnych rzeczy. 🦬 Antifa shareholder 🦬 happiness manager at Żydokomuna 🦬 milkman of human kindness</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="mr_zvbr@kolektiva.social" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/wwKg5twDyAs" target="_blank" rel="noopener noreferrer">lekarze i piłkarze</a><time datetime="2026-07-02">2026-07-02</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/iIdEK5Jq3CY" target="_blank" rel="noopener noreferrer">ej też tak macie?</a><time datetime="2026-06-30">2026-06-30</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/mYf5Ov_TVGs" target="_blank" rel="noopener noreferrer">BoJack Horseman BEZ LITOŚCI o Izraelu</a><time datetime="2026-06-18">2026-06-18</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/B9gXZSmHRyc" target="_blank" rel="noopener noreferrer">Rabin Kahane, idol Ben-Gwira</a><time datetime="2026-06-10">2026-06-10</time></li><li class="video-card"><button type="button" class="video-card__play" data-video-id="U4sfWYa7o70" data-video-title="jedyny film o Ben-Gwirze, który musisz zobaczyć" aria-label="Play: jedyny film o Ben-Gwirze, który musisz zobaczyć"><img class="video-card__thumb" src="https://i.ytimg.com/vi/U4sfWYa7o70/mqdefault.jpg" alt="" loading="lazy" width="320" height="180" /><span class="video-card__badge" aria-hidden="true">▶</span></button><div class="video-card__meta"><a class="video-card__title" href="https://www.youtube.com/watch?v=U4sfWYa7o70" target="_blank" rel="noopener noreferrer">jedyny film o Ben-Gwirze, który musisz zobaczyć</a><time datetime="2026-06-07">2026-06-07</time></div></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="mr_zvbr@kolektiva.social" data-mastodon-url="https://kolektiva.social/@mr_zvbr"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/culture-entertainment.md"><span data-i18n="cat.culture-entertainment">Culture &amp; Entertainment</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="pl">Robię opiniotwórczy program o charakterze egalitarnym. Mimo, że to chyba bardziej prywatne niż gilotynowe konto, to i tak muszę ostrzec, że znajdziesz tu pewnie dużo polityki i innych nieprzyjemnych rzeczy. 🦬 Antifa shareholder 🦬 happiness manager at Żydokomuna 🦬 milkman of human kindness</p>
+<p><a href="https://kolektiva.social/@mr_zvbr" target="_blank" rel="noopener noreferrer">@mr_zvbr@kolektiva.social</a> · <a href="https://www.youtube.com/c/gilotynaTV" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="7390">7,390</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="1995">1,995</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="mr_zvbr@kolektiva.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="xTc1pdLdDmw" data-video-title="kolejne kłamstwa Donalda Tuska"><img src="https://i.ytimg.com/vi/xTc1pdLdDmw/mqdefault.jpg" alt="kolejne kłamstwa Donalda Tuska" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/xTc1pdLdDmw" target="_blank" rel="noopener noreferrer">kolejne kłamstwa Donalda Tuska</a><time datetime="2026-12-26">2026-12-26</time></li><li><button type="button" data-video-id="vPm1ayc2rxY" data-video-title="Rafał Brzoska"><img src="https://i.ytimg.com/vi/vPm1ayc2rxY/mqdefault.jpg" alt="Rafał Brzoska" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/vPm1ayc2rxY" target="_blank" rel="noopener noreferrer">Rafał Brzoska</a><time datetime="2026-12-23">2026-12-23</time></li><li><button type="button" data-video-id="5FR0HH_c68M" data-video-title="najbardziej tchórzliwa partia"><img src="https://i.ytimg.com/vi/5FR0HH_c68M/mqdefault.jpg" alt="najbardziej tchórzliwa partia" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=5FR0HH_c68M" target="_blank" rel="noopener noreferrer">najbardziej tchórzliwa partia</a><time datetime="2026-12-15">2026-12-15</time></li><li><button type="button" data-video-id="JOUoiPAYZsA" data-video-title="Dariusz Matecki influencerem"><img src="https://i.ytimg.com/vi/JOUoiPAYZsA/mqdefault.jpg" alt="Dariusz Matecki influencerem" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/JOUoiPAYZsA" target="_blank" rel="noopener noreferrer">Dariusz Matecki influencerem</a><time datetime="2026-12-14">2026-12-14</time></li><li><button type="button" data-video-id="mhqzr7_GLss" data-video-title="polityczny fikołek Elona"><img src="https://i.ytimg.com/vi/mhqzr7_GLss/mqdefault.jpg" alt="polityczny fikołek Elona" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=mhqzr7_GLss" target="_blank" rel="noopener noreferrer">polityczny fikołek Elona</a><time datetime="2026-10-18">2026-10-18</time></li></ul>
+<section data-creator-live="mr_zvbr@kolektiva.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

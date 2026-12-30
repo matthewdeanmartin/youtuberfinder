@@ -1,25 +1,19 @@
 Title: Linksfraktion Hamburg
 Date: 2026-06-20
 Slug: linksfraktion-hamburg
+Summary: Linksfraktion Hamburg on YouTube and Mastodon (@LinksfraktionHH@linke.social).
+Topics: yes
 save_as: creator/linksfraktion-hamburg/index.html
 url: creator/linksfraktion-hamburg/
 status: hidden
-Summary: Other creator Linksfraktion Hamburg on YouTube and Mastodon.
+Category_Slug: news-society
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Other</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCVl16j_SGBjNUUqeHGO1uRQ" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://linke.social/@LinksfraktionHH" target="_blank" rel="noopener noreferrer">@LinksfraktionHH@linke.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>511</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>251</strong></p>
-<p class="creator-profile__bio">Hamburgische Bürgerschaft since 2008. Offizieller Kanal.</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="LinksfraktionHH@linke.social" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/AEPx4xcgEjw" target="_blank" rel="noopener noreferrer">Die Eigentümerin hat kein Interesse am Erhalt der Schilleroper – unser Vorschlag: Enteignung prüfen!</a><time datetime="2026-06-19">2026-06-19</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/pcQcUjO3Hak" target="_blank" rel="noopener noreferrer">✋ Heute auf der Straße, morgen in der Bürgerschaft: Nein zu Regelanfrage und Berufsverboten! 🚫</a><time datetime="2026-06-16">2026-06-16</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/8Pns83cqEsE" target="_blank" rel="noopener noreferrer">Auf die Straße gegen Kürzungen an der Uni!</a><time datetime="2026-06-09">2026-06-09</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/gV80dUBxf0U" target="_blank" rel="noopener noreferrer">Hamburg sagt Nein zu Olympia!</a><time datetime="2026-06-07">2026-06-07</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/qU2scLx3KcQ" target="_blank" rel="noopener noreferrer">✌️ Hamburg bleibt stabil NOlympia! Heike Sudmann sagt Danke und blickt schon mal nach vorn  ✊</a><time datetime="2026-05-31">2026-05-31</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="LinksfraktionHH@linke.social" data-mastodon-url="https://linke.social/@LinksfraktionHH"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/news-society.md"><span data-i18n="cat.news-society">News, Politics &amp; Society</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="de">Hamburgische Bürgerschaft since 2008. Offizieller Kanal.</p>
+<p><a href="https://linke.social/@LinksfraktionHH" target="_blank" rel="noopener noreferrer">@LinksfraktionHH@linke.social</a> · <a href="https://www.youtube.com/channel/UCVl16j_SGBjNUUqeHGO1uRQ" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="511">511</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="251">251</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="LinksfraktionHH@linke.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="bv0NzwEVmuM" data-video-title="Es reicht! Kürzt Euch doch selber! Warum wir gegen den Haushaltsentwurf von SPD und Grünen stimmen"><img src="https://i.ytimg.com/vi/bv0NzwEVmuM/mqdefault.jpg" alt="Es reicht! Kürzt Euch doch selber! Warum wir gegen den Haushaltsentwurf von SPD und Grünen stimmen" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=bv0NzwEVmuM" target="_blank" rel="noopener noreferrer">Es reicht! Kürzt Euch doch selber! Warum wir gegen den Haushaltsentwurf von SPD und Grünen stimmen</a><time datetime="2026-12-21">2026-12-21</time></li><li><button type="button" data-video-id="D-9E07jnqm0" data-video-title="Polizei-Einschüchterung gegen GenZ-Proteste"><img src="https://i.ytimg.com/vi/D-9E07jnqm0/mqdefault.jpg" alt="Polizei-Einschüchterung gegen GenZ-Proteste" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/D-9E07jnqm0" target="_blank" rel="noopener noreferrer">Polizei-Einschüchterung gegen GenZ-Proteste</a><time datetime="2026-12-09">2026-12-09</time></li><li><button type="button" data-video-id="MHZODEuvkVo" data-video-title="David Stoop: Demokratischer Widerstand ist notwendig!"><img src="https://i.ytimg.com/vi/MHZODEuvkVo/mqdefault.jpg" alt="David Stoop: Demokratischer Widerstand ist notwendig!" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=MHZODEuvkVo" target="_blank" rel="noopener noreferrer">David Stoop: Demokratischer Widerstand ist notwendig!</a><time datetime="2026-12-07">2026-12-07</time></li><li><button type="button" data-video-id="UwNd8N00p_I" data-video-title="Rettet die Integrationszentren!"><img src="https://i.ytimg.com/vi/UwNd8N00p_I/mqdefault.jpg" alt="Rettet die Integrationszentren!" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/UwNd8N00p_I" target="_blank" rel="noopener noreferrer">Rettet die Integrationszentren!</a><time datetime="2026-12-06">2026-12-06</time></li><li><button type="button" data-video-id="0eoULeWdGVw" data-video-title="GenZ regelt: Am 12. Dezember in Hamburg wieder auf die Straße!"><img src="https://i.ytimg.com/vi/0eoULeWdGVw/mqdefault.jpg" alt="GenZ regelt: Am 12. Dezember in Hamburg wieder auf die Straße!" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/0eoULeWdGVw" target="_blank" rel="noopener noreferrer">GenZ regelt: Am 12. Dezember in Hamburg wieder auf die Straße!</a><time datetime="2026-12-04">2026-12-04</time></li></ul>
+<section data-creator-live="LinksfraktionHH@linke.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

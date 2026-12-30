@@ -1,124 +1,86 @@
-"""Heuristic language detection shared by the publish pipeline and the
-stand-alone ``scripts/detect_language.py`` tool.
+"""Heuristic language labels for creators, without dependencies.
 
-The directory is English-only, so the job here is narrow: decide whether a
-creator's name + bio is primarily English, and reject the rest. We classify in
-two stages, both dependency-free:
+Every language is welcome in the directory. The label only drives the site's
+language filter, so a wrong guess hides nobody by default. Two stages:
 
-1. **Script test** — a high CJK ratio means Japanese ("ja").
-2. **Stopword test** — for Latin-script text, count short, highly
-   language-specific function words (der/und/für, het/een/voor, ...). These
-   dominate real sentences but almost never appear in English bios, so even a
-   couple of hits is strong evidence the account is not English. This matters
-   because Wikidata contributes many German, Dutch, French and Spanish
-   institutional accounts whose bios would otherwise be assumed English.
+1. **Script test**: kana means Japanese, hangul Korean, Cyrillic Russian, etc.
+2. **Function words**: for Latin script, count short words that are common in
+   one language ("und", "avec", "dla") and compare with the English count.
 
-Returns a BCP 47 base tag ("en", "ja", "de", "nl", "fr", "es"). The publish
-pipeline keeps only "en"; every other tag is dropped from the English-only
-directory.
+Bios are short, so some guesses are wrong. Correct them with a ``language`` key
+in ``data/category_overrides.json``. Returns a BCP 47 base tag such as "de".
 """
 from __future__ import annotations
 
 import re
 import unicodedata
+from collections import Counter
 
-# Function words that are common in the target language and rare in English.
-# Kept short and unambiguous; an English bio essentially never accumulates two
-# of these. Order matters only for reporting — scoring picks the highest count.
 STOPWORDS: dict[str, frozenset[str]] = {
-    "de": frozenset({
-        "der", "die", "das", "und", "für", "den", "dem", "des", "ein", "eine",
-        "ist", "von", "mit", "sich", "auf", "im", "zu", "wir", "uns", "unsere",
-        "nicht", "auch", "über", "oder", "aus", "bei", "wird", "werden", "hier",
-    }),
-    "nl": frozenset({
-        "het", "een", "voor", "wij", "onze", "van", "met", "niet", "ook", "naar",
-        "zijn", "wordt", "worden", "deze", "dit", "tussen", "over", "bij", "uit",
-    }),
-    # French/Spanish deliberately omit short words that collide with English or
-    # appear as English fragments ("la", "le", "des", "que", "en", "no", "su",
-    # "se", "un"). Only function words that are unambiguous in running French /
-    # Spanish text remain, so an English bio won't accumulate two of them.
-    "fr": frozenset({
-        "les", "une", "pour", "nous", "vous", "avec", "dans", "sur", "est",
-        "sont", "pas", "qui", "plus", "aux", "notre", "votre", "cette",
-        "depuis", "leur", "ses", "ces", "été",
-    }),
-    "es": frozenset({
-        "los", "las", "una", "para", "con", "por", "del", "como", "más",
-        "nuestra", "nuestro", "somos", "este", "esta", "desde", "está",
-        "también", "pero", "sus", "comunicación",
-    }),
+    language: frozenset(words.split())
+    for language, words in {
+        "en": "the and of for with is are to in on we our you your by from at my about this that it as be not an "
+              "who all have has i'm it's",
+        "de": "der die das und für den dem des ein eine ist von mit sich auf im zu wir uns unsere nicht auch über "
+              "oder aus bei wird werden hier am zum zur seit ich vom offizieller deutsche deutschen",
+        "nl": "het een voor wij onze van met niet ook naar zijn wordt worden deze dit tussen bij uit",
+        "fr": "les une pour nous vous avec dans sur est sont pas qui plus aux notre votre cette depuis leur ses ces "
+              "été du et le la des au compte officiel",
+        "es": "los las una para con por del como más nuestra nuestro somos este esta desde está también pero sus "
+              "comunicación el en es y que",
+        "pt": "uma para com por não mais nossa nosso somos são também do da dos das em os ao pela pelo",
+        "it": "gli una per con del della delle dei nel nella che sono non più anche il di e è dal al",
+        "ca": "els les una per amb del som aquest aquesta més també dels i el al les",
+        "pl": "się nie jest dla oraz przez jak na z w o od do i",
+        "da": "og af til med på der ikke fra et det er en vi",
+        "sv": "och att för med på av är som inte från ett det vi",
+        "cs": "je pro na se že jako nebo podle a v o",
+    }.items()
 }
 
-# Two or more matching function words is a confident non-English signal; one
-# stray word (e.g. an English bio that says "von Neumann") is not enough.
+# Two or more matching function words is a confident signal; one stray word
+# (an English bio that says "von Neumann") is not enough.
 STOPWORD_THRESHOLD = 2
 
-_WORD_RE = re.compile(r"[a-zàâäçéèêëîïôöùûüáíóúñ]+", re.IGNORECASE)
+_WORD_RE = re.compile(r"[^\W\d_]+(?:['’](?:s|m))?")
+_NOISE_RE = re.compile(r"https?://\s?\S+|[@#]\s?\S+|\S+\.\S+")
+
+_SCRIPTS = {
+    "HIRAGANA": "ja", "KATAKANA": "ja", "HANGUL": "ko", "CJK": "zh",
+    "CYRILLIC": "ru", "ARABIC": "ar", "HEBREW": "he", "GREEK": "el",
+    "THAI": "th", "DEVANAGARI": "hi",
+}
 
 
-def cjk_ratio(text: str) -> float:
-    """Fraction of *letter* codepoints that are CJK / kana / hangul."""
-    if not text:
-        return 0.0
-    letters = [c for c in text if unicodedata.category(c).startswith("L")]
-    if not letters:
-        return 0.0
-    cjk = [
-        c
-        for c in letters
-        if (
-            "　" <= c <= "鿿"  # CJK unified + kana blocks
-            or "가" <= c <= "퟿"  # Hangul
-            or "豈" <= c <= "﫿"  # CJK compatibility
-            or "㐀" <= c <= "䶿"  # CJK extension A
-        )
-    ]
-    return len(cjk) / len(letters)
+def _script_language(text: str) -> str | None:
+    """The language of the main non-Latin script, if it carries the text."""
+    letters = [char for char in text if char.isalpha()]
+    counts = Counter(_SCRIPTS.get(unicodedata.name(char, "").split(" ")[0]) for char in letters)
+    counts.pop(None, None)
+    # A few decorative glyphs in an English bio do not count.
+    if counts.total() < 4 or counts.total() <= 0.15 * len(letters):
+        return None
+    # Japanese mixes kanji with kana; Chinese has no kana at all.
+    return "ja" if counts["ja"] else counts.most_common(1)[0][0]
 
 
 def _stopword_language(text: str) -> str | None:
-    """Return the best-matching non-English language tag, or ``None`` if the
-    text doesn't reach the threshold for any of them (i.e. treat as English)."""
-    tokens = set(_WORD_RE.findall(text.casefold()))
-    if not tokens:
-        return None
-    best_lang: str | None = None
-    best_hits = STOPWORD_THRESHOLD - 1
-    for lang, words in STOPWORDS.items():
-        hits = len(tokens & words)
-        if hits > best_hits:
-            best_hits, best_lang = hits, lang
-    return best_lang
+    """Best-matching language other than English, or ``None`` if English wins."""
+    tokens = set(_WORD_RE.findall(_NOISE_RE.sub(" ", text).casefold().replace("’", "'")))
+    hits = {language: len(tokens & words) for language, words in STOPWORDS.items()}
+    english = hits.pop("en")
+    best = max(hits, key=lambda language: hits[language])
+    return best if hits[best] >= STOPWORD_THRESHOLD and hits[best] > english else None
 
 
 def detect_language(creator: dict) -> str:
     """Return a BCP 47 base language tag for the creator."""
     name = creator.get("name") or ""
     description = creator.get("description") or ""
-
-    # RSS-bot accounts on rss-mstdn.studiofreesia.com always append Japanese
-    # boilerplate to the description; only trust the channel name for those.
-    is_rss_bot = "rss-mstdn.studiofreesia.com" in (creator.get("mastodon_acct") or "")
-    if is_rss_bot:
-        text = name
-    else:
-        # Weight name heavily: repeat it 5 times so a Japanese name wins over
-        # an incidental CJK character in an otherwise English description.
-        text = (name + " ") * 5 + description
-
-    # A high CJK *ratio* alone is fooled by very short text — one kanji in a
-    # repeated two-word name clears 0.15. Require a handful of CJK letters in
-    # absolute terms too, so an English bio with a single decorative CJK glyph
-    # (e.g. "NPR Music 🎵" mirror accounts) isn't mislabelled Japanese.
-    cjk_letters = sum(1 for c in (name + " " + description) if cjk_ratio(c) == 1.0)
-    if cjk_ratio(text) > 0.15 and cjk_letters >= 4:
-        return "ja"
-    # The name is repeated above, which would over-count a stopword that happens
-    # to sit in the name. Run the European-language test on the *raw* name + bio
-    # so word counts reflect the real text.
-    european = _stopword_language(f"{name} {description}")
-    if european is not None:
-        return european
-    return "en"
+    # Accounts on this server always end their bio with Japanese boilerplate,
+    # so only the channel name says anything about the channel.
+    if "rss-mstdn.studiofreesia.com" in (creator.get("mastodon_acct") or ""):
+        description = ""
+    # Styled Unicode letters ("𝗢𝗳𝗳") become plain ones.
+    text = unicodedata.normalize("NFKC", f"{name} {description}")
+    return _script_language(text) or _stopword_language(text) or "en"

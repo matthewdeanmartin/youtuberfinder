@@ -61,7 +61,7 @@ def site_path_for_url(site_dir: Path, url: str, siteurl_prefix: str = "") -> Pat
     if not path or path == "/":
         return site_dir / "index.html"
 
-    # Strip the sub-path prefix injected by copy_static.py (e.g. /youtuberfinder)
+    # Strip the sub-path prefix (e.g. /youtuberfinder)
     # so that /youtuberfinder/theme/css/style.css resolves to
     # <site_dir>/theme/css/style.css instead of <site_dir>/youtuberfinder/theme/…
     if siteurl_prefix and path.startswith(siteurl_prefix):
@@ -81,7 +81,7 @@ def main() -> int:
         "--siteurl",
         default="",
         help="Sub-path prefix used in production (e.g. /youtuberfinder). "
-             "Must match the value passed to copy_static.py.",
+             "Absolute URLs are left to check_links.py.",
     )
     args = parser.parse_args()
 

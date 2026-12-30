@@ -1,25 +1,19 @@
 Title: MÄNNI
 Date: 2026-06-20
 Slug: manni
+Summary: MÄNNI on YouTube and Mastodon (@mnni@krassestegang.social).
+Topics: yes
 save_as: creator/manni/index.html
 url: creator/manni/
 status: hidden
-Summary: Other creator MÄNNI on YouTube and Mastodon.
+Category_Slug: music
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Other</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCOn6-c1yvTJBRLSrNXsZaYQ" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://krassestegang.social/@mnni" target="_blank" rel="noopener noreferrer">@mnni@krassestegang.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>932</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>158</strong></p>
-<p class="creator-profile__bio">Melancholischer Punkrock aus Aachen</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="mnni@krassestegang.social" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/N0Iv5mnSkOc" target="_blank" rel="noopener noreferrer">»Wieder Zwei«  im Stream und das komplette Video bei YouTube. #newmusic #musik #emotional #guitar</a><time datetime="2026-02-21">2026-02-21</time></li><li class="video-card"><button type="button" class="video-card__play" data-video-id="yG9B9P5bSbA" data-video-title="MÄNNI  - Wieder Zwei" aria-label="Play: MÄNNI  - Wieder Zwei"><img class="video-card__thumb" src="https://i.ytimg.com/vi/yG9B9P5bSbA/mqdefault.jpg" alt="" loading="lazy" width="320" height="180" /><span class="video-card__badge" aria-hidden="true">▶</span></button><div class="video-card__meta"><a class="video-card__title" href="https://www.youtube.com/watch?v=yG9B9P5bSbA" target="_blank" rel="noopener noreferrer">MÄNNI  - Wieder Zwei</a><time datetime="2026-02-18">2026-02-18</time></div></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/hd4TLMApPNw" target="_blank" rel="noopener noreferrer">karneval nüchtern</a><time datetime="2026-02-15">2026-02-15</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/JhUUaT4HxDE" target="_blank" rel="noopener noreferrer">Wieder Zwei - neuer Song</a><time datetime="2026-02-13">2026-02-13</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/meMaPXFiIyk" target="_blank" rel="noopener noreferrer">Alle Jahre wieder 🤡#karneval #Karneval #kölnkarneval #alkohol #alaaf</a><time datetime="2026-02-12">2026-02-12</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="mnni@krassestegang.social" data-mastodon-url="https://krassestegang.social/@mnni"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/music.md"><span data-i18n="cat.music">Music</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="de">Melancholischer Punkrock aus Aachen</p>
+<p><a href="https://krassestegang.social/@mnni" target="_blank" rel="noopener noreferrer">@mnni@krassestegang.social</a> · <a href="https://www.youtube.com/channel/UCOn6-c1yvTJBRLSrNXsZaYQ" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="932">932</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="158">158</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="mnni@krassestegang.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="N0Iv5mnSkOc" data-video-title="»Wieder Zwei«  im Stream und das komplette Video bei YouTube. #newmusic #musik #emotional #guitar"><img src="https://i.ytimg.com/vi/N0Iv5mnSkOc/mqdefault.jpg" alt="»Wieder Zwei«  im Stream und das komplette Video bei YouTube. #newmusic #musik #emotional #guitar" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/N0Iv5mnSkOc" target="_blank" rel="noopener noreferrer">»Wieder Zwei«  im Stream und das komplette Video bei YouTube. #newmusic #musik #emotional #guitar</a><time datetime="2026-02-21">2026-02-21</time></li><li><button type="button" data-video-id="yG9B9P5bSbA" data-video-title="MÄNNI  - Wieder Zwei"><img src="https://i.ytimg.com/vi/yG9B9P5bSbA/mqdefault.jpg" alt="MÄNNI  - Wieder Zwei" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=yG9B9P5bSbA" target="_blank" rel="noopener noreferrer">MÄNNI  - Wieder Zwei</a><time datetime="2026-02-18">2026-02-18</time></li><li><button type="button" data-video-id="hd4TLMApPNw" data-video-title="karneval nüchtern"><img src="https://i.ytimg.com/vi/hd4TLMApPNw/mqdefault.jpg" alt="karneval nüchtern" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/hd4TLMApPNw" target="_blank" rel="noopener noreferrer">karneval nüchtern</a><time datetime="2026-02-15">2026-02-15</time></li><li><button type="button" data-video-id="JhUUaT4HxDE" data-video-title="Wieder Zwei - neuer Song"><img src="https://i.ytimg.com/vi/JhUUaT4HxDE/mqdefault.jpg" alt="Wieder Zwei - neuer Song" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/JhUUaT4HxDE" target="_blank" rel="noopener noreferrer">Wieder Zwei - neuer Song</a><time datetime="2026-02-13">2026-02-13</time></li><li><button type="button" data-video-id="meMaPXFiIyk" data-video-title="Alle Jahre wieder 🤡#karneval #Karneval #kölnkarneval #alkohol #alaaf"><img src="https://i.ytimg.com/vi/meMaPXFiIyk/mqdefault.jpg" alt="Alle Jahre wieder 🤡#karneval #Karneval #kölnkarneval #alkohol #alaaf" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/meMaPXFiIyk" target="_blank" rel="noopener noreferrer">Alle Jahre wieder 🤡#karneval #Karneval #kölnkarneval #alkohol #alaaf</a><time datetime="2026-02-12">2026-02-12</time></li></ul>
+<section data-creator-live="mnni@krassestegang.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

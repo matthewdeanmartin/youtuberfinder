@@ -1,25 +1,19 @@
 Title: Berliner Stadtreinigung
 Date: 2026-06-20
 Slug: berliner-stadtreinigung
+Summary: Berliner Stadtreinigung on YouTube and Mastodon (@BSR@berlin.social).
+Topics: yes
 save_as: creator/berliner-stadtreinigung/index.html
 url: creator/berliner-stadtreinigung/
 status: hidden
-Summary: Culture & Entertainment creator Berliner Stadtreinigung on YouTube and Mastodon.
+Category_Slug: other
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Culture &amp; Entertainment</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UC-rrVnVK-rODVphBFiba_ug" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://berlin.social/@BSR" target="_blank" rel="noopener noreferrer">@BSR@berlin.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>2,290</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>848</strong></p>
-<p class="creator-profile__bio">Berliner Stadtreinigung - Germany&#x27;s largest municipal waste management company <a href="https://bsr.de" target="_blank" rel="noopener noreferrer">https://bsr.de</a></p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="BSR@berlin.social" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/1sEWUxqcsL0" target="_blank" rel="noopener noreferrer">Müll in den Eimer: Feiern wir! 🥳</a><time datetime="2026-07-11">2026-07-11</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/RMqpSQZoZYc" target="_blank" rel="noopener noreferrer">Mülle-Tipp 3 💡</a><time datetime="2026-07-01">2026-07-01</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/j4FXycn2xIw" target="_blank" rel="noopener noreferrer">Tag der Müllabfuhr 2026 🧡</a><time datetime="2026-06-17">2026-06-17</time></li><li class="video-card"><button type="button" class="video-card__play" data-video-id="tsCkIJCWTtk" data-video-title="Interview: BSR-Ingenieur" aria-label="Play: Interview: BSR-Ingenieur"><img class="video-card__thumb" src="https://i.ytimg.com/vi/tsCkIJCWTtk/mqdefault.jpg" alt="" loading="lazy" width="320" height="180" /><span class="video-card__badge" aria-hidden="true">▶</span></button><div class="video-card__meta"><a class="video-card__title" href="https://www.youtube.com/watch?v=tsCkIJCWTtk" target="_blank" rel="noopener noreferrer">Interview: BSR-Ingenieur</a><time datetime="2026-06-11">2026-06-11</time></div></li><li class="video-card"><button type="button" class="video-card__play" data-video-id="234EnIn52xo" data-video-title="Interview: BSR-Kraftwerksmeister" aria-label="Play: Interview: BSR-Kraftwerksmeister"><img class="video-card__thumb" src="https://i.ytimg.com/vi/234EnIn52xo/mqdefault.jpg" alt="" loading="lazy" width="320" height="180" /><span class="video-card__badge" aria-hidden="true">▶</span></button><div class="video-card__meta"><a class="video-card__title" href="https://www.youtube.com/watch?v=234EnIn52xo" target="_blank" rel="noopener noreferrer">Interview: BSR-Kraftwerksmeister</a><time datetime="2026-06-11">2026-06-11</time></div></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="BSR@berlin.social" data-mastodon-url="https://berlin.social/@BSR"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/other.md"><span data-i18n="cat.other">Other</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="de">Berliner Stadtreinigung - Germany&#x27;s largest municipal waste management company <a href="https://bsr.de" target="_blank" rel="noopener noreferrer">https://bsr.de</a></p>
+<p><a href="https://berlin.social/@BSR" target="_blank" rel="noopener noreferrer">@BSR@berlin.social</a> · <a href="https://www.youtube.com/channel/UC-rrVnVK-rODVphBFiba_ug" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="2290">2,290</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="848">848</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="BSR@berlin.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="b5AeiRVk22Y" data-video-title="Geschenkpapier richtig entsorgen 🎁"><img src="https://i.ytimg.com/vi/b5AeiRVk22Y/mqdefault.jpg" alt="Geschenkpapier richtig entsorgen 🎁" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/b5AeiRVk22Y" target="_blank" rel="noopener noreferrer">Geschenkpapier richtig entsorgen 🎁</a><time datetime="2026-12-25">2026-12-25</time></li><li><button type="button" data-video-id="5s7VIP1nwrM" data-video-title="Heiße Schlitten für kalte Tage 🚚 ❄"><img src="https://i.ytimg.com/vi/5s7VIP1nwrM/mqdefault.jpg" alt="Heiße Schlitten für kalte Tage 🚚 ❄" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/5s7VIP1nwrM" target="_blank" rel="noopener noreferrer">Heiße Schlitten für kalte Tage 🚚 ❄</a><time datetime="2026-12-18">2026-12-18</time></li><li><button type="button" data-video-id="k1wNbcEwf-Q" data-video-title="Mülle-Tipp 7: Gefrorene Biotonnen 💡"><img src="https://i.ytimg.com/vi/k1wNbcEwf-Q/mqdefault.jpg" alt="Mülle-Tipp 7: Gefrorene Biotonnen 💡" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/k1wNbcEwf-Q" target="_blank" rel="noopener noreferrer">Mülle-Tipp 7: Gefrorene Biotonnen 💡</a><time datetime="2026-12-15">2026-12-15</time></li><li><button type="button" data-video-id="Nzif8WoTP-A" data-video-title="BSR-Salzlager 🧂"><img src="https://i.ytimg.com/vi/Nzif8WoTP-A/mqdefault.jpg" alt="BSR-Salzlager 🧂" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/Nzif8WoTP-A" target="_blank" rel="noopener noreferrer">BSR-Salzlager 🧂</a><time datetime="2026-12-11">2026-12-11</time></li><li><button type="button" data-video-id="6TGz-L7-2OQ" data-video-title="Schmutzige Fragen? Saubere Antworten! Teil 2 📞"><img src="https://i.ytimg.com/vi/6TGz-L7-2OQ/mqdefault.jpg" alt="Schmutzige Fragen? Saubere Antworten! Teil 2 📞" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/6TGz-L7-2OQ" target="_blank" rel="noopener noreferrer">Schmutzige Fragen? Saubere Antworten! Teil 2 📞</a><time datetime="2026-11-24">2026-11-24</time></li></ul>
+<section data-creator-live="BSR@berlin.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

@@ -1,25 +1,19 @@
 Title: Software Defined Talk
 Date: 2026-06-20
 Slug: software-defined-talk
+Summary: Software Defined Talk on YouTube and Mastodon (@softwaredefinedtalk@hachyderm.io).
+Topics: yes
 save_as: creator/software-defined-talk/index.html
 url: creator/software-defined-talk/
 status: hidden
-Summary: Technology & Computing creator Software Defined Talk on YouTube and Mastodon.
+Category_Slug: technology
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Technology &amp; Computing</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/@softwaredefinedtalk/live" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://hachyderm.io/@softwaredefinedtalk" target="_blank" rel="noopener noreferrer">@softwaredefinedtalk@hachyderm.io</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>371</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>99</strong></p>
-<p class="creator-profile__bio">A weekly podcast covering all the news and events in Enterprise Software and Cloud Computing. Threads: @ softwaredefinedtalk</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="softwaredefinedtalk@hachyderm.io" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card"><button type="button" class="video-card__play" data-video-id="vqlfGZixRs0" data-video-title="Welcome to our live show!" aria-label="Play: Welcome to our live show!"><img class="video-card__thumb" src="https://i.ytimg.com/vi/vqlfGZixRs0/mqdefault.jpg" alt="" loading="lazy" width="320" height="180" /><span class="video-card__badge" aria-hidden="true">▶</span></button><div class="video-card__meta"><a class="video-card__title" href="https://www.youtube.com/watch?v=vqlfGZixRs0" target="_blank" rel="noopener noreferrer">Welcome to our live show!</a><time datetime="2026-06-24">2026-06-24</time></div></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/PrW5psv_TOA" target="_blank" rel="noopener noreferrer">Cloud Console Perfection</a><time datetime="2026-06-18">2026-06-18</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/iQnI1jnDd4I" target="_blank" rel="noopener noreferrer">We Are Developers: US Edition in San Jose</a><time datetime="2026-06-18">2026-06-18</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/uaM0waetNXU" target="_blank" rel="noopener noreferrer">Uploading Podcasts to Overcast</a><time datetime="2026-06-18">2026-06-18</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/5qTD304taUQ" target="_blank" rel="noopener noreferrer">NVIDIA&#x27;s Local Inference Hedge</a><time datetime="2026-06-18">2026-06-18</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="softwaredefinedtalk@hachyderm.io" data-mastodon-url="https://hachyderm.io/@softwaredefinedtalk"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/technology.md"><span data-i18n="cat.technology">Technology &amp; Computing</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="en">A weekly podcast covering all the news and events in Enterprise Software and Cloud Computing. Threads: @ softwaredefinedtalk</p>
+<p><a href="https://hachyderm.io/@softwaredefinedtalk" target="_blank" rel="noopener noreferrer">@softwaredefinedtalk@hachyderm.io</a> · <a href="https://www.youtube.com/@softwaredefinedtalk/live" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="371">371</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="99">99</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="softwaredefinedtalk@hachyderm.io" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="6cEBB82p3QY" data-video-title="Episode 603: It&#x27;s the Robot&#x27;s Fault"><img src="https://i.ytimg.com/vi/6cEBB82p3QY/mqdefault.jpg" alt="Episode 603: It&#x27;s the Robot&#x27;s Fault" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=6cEBB82p3QY" target="_blank" rel="noopener noreferrer">Episode 603: It&#x27;s the Robot&#x27;s Fault</a><time datetime="2026-12-17">2026-12-17</time></li><li><button type="button" data-video-id="Obvuktee3wo" data-video-title="Welcome to our live show!"><img src="https://i.ytimg.com/vi/Obvuktee3wo/mqdefault.jpg" alt="Welcome to our live show!" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=Obvuktee3wo" target="_blank" rel="noopener noreferrer">Welcome to our live show!</a><time datetime="2026-12-15">2026-12-15</time></li><li><button type="button" data-video-id="MAukFXxOQN0" data-video-title="Episode 602: It&#x27;s the Outcome Machine ·"><img src="https://i.ytimg.com/vi/MAukFXxOQN0/mqdefault.jpg" alt="Episode 602: It&#x27;s the Outcome Machine ·" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=MAukFXxOQN0" target="_blank" rel="noopener noreferrer">Episode 602: It&#x27;s the Outcome Machine ·</a><time datetime="2026-12-10">2026-12-10</time></li><li><button type="button" data-video-id="Scj4sJrSVhk" data-video-title="Episode 601: The Store Brand Model"><img src="https://i.ytimg.com/vi/Scj4sJrSVhk/mqdefault.jpg" alt="Episode 601: The Store Brand Model" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=Scj4sJrSVhk" target="_blank" rel="noopener noreferrer">Episode 601: The Store Brand Model</a><time datetime="2026-12-03">2026-12-03</time></li><li><button type="button" data-video-id="fPF1QKDjEq0" data-video-title="Episode 600: AI Show and Tell"><img src="https://i.ytimg.com/vi/fPF1QKDjEq0/mqdefault.jpg" alt="Episode 600: AI Show and Tell" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=fPF1QKDjEq0" target="_blank" rel="noopener noreferrer">Episode 600: AI Show and Tell</a><time datetime="2026-11-24">2026-11-24</time></li></ul>
+<section data-creator-live="softwaredefinedtalk@hachyderm.io"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

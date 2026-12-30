@@ -35,36 +35,38 @@ stubs:
 
 build: generate-pages html
 
-html:
+theme:
+	npm run --silent theme
+
+html: theme
 	$(UV) run pelican "$(INPUTDIR)" -o "$(OUTPUTDIR)" -s "$(CONFFILE)" $(PELICANOPTS)
+	$(UV) run python scripts/add_csp.py --site-dir "$(OUTPUTDIR)"
 
 clean:
 	$(UV) run python -c "import shutil; shutil.rmtree('output', ignore_errors=True)"
 
-serve:
+serve: theme
 	$(UV) run pelican -l "$(INPUTDIR)" -o "$(OUTPUTDIR)" -s "$(CONFFILE)" $(PELICANOPTS)
 
-devserver:
+devserver: theme
 	$(UV) run pelican -lr "$(INPUTDIR)" -o "$(OUTPUTDIR)" -s "$(CONFFILE)" $(PELICANOPTS)
 
-publish:
+publish: theme
 	$(UV) run pelican "$(INPUTDIR)" -o "$(OUTPUTDIR)" -s "$(PUBLISHCONF)" $(PELICANOPTS)
+	$(UV) run python scripts/add_csp.py --site-dir "$(OUTPUTDIR)"
 
 # Build with production settings then run all quality gates — mirrors GHA exactly.
 # Uses publishconf.py (RELATIVE_URLS=False, feeds enabled) so the same HTML
 # that will be deployed is validated.
-quality-python: publish copy-static
+quality-python: publish
 	$(UV) run python -m unittest discover -s tests
 	$(UV) run python scripts/check_pelican_artifacts.py --site-dir "$(OUTPUTDIR)" --siteurl /youtuberfinder
-	$(UV) run python scripts/check_links.py --site-dir "$(OUTPUTDIR)" --internal-only --siteurl /youtuberfinder
+	$(UV) run python scripts/check_links.py --site-dir "$(OUTPUTDIR)" --internal-only --siteurl https://matthewdeanmartin.github.io/youtuberfinder
 
-quality-node: publish copy-static
+quality-node: publish
+	node --test "tests/*.test.mjs"
 	npm run quality
 
 quality: build quality-python quality-node
 
-copy-static:
-	$(UV) run python scripts/copy_static.py /youtuberfinder
-	$(UV) run python scripts/add_csp.py --site-dir "$(OUTPUTDIR)"
-
-.PHONY: help generate-pages stubs build html clean serve devserver publish copy-static quality-python quality-node quality
+.PHONY: help generate-pages stubs build html clean serve devserver publish theme quality-python quality-node quality

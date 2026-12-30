@@ -1,25 +1,19 @@
 Title: Anil Dash
 Date: 2026-06-20
 Slug: anil-dash
+Summary: Anil Dash on YouTube and Mastodon (@anildash@me.dm).
+Topics: yes
 save_as: creator/anil-dash/index.html
 url: creator/anil-dash/
 status: hidden
-Summary: Other creator Anil Dash on YouTube and Mastodon.
+Category_Slug: technology
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Other</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCBfllR2TkTTrNPOQ6C8iEHA" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://me.dm/@anildash" target="_blank" rel="noopener noreferrer">@anildash@me.dm</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>834</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>40925</strong></p>
-<p class="creator-profile__bio">I&#x27;m a big fan of being a big fan of things. you can email me at a@anildash.com or SMS/signal at +1 646 541 5843. kind but not nice. # tfr</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="anildash@me.dm" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/9xciZefxIow" target="_blank" rel="noopener noreferrer">Who do you have to kill to become a partner at A16Z?</a><time datetime="2026-06-01">2026-06-01</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/6RP7uYcicAU" target="_blank" rel="noopener noreferrer">Why did @hankschannelget those Artemis photos from Flickr?</a><time datetime="2026-05-01">2026-05-01</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/srmhGVypKuw" target="_blank" rel="noopener noreferrer">Will tech workers pay a price for speaking up about ICE? Yes. Do it anyway.</a><time datetime="2026-01-28">2026-01-28</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/8ulx8GjzCdY" target="_blank" rel="noopener noreferrer">Wikipedia at 25: More important than ever — and at risk</a><time datetime="2026-01-16">2026-01-16</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/VM76c-ve9_o" target="_blank" rel="noopener noreferrer">How the hell do you have a tech career in 2026?</a><time datetime="2026-01-11">2026-01-11</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="anildash@me.dm" data-mastodon-url="https://me.dm/@anildash"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/technology.md"><span data-i18n="cat.technology">Technology &amp; Computing</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="en">I&#x27;m a big fan of being a big fan of things. you can email me at a@anildash.com or SMS/signal at +1 646 541 5843. kind but not nice. # tfr</p>
+<p><a href="https://me.dm/@anildash" target="_blank" rel="noopener noreferrer">@anildash@me.dm</a> · <a href="https://www.youtube.com/channel/UCBfllR2TkTTrNPOQ6C8iEHA" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="834">834</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="40925">40,925</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="anildash@me.dm" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="iOC_2Tze6ww" data-video-title="The obvious lie around Jensen&#x27;s return"><img src="https://i.ytimg.com/vi/iOC_2Tze6ww/mqdefault.jpg" alt="The obvious lie around Jensen&#x27;s return" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/iOC_2Tze6ww" target="_blank" rel="noopener noreferrer">The obvious lie around Jensen&#x27;s return</a><time datetime="2026-11-24">2026-11-24</time></li><li><button type="button" data-video-id="8zXN-JzjkgY" data-video-title="Dashboard Touch — free open source Touch ID alternative for your Mac"><img src="https://i.ytimg.com/vi/8zXN-JzjkgY/mqdefault.jpg" alt="Dashboard Touch — free open source Touch ID alternative for your Mac" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=8zXN-JzjkgY" target="_blank" rel="noopener noreferrer">Dashboard Touch — free open source Touch ID alternative for your Mac</a><time datetime="2026-08-19">2026-08-19</time></li><li><button type="button" data-video-id="9xciZefxIow" data-video-title="Who do you have to kill to become a partner at A16Z?"><img src="https://i.ytimg.com/vi/9xciZefxIow/mqdefault.jpg" alt="Who do you have to kill to become a partner at A16Z?" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/9xciZefxIow" target="_blank" rel="noopener noreferrer">Who do you have to kill to become a partner at A16Z?</a><time datetime="2026-06-01">2026-06-01</time></li><li><button type="button" data-video-id="6RP7uYcicAU" data-video-title="Why did @hankschannelget those Artemis photos from Flickr?"><img src="https://i.ytimg.com/vi/6RP7uYcicAU/mqdefault.jpg" alt="Why did @hankschannelget those Artemis photos from Flickr?" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/6RP7uYcicAU" target="_blank" rel="noopener noreferrer">Why did @hankschannelget those Artemis photos from Flickr?</a><time datetime="2026-05-01">2026-05-01</time></li><li><button type="button" data-video-id="srmhGVypKuw" data-video-title="Will tech workers pay a price for speaking up about ICE? Yes. Do it anyway."><img src="https://i.ytimg.com/vi/srmhGVypKuw/mqdefault.jpg" alt="Will tech workers pay a price for speaking up about ICE? Yes. Do it anyway." loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/srmhGVypKuw" target="_blank" rel="noopener noreferrer">Will tech workers pay a price for speaking up about ICE? Yes. Do it anyway.</a><time datetime="2026-01-28">2026-01-28</time></li></ul>
+<section data-creator-live="anildash@me.dm"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

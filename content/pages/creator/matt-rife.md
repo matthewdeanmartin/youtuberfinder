@@ -1,25 +1,19 @@
 Title: MATT RIFE
 Date: 2026-06-20
 Slug: matt-rife
+Summary: MATT RIFE on YouTube and Mastodon (@bassetfwesh@mastodon.social).
+Topics: yes
 save_as: creator/matt-rife/index.html
 url: creator/matt-rife/
 status: hidden
-Summary: Culture & Entertainment creator MATT RIFE on YouTube and Mastodon.
+Category_Slug: culture-entertainment
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Culture &amp; Entertainment</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UC2mKA8JTOCeodl9bEK7w42Q" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://mastodon.social/@bassetfwesh" target="_blank" rel="noopener noreferrer">@bassetfwesh@mastodon.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>4,240,000</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>26</strong></p>
-<p class="creator-profile__bio">I&#x27;m a standup comedian I love you all ❤️❤️❤️</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="bassetfwesh@mastodon.social" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/AwqgsHp9ReM" target="_blank" rel="noopener noreferrer">THAT IS CAMPING!! Matt Rife and Sam Barber</a><time datetime="2026-07-07">2026-07-07</time></li><li class="video-card"><button type="button" class="video-card__play" data-video-id="GzXKToCO9-U" data-video-title="SURVIVING THE WILD: Matt Rife &amp; Sam Barber VLOG" aria-label="Play: SURVIVING THE WILD: Matt Rife &amp; Sam Barber VLOG"><img class="video-card__thumb" src="https://i.ytimg.com/vi/GzXKToCO9-U/mqdefault.jpg" alt="" loading="lazy" width="320" height="180" /><span class="video-card__badge" aria-hidden="true">▶</span></button><div class="video-card__meta"><a class="video-card__title" href="https://www.youtube.com/watch?v=GzXKToCO9-U" target="_blank" rel="noopener noreferrer">SURVIVING THE WILD: Matt Rife &amp; Sam Barber VLOG</a><time datetime="2026-07-01">2026-07-01</time></div></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/OikdlzEZOkI" target="_blank" rel="noopener noreferrer">NAPPY ROOTS!!! part 1 | Matt Rife Crowd Work</a><time datetime="2026-06-30">2026-06-30</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/AjBSUfY1G_g" target="_blank" rel="noopener noreferrer">NAPPY ROOTS!!! part 2 | Matt Rife Crowd Work</a><time datetime="2026-06-30">2026-06-30</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/EGnRZOomroQ" target="_blank" rel="noopener noreferrer">Matt Rife Canceled again!!! | Matt Rife crowd work</a><time datetime="2026-06-23">2026-06-23</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="bassetfwesh@mastodon.social" data-mastodon-url="https://mastodon.social/@bassetfwesh"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/culture-entertainment.md"><span data-i18n="cat.culture-entertainment">Culture &amp; Entertainment</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="en">I&#x27;m a standup comedian I love you all ❤️❤️❤️</p>
+<p><a href="https://mastodon.social/@bassetfwesh" target="_blank" rel="noopener noreferrer">@bassetfwesh@mastodon.social</a> · <a href="https://www.youtube.com/channel/UC2mKA8JTOCeodl9bEK7w42Q" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="4240000">4,240,000</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="26">26</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="bassetfwesh@mastodon.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="FXLKU_seX-s" data-video-title="HALF BLACK | Matt Rife Crowd work"><img src="https://i.ytimg.com/vi/FXLKU_seX-s/mqdefault.jpg" alt="HALF BLACK | Matt Rife Crowd work" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/FXLKU_seX-s" target="_blank" rel="noopener noreferrer">HALF BLACK | Matt Rife Crowd work</a><time datetime="2026-12-29">2026-12-29</time></li><li><button type="button" data-video-id="ESRDm8gnChY" data-video-title="BAD TEETH BRIAN | Matt Rife Crowd work"><img src="https://i.ytimg.com/vi/ESRDm8gnChY/mqdefault.jpg" alt="BAD TEETH BRIAN | Matt Rife Crowd work" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/ESRDm8gnChY" target="_blank" rel="noopener noreferrer">BAD TEETH BRIAN | Matt Rife Crowd work</a><time datetime="2026-12-18">2026-12-18</time></li><li><button type="button" data-video-id="n-QllIHjJns" data-video-title="CHRISTMAS COMPILATION | Matt Rife"><img src="https://i.ytimg.com/vi/n-QllIHjJns/mqdefault.jpg" alt="CHRISTMAS COMPILATION | Matt Rife" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=n-QllIHjJns" target="_blank" rel="noopener noreferrer">CHRISTMAS COMPILATION | Matt Rife</a><time datetime="2026-12-16">2026-12-16</time></li><li><button type="button" data-video-id="zjrf7MkTyJY" data-video-title="FLAVOR-TOWNNNN | Matt Rife Crowdwork"><img src="https://i.ytimg.com/vi/zjrf7MkTyJY/mqdefault.jpg" alt="FLAVOR-TOWNNNN | Matt Rife Crowdwork" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/zjrf7MkTyJY" target="_blank" rel="noopener noreferrer">FLAVOR-TOWNNNN | Matt Rife Crowdwork</a><time datetime="2026-12-10">2026-12-10</time></li><li><button type="button" data-video-id="bdye9hNEe8c" data-video-title="TO CATCH A PRED | Matt Rife Crowd Work"><img src="https://i.ytimg.com/vi/bdye9hNEe8c/mqdefault.jpg" alt="TO CATCH A PRED | Matt Rife Crowd Work" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=bdye9hNEe8c" target="_blank" rel="noopener noreferrer">TO CATCH A PRED | Matt Rife Crowd Work</a><time datetime="2026-12-08">2026-12-08</time></li></ul>
+<section data-creator-live="bassetfwesh@mastodon.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

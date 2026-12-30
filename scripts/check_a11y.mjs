@@ -1,60 +1,68 @@
-import { pathToFileURL } from "node:url";
+// Check one page of each kind over HTTP, with its styles and scripts.
+import { existsSync } from "node:fs";
+import { readFile } from "node:fs/promises";
+import { createServer } from "node:http";
+import { extname, join, resolve, sep } from "node:path";
 import { glob } from "glob";
 import pa11y from "pa11y";
 
-if (process.env.GITHUB_ACTIONS === "true") {
-  console.log("Skipping accessibility check on GitHub Actions because Chrome is not provisioned there.");
-  process.exit(0);
-}
+const siteDir = resolve(process.argv[2] ?? "output");
+// A production build links to its public address. Serve those links from here.
+const production = "https://matthewdeanmartin.github.io/youtuberfinder";
+const types = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".json": "application/json", ".svg": "image/svg+xml" };
 
-const siteDir = process.argv[2] ?? "output";
-const pattern = `${siteDir.replaceAll("\\", "/")}/**/*.html`;
-let files = await glob(pattern, {
-  nodir: true,
+const server = createServer(async (request, response) => {
+  let path = decodeURIComponent(new URL(request.url, "http://localhost").pathname);
+  if (path.endsWith("/")) path += "index.html";
+  const file = join(siteDir, path);
+  try {
+    if (!file.startsWith(siteDir + sep)) throw new Error("outside the site");
+    let body = await readFile(file);
+    if (extname(file) === ".html") body = body.toString("utf8").replaceAll(production, "");
+    response.writeHead(200, { "Content-Type": types[extname(file)] ?? "application/octet-stream" }).end(body);
+  } catch {
+    response.writeHead(404).end();
+  }
 });
-files = files.sort();
+await new Promise((ready) => server.listen(0, "127.0.0.1", ready));
+const base = `http://127.0.0.1:${server.address().port}`;
 
-if (files.length === 0) {
-  console.error(`No HTML files found for accessibility checks in ${siteDir}`);
-  process.exit(1);
+// Creator pages share one template: take one with videos and one without.
+const creators = (await glob("creator/*/index.html", { cwd: siteDir, posix: true })).sort();
+let withVideos, without;
+for (const page of creators) {
+  if ((await readFile(join(siteDir, page), "utf8")).includes("data-video-id")) withVideos ??= page;
+  else without ??= page;
+  if (withVideos && without) break;
 }
+const pages = [...(await glob(["index.html", "*/index.html"], { cwd: siteDir, posix: true })), withVideos, without]
+  .filter(Boolean)
+  .sort();
 
-const maxPages = Number.parseInt(process.env.A11Y_MAX_PAGES ?? "40", 10);
-const checkedFiles = maxPages > 0 ? files.slice(0, maxPages) : files;
-const failures = [];
+// Chrome that is already installed (GitHub's runners have it), else puppeteer's.
+const executablePath = [
+  process.env.CHROME_PATH,
+  "/usr/bin/google-chrome",
+  "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+].find((path) => path && existsSync(path));
 
-for (const file of checkedFiles) {
-  const url = pathToFileURL(file).href;
-  const result = await pa11y(url, {
+let failed = 0;
+for (const page of pages) {
+  const { issues } = await pa11y(`${base}/${page.replace(/index\.html$/, "")}`, {
     standard: "WCAG2AA",
-    timeout: 30000,
-    wait: 250,
-    includeNotices: false,
-    includeWarnings: false,
-    chromeLaunchConfig: {
-      args: ["--no-sandbox", "--disable-dev-shm-usage"],
-    },
+    timeout: 60000,
+    wait: 500,
+    chromeLaunchConfig: { executablePath, args: ["--no-sandbox", "--disable-dev-shm-usage", "--lang=en-US"] },
   });
-
-  const errors = result.issues.filter((issue) => issue.type === "error");
-  if (errors.length > 0) {
-    failures.push({ file, errors });
+  for (const issue of issues.filter(({ type }) => type === "error")) {
+    failed += 1;
+    console.error(`${page}: ${issue.code}\n  ${issue.message}\n  ${issue.selector}`);
   }
 }
-
-if (failures.length > 0) {
-  console.error("Accessibility check failed:");
-  for (const failure of failures) {
-    console.error(`  ${failure.file}`);
-    for (const issue of failure.errors) {
-      console.error(`    - ${issue.code}: ${issue.message}`);
-      if (issue.selector) {
-        console.error(`      selector: ${issue.selector}`);
-      }
-    }
-  }
+server.close();
+if (failed || !pages.length) {
+  console.error(`Accessibility check failed: ${failed} errors on ${pages.length} pages.`);
   process.exit(1);
 }
-
-const scope = checkedFiles.length === files.length ? "" : ` of ${files.length}`;
-console.log(`Accessibility check passed (${checkedFiles.length}${scope} HTML files checked).`);
+console.log(`Accessibility check passed (${pages.length} pages, one of each kind).`);

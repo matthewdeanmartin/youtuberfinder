@@ -1,25 +1,19 @@
 Title: Die Linke Dortmund
 Date: 2026-06-20
 Slug: die-linke-dortmund
+Summary: Die Linke Dortmund on YouTube and Mastodon (@dielinke_dortmund@linke.social).
+Topics: yes
 save_as: creator/die-linke-dortmund/index.html
 url: creator/die-linke-dortmund/
 status: hidden
-Summary: Music creator Die Linke Dortmund on YouTube and Mastodon.
+Category_Slug: news-society
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Music</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCruP6kQwJJFTrYNzrjRp7Ew" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://linke.social/@dielinke_dortmund" target="_blank" rel="noopener noreferrer">@dielinke_dortmund@linke.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>32</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>375</strong></p>
-<p class="creator-profile__bio">Offizieller Account vom Kreisverband Die Linke Dortmund</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="dielinke_dortmund@linke.social" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/Y2TLp56PxD8" target="_blank" rel="noopener noreferrer">Unser Spitzenduo für die Landtagswahl NRW 2027</a><time datetime="2026-09-23">2026-09-23</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/xCd-jd4Ir6w" target="_blank" rel="noopener noreferrer">🚨 AfD-Propaganda im Briefkasten? Nein danke!</a><time datetime="2025-08-26">2025-08-26</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/CmTvNe-2hJk" target="_blank" rel="noopener noreferrer">Wie funktionieren Mietspiegelanpassungen in Dortmund</a><time datetime="2025-02-12">2025-02-12</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/qY2F6O2yWhs" target="_blank" rel="noopener noreferrer">Der Mietwucher-Rechner jetzt auch in Dortmund!</a><time datetime="2025-02-10">2025-02-10</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/cjgnldJ9MY8" target="_blank" rel="noopener noreferrer">Meet Mieti</a><time datetime="2025-02-10">2025-02-10</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="dielinke_dortmund@linke.social" data-mastodon-url="https://linke.social/@dielinke_dortmund"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/news-society.md"><span data-i18n="cat.news-society">News, Politics &amp; Society</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="de">Offizieller Account vom Kreisverband Die Linke Dortmund</p>
+<p><a href="https://linke.social/@dielinke_dortmund" target="_blank" rel="noopener noreferrer">@dielinke_dortmund@linke.social</a> · <a href="https://www.youtube.com/channel/UCruP6kQwJJFTrYNzrjRp7Ew" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="32">32</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="375">375</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="dielinke_dortmund@linke.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="Y2TLp56PxD8" data-video-title="Unser Spitzenduo für die Landtagswahl NRW 2027"><img src="https://i.ytimg.com/vi/Y2TLp56PxD8/mqdefault.jpg" alt="Unser Spitzenduo für die Landtagswahl NRW 2027" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/Y2TLp56PxD8" target="_blank" rel="noopener noreferrer">Unser Spitzenduo für die Landtagswahl NRW 2027</a><time datetime="2026-09-23">2026-09-23</time></li><li><button type="button" data-video-id="xCd-jd4Ir6w" data-video-title="🚨 AfD-Propaganda im Briefkasten? Nein danke!"><img src="https://i.ytimg.com/vi/xCd-jd4Ir6w/mqdefault.jpg" alt="🚨 AfD-Propaganda im Briefkasten? Nein danke!" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/xCd-jd4Ir6w" target="_blank" rel="noopener noreferrer">🚨 AfD-Propaganda im Briefkasten? Nein danke!</a><time datetime="2025-08-26">2025-08-26</time></li><li><button type="button" data-video-id="CmTvNe-2hJk" data-video-title="Wie funktionieren Mietspiegelanpassungen in Dortmund"><img src="https://i.ytimg.com/vi/CmTvNe-2hJk/mqdefault.jpg" alt="Wie funktionieren Mietspiegelanpassungen in Dortmund" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/CmTvNe-2hJk" target="_blank" rel="noopener noreferrer">Wie funktionieren Mietspiegelanpassungen in Dortmund</a><time datetime="2025-02-12">2025-02-12</time></li><li><button type="button" data-video-id="qY2F6O2yWhs" data-video-title="Der Mietwucher-Rechner jetzt auch in Dortmund!"><img src="https://i.ytimg.com/vi/qY2F6O2yWhs/mqdefault.jpg" alt="Der Mietwucher-Rechner jetzt auch in Dortmund!" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/qY2F6O2yWhs" target="_blank" rel="noopener noreferrer">Der Mietwucher-Rechner jetzt auch in Dortmund!</a><time datetime="2025-02-10">2025-02-10</time></li><li><button type="button" data-video-id="cjgnldJ9MY8" data-video-title="Meet Mieti"><img src="https://i.ytimg.com/vi/cjgnldJ9MY8/mqdefault.jpg" alt="Meet Mieti" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/cjgnldJ9MY8" target="_blank" rel="noopener noreferrer">Meet Mieti</a><time datetime="2025-02-10">2025-02-10</time></li></ul>
+<section data-creator-live="dielinke_dortmund@linke.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

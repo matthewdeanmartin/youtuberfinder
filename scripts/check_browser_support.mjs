@@ -4,7 +4,8 @@ import postcss from "postcss";
 import DoIUse from "doiuse/lib/DoIUse.js";
 
 const siteDir = process.argv[2] ?? "output";
-const pattern = `${siteDir.replaceAll("\\", "/")}/**/*.css`;
+// Only this site's styles: USWDS publishes its own browser support policy.
+const pattern = `${siteDir.replaceAll("\\", "/")}/**/site.css`;
 const supportedBrowsers =
   "> 0.5%, last 2 versions, Firefox ESR, not dead, not op_mini all, not kaios 2.5, not kaios 3.0-3.1, not and_qq 14.9, not and_uc 15.5";
 const files = await glob(pattern, { nodir: true });

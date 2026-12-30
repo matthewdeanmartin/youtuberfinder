@@ -1,25 +1,19 @@
 Title: Hetzner
 Date: 2026-06-20
 Slug: hetzner
+Summary: Hetzner on YouTube and Mastodon (@hetzner@mastodon.hetzner.social).
+Topics: yes
 save_as: creator/hetzner/index.html
 url: creator/hetzner/
 status: hidden
-Summary: Technology & Computing creator Hetzner on YouTube and Mastodon.
+Category_Slug: technology
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Technology &amp; Computing</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UC5GXP-_6UWl5I9pisIDohUA" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://mastodon.hetzner.social/@hetzner" target="_blank" rel="noopener noreferrer">@hetzner@mastodon.hetzner.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>8,720</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>4848</strong></p>
-<p class="creator-profile__bio">We&#x27;re a leading provider of high-performance hosting solutions, trusted by developers, businesses, and enterprises around the globe.</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="hetzner@mastodon.hetzner.social" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/iIr1jrENNh4" target="_blank" rel="noopener noreferrer">#TkkBits - solar power</a><time datetime="2026-06-11">2026-06-11</time></li><li class="video-card"><button type="button" class="video-card__play" data-video-id="vrNitYC_qlg" data-video-title="Set Up a Cloud Server in Under 5 Minutes - Hetzner #Tkktorial" aria-label="Play: Set Up a Cloud Server in Under 5 Minutes - Hetzner #Tkktorial"><img class="video-card__thumb" src="https://i.ytimg.com/vi/vrNitYC_qlg/mqdefault.jpg" alt="" loading="lazy" width="320" height="180" /><span class="video-card__badge" aria-hidden="true">▶</span></button><div class="video-card__meta"><a class="video-card__title" href="https://www.youtube.com/watch?v=vrNitYC_qlg" target="_blank" rel="noopener noreferrer">Set Up a Cloud Server in Under 5 Minutes - Hetzner #Tkktorial</a><time datetime="2026-06-02">2026-06-02</time></div></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/Ykihks6Mthw" target="_blank" rel="noopener noreferrer">#TkkBits - Server Auction</a><time datetime="2026-05-20">2026-05-20</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/U7PO71UJUGY" target="_blank" rel="noopener noreferrer">#TkkBits - Fan Testing</a><time datetime="2026-04-29">2026-04-29</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/e246DhOAhTE" target="_blank" rel="noopener noreferrer">#Tkkbits StorageShare</a><time datetime="2026-04-09">2026-04-09</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="hetzner@mastodon.hetzner.social" data-mastodon-url="https://mastodon.hetzner.social/@hetzner"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/technology.md"><span data-i18n="cat.technology">Technology &amp; Computing</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="en">We&#x27;re a leading provider of high-performance hosting solutions, trusted by developers, businesses, and enterprises around the globe.</p>
+<p><a href="https://mastodon.hetzner.social/@hetzner" target="_blank" rel="noopener noreferrer">@hetzner@mastodon.hetzner.social</a> · <a href="https://www.youtube.com/channel/UC5GXP-_6UWl5I9pisIDohUA" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="8720">8,720</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="4848">4,848</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="hetzner@mastodon.hetzner.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="p1bAZ-xsp_U" data-video-title="#ChristmasAtHetzner - Merry Christmas"><img src="https://i.ytimg.com/vi/p1bAZ-xsp_U/mqdefault.jpg" alt="#ChristmasAtHetzner - Merry Christmas" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/p1bAZ-xsp_U" target="_blank" rel="noopener noreferrer">#ChristmasAtHetzner - Merry Christmas</a><time datetime="2026-12-24">2026-12-24</time></li><li><button type="button" data-video-id="SUtBR6Cb8ZE" data-video-title="#TkkBits - 2026 Recap"><img src="https://i.ytimg.com/vi/SUtBR6Cb8ZE/mqdefault.jpg" alt="#TkkBits - 2026 Recap" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/SUtBR6Cb8ZE" target="_blank" rel="noopener noreferrer">#TkkBits - 2026 Recap</a><time datetime="2026-12-23">2026-12-23</time></li><li><button type="button" data-video-id="pGMYA6GauGM" data-video-title="#HetznerSummit - See you in 2028!"><img src="https://i.ytimg.com/vi/pGMYA6GauGM/mqdefault.jpg" alt="#HetznerSummit - See you in 2028!" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/pGMYA6GauGM" target="_blank" rel="noopener noreferrer">#HetznerSummit - See you in 2028!</a><time datetime="2026-12-22">2026-12-22</time></li><li><button type="button" data-video-id="zSLjdq9PDyo" data-video-title="#ChristmasAtHetzner - 4th Advent"><img src="https://i.ytimg.com/vi/zSLjdq9PDyo/mqdefault.jpg" alt="#ChristmasAtHetzner - 4th Advent" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/zSLjdq9PDyo" target="_blank" rel="noopener noreferrer">#ChristmasAtHetzner - 4th Advent</a><time datetime="2026-12-20">2026-12-20</time></li><li><button type="button" data-video-id="FVxqWIN2rBc" data-video-title="#HetznerSummit - Hetzner in three words"><img src="https://i.ytimg.com/vi/FVxqWIN2rBc/mqdefault.jpg" alt="#HetznerSummit - Hetzner in three words" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/FVxqWIN2rBc" target="_blank" rel="noopener noreferrer">#HetznerSummit - Hetzner in three words</a><time datetime="2026-12-17">2026-12-17</time></li></ul>
+<section data-creator-live="hetzner@mastodon.hetzner.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

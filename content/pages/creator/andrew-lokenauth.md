@@ -1,25 +1,19 @@
 Title: Andrew Lokenauth
 Date: 2026-06-20
 Slug: andrew-lokenauth
+Summary: Andrew Lokenauth on YouTube and Mastodon (@FluentInFinance@mastodon.social).
+Topics: yes
 save_as: creator/andrew-lokenauth/index.html
 url: creator/andrew-lokenauth/
 status: hidden
-Summary: News, Politics & Society creator Andrew Lokenauth on YouTube and Mastodon.
+Category_Slug: news-society
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">News, Politics &amp; Society</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCzQ1VSWSohvmdM07zyZZUfg" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://mastodon.social/@FluentInFinance" target="_blank" rel="noopener noreferrer">@FluentInFinance@mastodon.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>8,880</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>2685</strong></p>
-<p class="creator-profile__bio">I write <a href="https://TheFinanceNewsletter.com" target="_blank" rel="noopener noreferrer">https://TheFinanceNewsletter.com</a> , trusted by 100,000+ readers to get smarter with the economy, geopolitics, finance, and decision making. 20 years finance experience — Follow for daily insights &amp; turn notifications on!</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="FluentInFinance@mastodon.social" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/8ylHMZCAFq0" target="_blank" rel="noopener noreferrer">Underconsumption lifestyle</a><time datetime="2026-01-03">2026-01-03</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/PSWYXJAPVfQ" target="_blank" rel="noopener noreferrer">Trump says income tax will be eliminated</a><time datetime="2025-12-02">2025-12-02</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/wSUiXHUVRXc" target="_blank" rel="noopener noreferrer">Stock market today</a><time datetime="2025-11-20">2025-11-20</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/44mjBwfr4ts" target="_blank" rel="noopener noreferrer">NVDA earnings report analysis</a><time datetime="2025-11-19">2025-11-19</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/cHdZ5NL-xh0" target="_blank" rel="noopener noreferrer">Gemini 3 release</a><time datetime="2025-11-18">2025-11-18</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="FluentInFinance@mastodon.social" data-mastodon-url="https://mastodon.social/@FluentInFinance"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/news-society.md"><span data-i18n="cat.news-society">News, Politics &amp; Society</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="en">I write <a href="https://TheFinanceNewsletter.com" target="_blank" rel="noopener noreferrer">https://TheFinanceNewsletter.com</a> , trusted by 100,000+ readers to get smarter with the economy, geopolitics, finance, and decision making. 20 years finance experience — Follow for daily insights &amp; turn notifications on!</p>
+<p><a href="https://mastodon.social/@FluentInFinance" target="_blank" rel="noopener noreferrer">@FluentInFinance@mastodon.social</a> · <a href="https://www.youtube.com/channel/UCzQ1VSWSohvmdM07zyZZUfg" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="8880">8,880</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="2685">2,685</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="FluentInFinance@mastodon.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="8ylHMZCAFq0" data-video-title="Underconsumption lifestyle"><img src="https://i.ytimg.com/vi/8ylHMZCAFq0/mqdefault.jpg" alt="Underconsumption lifestyle" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/8ylHMZCAFq0" target="_blank" rel="noopener noreferrer">Underconsumption lifestyle</a><time datetime="2026-01-03">2026-01-03</time></li><li><button type="button" data-video-id="PSWYXJAPVfQ" data-video-title="Trump says income tax will be eliminated"><img src="https://i.ytimg.com/vi/PSWYXJAPVfQ/mqdefault.jpg" alt="Trump says income tax will be eliminated" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/PSWYXJAPVfQ" target="_blank" rel="noopener noreferrer">Trump says income tax will be eliminated</a><time datetime="2025-12-02">2025-12-02</time></li><li><button type="button" data-video-id="wSUiXHUVRXc" data-video-title="Stock market today"><img src="https://i.ytimg.com/vi/wSUiXHUVRXc/mqdefault.jpg" alt="Stock market today" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/wSUiXHUVRXc" target="_blank" rel="noopener noreferrer">Stock market today</a><time datetime="2025-11-20">2025-11-20</time></li><li><button type="button" data-video-id="44mjBwfr4ts" data-video-title="NVDA earnings report analysis"><img src="https://i.ytimg.com/vi/44mjBwfr4ts/mqdefault.jpg" alt="NVDA earnings report analysis" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/44mjBwfr4ts" target="_blank" rel="noopener noreferrer">NVDA earnings report analysis</a><time datetime="2025-11-19">2025-11-19</time></li><li><button type="button" data-video-id="cHdZ5NL-xh0" data-video-title="Gemini 3 release"><img src="https://i.ytimg.com/vi/cHdZ5NL-xh0/mqdefault.jpg" alt="Gemini 3 release" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/cHdZ5NL-xh0" target="_blank" rel="noopener noreferrer">Gemini 3 release</a><time datetime="2025-11-18">2025-11-18</time></li></ul>
+<section data-creator-live="FluentInFinance@mastodon.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

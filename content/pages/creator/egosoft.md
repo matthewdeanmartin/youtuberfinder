@@ -1,25 +1,19 @@
 Title: EGOSOFT
 Date: 2026-06-20
 Slug: egosoft
+Summary: EGOSOFT on YouTube and Mastodon (@egosoft@mastodon.social).
+Topics: yes
 save_as: creator/egosoft/index.html
 url: creator/egosoft/
 status: hidden
-Summary: Gaming & VTubers creator EGOSOFT on YouTube and Mastodon.
+Category_Slug: gaming
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Gaming &amp; VTubers</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCK3UIFmOHOvI3n1FVRsDYGw" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://mastodon.social/@egosoft" target="_blank" rel="noopener noreferrer">@egosoft@mastodon.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>56,000</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>306</strong></p>
-<p class="creator-profile__bio">We&#x27;re the creators of the popular X space simulation game series 🚀 Find out more: linktr.ee/egosoft</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="egosoft@mastodon.social" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/2_PUIqJvAos" target="_blank" rel="noopener noreferrer">🤯 #DidYouKnow that you can fully automate mining in #X4Foundations? 🪐</a><time datetime="2026-07-12">2026-07-12</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/ar12NeLr8m0" target="_blank" rel="noopener noreferrer">📸 Have you seen last week&#x27;s #ScreenshotOfTheWeek winners? 👀 #X4Foundations</a><time datetime="2026-07-07">2026-07-07</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/9FcizTw2Du0" target="_blank" rel="noopener noreferrer">#DidYouKnow? 🤯 In #X4Foundations, you can remotely command mining ships to gather resources 📈</a><time datetime="2026-07-05">2026-07-05</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/tF1t8PmUgPo" target="_blank" rel="noopener noreferrer">📸 Check out these stunning #ScreenshotOfTheWeek shots from #X4Foundations! 👀</a><time datetime="2026-07-02">2026-07-02</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/htOChl_ZIv8" target="_blank" rel="noopener noreferrer">🤯 #DidYouKnow? #X4Foundations is 80% off during the Steam Summer Sale! ☀️</a><time datetime="2026-06-25">2026-06-25</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="egosoft@mastodon.social" data-mastodon-url="https://mastodon.social/@egosoft"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/gaming.md"><span data-i18n="cat.gaming">Gaming &amp; VTubers</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="en">We&#x27;re the creators of the popular X space simulation game series 🚀 Find out more: linktr.ee/egosoft</p>
+<p><a href="https://mastodon.social/@egosoft" target="_blank" rel="noopener noreferrer">@egosoft@mastodon.social</a> · <a href="https://www.youtube.com/channel/UCK3UIFmOHOvI3n1FVRsDYGw" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="56000">56,000</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="306">306</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="egosoft@mastodon.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="3Pl_EIHF1bM" data-video-title="🚀 X4: Foundations is now 90% off, with its DLCs also available at great discounts on Steam! 🎮"><img src="https://i.ytimg.com/vi/3Pl_EIHF1bM/mqdefault.jpg" alt="🚀 X4: Foundations is now 90% off, with its DLCs also available at great discounts on Steam! 🎮" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/3Pl_EIHF1bM" target="_blank" rel="noopener noreferrer">🚀 X4: Foundations is now 90% off, with its DLCs also available at great discounts on Steam! 🎮</a><time datetime="2026-12-19">2026-12-19</time></li><li><button type="button" data-video-id="FXxJVB_rt_4" data-video-title="👀 Have you seen the last #ScreenshotOfTheWeek winners yet? 🪐 #X4Foundations"><img src="https://i.ytimg.com/vi/FXxJVB_rt_4/mqdefault.jpg" alt="👀 Have you seen the last #ScreenshotOfTheWeek winners yet? 🪐 #X4Foundations" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/FXxJVB_rt_4" target="_blank" rel="noopener noreferrer">👀 Have you seen the last #ScreenshotOfTheWeek winners yet? 🪐 #X4Foundations</a><time datetime="2026-12-15">2026-12-15</time></li><li><button type="button" data-video-id="LoD8r40VCZU" data-video-title="X4: Foundations 🪐 New DLC Coming in 2027 | Teaser"><img src="https://i.ytimg.com/vi/LoD8r40VCZU/mqdefault.jpg" alt="X4: Foundations 🪐 New DLC Coming in 2027 | Teaser" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=LoD8r40VCZU" target="_blank" rel="noopener noreferrer">X4: Foundations 🪐 New DLC Coming in 2027 | Teaser</a><time datetime="2026-12-09">2026-12-09</time></li><li><button type="button" data-video-id="LmvKPwOYhZY" data-video-title="X4: Foundations 🪐 Free Exploration Update (10.00) Coming in 2027"><img src="https://i.ytimg.com/vi/LmvKPwOYhZY/mqdefault.jpg" alt="X4: Foundations 🪐 Free Exploration Update (10.00) Coming in 2027" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=LmvKPwOYhZY" target="_blank" rel="noopener noreferrer">X4: Foundations 🪐 Free Exploration Update (10.00) Coming in 2027</a><time datetime="2026-12-09">2026-12-09</time></li><li><button type="button" data-video-id="cI-dOr66aXo" data-video-title="👀 Have you seen the last #ScreenshotOfTheWeek winners yet? #X4Foundations"><img src="https://i.ytimg.com/vi/cI-dOr66aXo/mqdefault.jpg" alt="👀 Have you seen the last #ScreenshotOfTheWeek winners yet? #X4Foundations" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/cI-dOr66aXo" target="_blank" rel="noopener noreferrer">👀 Have you seen the last #ScreenshotOfTheWeek winners yet? #X4Foundations</a><time datetime="2026-12-02">2026-12-02</time></li></ul>
+<section data-creator-live="egosoft@mastodon.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

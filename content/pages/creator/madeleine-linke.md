@@ -1,25 +1,34 @@
 Title: Madeleine Linke
 Date: 2026-06-20
 Slug: madeleine-linke
+Summary: Madeleine Linke on YouTube and Mastodon (@LinkeMadeleine@mastodon.social).
+Topics: yes
 save_as: creator/madeleine-linke/index.html
 url: creator/madeleine-linke/
 status: hidden
-Summary: Culture & Entertainment creator Madeleine Linke on YouTube and Mastodon.
+Category_Slug: news-society
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Culture &amp; Entertainment</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCZQsHS3keWq6T8GtsUfPmOg" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://mastodon.social/@LinkeMadeleine" target="_blank" rel="noopener noreferrer">@LinkeMadeleine@mastodon.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>56</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>59</strong></p>
-<p class="creator-profile__bio">Landesvorsitzende Bündnis 90/Die Grünen Sachsen-Anhalt &amp; Fraktionsvorsitzende Grüne/future! Magdeburg</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="LinkeMadeleine@mastodon.social" hidden>Follow on Mastodon</button></p>
-</header>
+<div>
+<p><a class="usa-link" href="{filename}/pages/news-society.md"><span data-i18n="cat.news-society">News, Politics &amp; Society</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="de">Landesvorsitzende Bündnis 90/Die Grünen Sachsen-Anhalt &amp; Fraktionsvorsitzende Grüne/future! Magdeburg</p>
+<p><a href="https://mastodon.social/@LinkeMadeleine" target="_blank" rel="noopener noreferrer">@LinkeMadeleine@mastodon.social</a> · <a href="https://www.youtube.com/channel/UCZQsHS3keWq6T8GtsUfPmOg" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="56">56</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="59">59</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="LinkeMadeleine@mastodon.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="d_gfDPkxVTE" data-video-title="Energiewende passiert nicht von allein. Sie braucht Menschen, die sie möglich machen. 💚
 
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/YKccGb8z5Cg" target="_blank" rel="noopener noreferrer">Mit Zug und Bahn ins Kampagnen-Glück in Sachsen-Anhalt. 🚉🚆💚</a><time datetime="2026-04-18">2026-04-18</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/noOE05EId_g" target="_blank" rel="noopener noreferrer">One Billion Rising! Gegen Gewalt an Frauen und Mädchen. Das Thema war und ist leider immer aktuell.</a><time datetime="2026-02-15">2026-02-15</time></li><li class="video-card"><button type="button" class="video-card__play" data-video-id="ISjdLPd_A28" data-video-title="Sachsen-Anhalt war, ist und bleibt Energieland! - Rede auf dem Bundesparteitag 2025" aria-label="Play: Sachsen-Anhalt war, ist und bleibt Energieland! - Rede auf dem Bundesparteitag 2025"><img class="video-card__thumb" src="https://i.ytimg.com/vi/ISjdLPd_A28/mqdefault.jpg" alt="" loading="lazy" width="320" height="180" /><span class="video-card__badge" aria-hidden="true">▶</span></button><div class="video-card__meta"><a class="video-card__title" href="https://www.youtube.com/watch?v=ISjdLPd_A28" target="_blank" rel="noopener noreferrer">Sachsen-Anhalt war, ist und bleibt Energieland! - Rede auf dem Bundesparteitag 2025</a><time datetime="2025-11-29">2025-11-29</time></div></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/b5KCm2cpgNU" target="_blank" rel="noopener noreferrer">Magdeburger Hauptbahnhof ist „Bahnhof des Jahres“??? 🤪 Das kann hier kaum jemand nachvollziehen. 🚉</a><time datetime="2025-10-30">2025-10-30</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/SvCS9iw2KvQ" target="_blank" rel="noopener noreferrer">Harzer Schmalspurbahn statt Bahnfrust🤬. Seit Wochen fallen die Züge kurzfristig in der Region aus.</a><time datetime="2025-08-19">2025-08-19</time></li></ul></section>
+Die Landes"><img src="https://i.ytimg.com/vi/d_gfDPkxVTE/mqdefault.jpg" alt="Energiewende passiert nicht von allein. Sie braucht Menschen, die sie möglich machen. 💚
 
-<section class="creator-live" data-creator-live data-mastodon-acct="LinkeMadeleine@mastodon.social" data-mastodon-url="https://mastodon.social/@LinkeMadeleine"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+Die Landes" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/d_gfDPkxVTE" target="_blank" rel="noopener noreferrer">Energiewende passiert nicht von allein. Sie braucht Menschen, die sie möglich machen. 💚
+
+Die Landes</a><time datetime="2026-12-29">2026-12-29</time></li><li><button type="button" data-video-id="4O_l8s83k9Y" data-video-title="Statt Zusammenhalt zu finanzieren, werd in Sachsen-Anhalt von der #noAfD Kürzungen angekündigt. Anst"><img src="https://i.ytimg.com/vi/4O_l8s83k9Y/mqdefault.jpg" alt="Statt Zusammenhalt zu finanzieren, werd in Sachsen-Anhalt von der #noAfD Kürzungen angekündigt. Anst" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/4O_l8s83k9Y" target="_blank" rel="noopener noreferrer">Statt Zusammenhalt zu finanzieren, werd in Sachsen-Anhalt von der #noAfD Kürzungen angekündigt. Anst</a><time datetime="2026-12-25">2026-12-25</time></li><li><button type="button" data-video-id="IGE8-RvLgYA" data-video-title="5,5 Milliarden Euro für Sachsen-Anhalt ausgegeben? 🧾💸
+
+Wir waren shoppen:
+🚌 kostenloser ÖPNV &amp; On"><img src="https://i.ytimg.com/vi/IGE8-RvLgYA/mqdefault.jpg" alt="5,5 Milliarden Euro für Sachsen-Anhalt ausgegeben? 🧾💸
+
+Wir waren shoppen:
+🚌 kostenloser ÖPNV &amp; On" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/IGE8-RvLgYA" target="_blank" rel="noopener noreferrer">5,5 Milliarden Euro für Sachsen-Anhalt ausgegeben? 🧾💸
+
+Wir waren shoppen:
+🚌 kostenloser ÖPNV &amp; On</a><time datetime="2026-12-23">2026-12-23</time></li><li><button type="button" data-video-id="bVasyQXkuNQ" data-video-title="„Wo gab es das schon mal?“ hat Herr Siegmund im Landtag gefragt, so viel, so schnell. Meine Antwort"><img src="https://i.ytimg.com/vi/bVasyQXkuNQ/mqdefault.jpg" alt="„Wo gab es das schon mal?“ hat Herr Siegmund im Landtag gefragt, so viel, so schnell. Meine Antwort" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/bVasyQXkuNQ" target="_blank" rel="noopener noreferrer">„Wo gab es das schon mal?“ hat Herr Siegmund im Landtag gefragt, so viel, so schnell. Meine Antwort</a><time datetime="2026-12-17">2026-12-17</time></li><li><button type="button" data-video-id="IalahrDohtc" data-video-title="Zu Fuß unterwegs? 🦶 Die Stadt Magdeburg braucht dein Feedback: Wo brauchst du Zebrastreifen, Schatt"><img src="https://i.ytimg.com/vi/IalahrDohtc/mqdefault.jpg" alt="Zu Fuß unterwegs? 🦶 Die Stadt Magdeburg braucht dein Feedback: Wo brauchst du Zebrastreifen, Schatt" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/IalahrDohtc" target="_blank" rel="noopener noreferrer">Zu Fuß unterwegs? 🦶 Die Stadt Magdeburg braucht dein Feedback: Wo brauchst du Zebrastreifen, Schatt</a><time datetime="2026-12-12">2026-12-12</time></li></ul>
+<section data-creator-live="LinkeMadeleine@mastodon.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

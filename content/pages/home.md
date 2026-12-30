@@ -1,35 +1,11 @@
-Title: Home
-save_as: index.html
-url:
+Title: Find YouTubers on Mastodon
 Date: 2026-06-20
 Slug: home
-sortorder: 1
-Summary: Find YouTubers and YouTube channel feeds on Mastodon.
+Summary: Find your favorite video creators on Mastodon.
+I18n: home.title
+save_as: index.html
+url: 
 
-## Find YouTubers on Mastodon
-
-This is a community-run directory of Mastodon profiles that link directly to YouTube channels.
-It starts with 118 evidence-backed profiles covering technology, gaming, science, music, art,
-news, culture, and hobbies.
-
-We distinguish between:
-
-1. **Native Mastodon accounts**, where you can follow and interact with creators or their teams.
-2. **Automated channel feeds and bridges**, which are useful for new-video notifications but are
-   not necessarily operated by the creator.
-
-## Browse by topic
-
-- [Technology & Computing]({filename}technology.md)
-- [Gaming & VTubers]({filename}gaming.md)
-- [Science & Education]({filename}science-education.md)
-- [Music]({filename}music.md)
-- [Art, Design & Making]({filename}art-making.md)
-- [News, Politics & Society]({filename}news-society.md)
-- [Culture & Entertainment]({filename}culture-entertainment.md)
-- [Lifestyle, Travel & Hobbies]({filename}lifestyle-hobbies.md)
-
-## Follow people, not feed bots
-
-The [Bulk Follow Guide]({filename}bulk-follow.md) and interactive follow tool include only native
-Mastodon accounts. See the [full directory]({filename}youtubers.md) for every discovered profile.
+<div>
+<p class="usa-intro" data-i18n="home.intro" data-i18n-vars="{&quot;n&quot;: 777}">A community directory of video creators who are also on Mastodon, in many languages. Creators: 777.</p><h2 data-i18n="home.topics">Browse by topic</h2><ul class="topic-cards"><li><h3><a class="usa-link" href="{filename}technology.md"><span data-i18n="cat.technology">Technology &amp; Computing</span></a></h3><span data-i18n="list.count" data-i18n-vars="{&quot;n&quot;: 239}">Creators: 239</span></li><li><h3><a class="usa-link" href="{filename}gaming.md"><span data-i18n="cat.gaming">Gaming &amp; VTubers</span></a></h3><span data-i18n="list.count" data-i18n-vars="{&quot;n&quot;: 33}">Creators: 33</span></li><li><h3><a class="usa-link" href="{filename}science-education.md"><span data-i18n="cat.science-education">Science &amp; Education</span></a></h3><span data-i18n="list.count" data-i18n-vars="{&quot;n&quot;: 144}">Creators: 144</span></li><li><h3><a class="usa-link" href="{filename}music.md"><span data-i18n="cat.music">Music</span></a></h3><span data-i18n="list.count" data-i18n-vars="{&quot;n&quot;: 28}">Creators: 28</span></li><li><h3><a class="usa-link" href="{filename}art-making.md"><span data-i18n="cat.art-making">Art, Design &amp; Making</span></a></h3><span data-i18n="list.count" data-i18n-vars="{&quot;n&quot;: 31}">Creators: 31</span></li><li><h3><a class="usa-link" href="{filename}news-society.md"><span data-i18n="cat.news-society">News, Politics &amp; Society</span></a></h3><span data-i18n="list.count" data-i18n-vars="{&quot;n&quot;: 161}">Creators: 161</span></li><li><h3><a class="usa-link" href="{filename}culture-entertainment.md"><span data-i18n="cat.culture-entertainment">Culture &amp; Entertainment</span></a></h3><span data-i18n="list.count" data-i18n-vars="{&quot;n&quot;: 84}">Creators: 84</span></li><li><h3><a class="usa-link" href="{filename}lifestyle-hobbies.md"><span data-i18n="cat.lifestyle-hobbies">Lifestyle, Travel &amp; Hobbies</span></a></h3><span data-i18n="list.count" data-i18n-vars="{&quot;n&quot;: 15}">Creators: 15</span></li><li><h3><a class="usa-link" href="{filename}other.md"><span data-i18n="cat.other">Other</span></a></h3><span data-i18n="list.count" data-i18n-vars="{&quot;n&quot;: 8}">Creators: 8</span></li></ul><h2 data-i18n="home.follow">Follow people, not feeds</h2><p data-i18n="home.follow_text">Accounts run by a creator or their team are kept apart from automated feeds, so you know who can answer you.</p><p class="row"><a class="usa-button" href="{filename}mastodon-follow.md"><span data-i18n="nav.follow">Follow tool</span></a><a class="usa-button usa-button--outline" href="{filename}collections.md"><span data-i18n="nav.collections">Collections</span></a></p>
+</div>

@@ -36,11 +36,11 @@ seed-known:
 seed-wikidata *args:
     uv run python -m pipeline.discover_mastodon seed-wikidata {{args}}
 
-# Preview removal of entries without Mastodon-hosted YouTube channel evidence.
+# Preview removal of entries without YouTube channel evidence (profile or Wikidata).
 audit-creators:
     uv run python -m pipeline.discover_mastodon audit
 
-# Apply the strict Mastodon + YouTube evidence rule to data/youtubers.json.
+# Remove entries without YouTube channel evidence from data/youtubers.json.
 prune-creators:
     uv run python -m pipeline.discover_mastodon audit --write
 
@@ -55,6 +55,11 @@ categorize-mastodon:
 # Publish the categorized candidate catalog to data/youtubers.json.
 publish-candidates:
     uv run python -m pipeline.publish_candidates
+
+# Remove someone who asked to be removed, and never list them again.
+# Usage: just forget user@server
+forget acct:
+    uv run python -m pipeline.removals {{acct}}
 
 # Preview or apply the monthly Mastodon Collection reconciliation.
 # Dry-run is the default; pass --apply only when live changes are intended.
@@ -71,53 +76,46 @@ stubs-force:
 
 # ── Site build ─────────────────────────────────────────────────────────────────
 
-# Build the Pelican site
-html:
-    uv run python -m pelican content -o output -s pelicanconf.py
+# Compile USWDS and the site's styles (needs `npm install` once).
+# To take a USWDS update: npm update @uswds/uswds, then just build.
+theme:
+    npm run --silent theme
 
-# Copy hand-crafted static pages into output/ after Pelican runs, then add the CSP.
-# HTML files have {{SITEURL}} placeholders substituted with the real base URL
-# so the page works under subdirectories (e.g. /youtuberfinder/ on GitHub Pages).
-# Usage: just copy-static "" (dev) or just copy-static "/youtuberfinder" (prod)
-copy-static siteurl="":
-    uv run python scripts/copy_static.py "{{siteurl}}"
+# Build the Pelican site
+html: theme
+    uv run python -m pelican content -o output -s pelicanconf.py
     uv run python scripts/add_csp.py
 
 # Full build: regenerate pages into a clean output directory.
-build: generate-pages
-    just clean
-    just html
-    just copy-static ""
+build: generate-pages clean html
 
 # Remove generated output
 clean:
     uv run python -c "import shutil, pathlib; shutil.rmtree('output', ignore_errors=True)"
 
 # Serve with live reload (Ctrl-C to stop)
-serve:
+serve: theme
     uv run python -m pelican --listen content -o output -s pelicanconf.py
 
 # Serve and auto-regenerate on content changes
-devserver:
+devserver: theme
     uv run python -m pelican --listen --autoreload content -o output -s pelicanconf.py
 
 # Generate production HTML (publishconf uses DELETE_OUTPUT_DIRECTORY=True)
-publish: generate-pages
+publish: generate-pages theme
     uv run python -m pelican content -o output -s publishconf.py
-    just copy-static "/youtuberfinder"
+    uv run python scripts/add_csp.py
 
 # ── Quality gates ─────────────────────────────────────────────────────────────
 
 # Python-only deterministic gates: generated artifact lint + internal links
 quality-python: html
-    just copy-static ""
     uv run python -m unittest discover -s tests
     uv run python scripts/check_pelican_artifacts.py --site-dir output
     uv run python scripts/check_links.py --site-dir output --internal-only
 
 # Cached external link audit
 quality-links: html
-    just copy-static ""
     uv run python scripts/check_mastodon_links.py
     uv run python scripts/check_links.py --site-dir output
 
@@ -126,7 +124,8 @@ check-mastodon:
     uv run python scripts/check_mastodon_links.py
 
 # Node-only gates: HTML validation, CSS browser support, accessibility
-quality-node: html copy-static
+quality-node: html
+    node --test "tests/*.test.mjs"
     npm run quality
 
 # Full quality pass

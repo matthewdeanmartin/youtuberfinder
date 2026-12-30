@@ -1,25 +1,19 @@
 Title: Mongabay
 Date: 2026-06-20
 Slug: mongabay
+Summary: Mongabay on YouTube and Mastodon (@mongabay@mastodon.green).
+Topics: yes
 save_as: creator/mongabay/index.html
 url: creator/mongabay/
 status: hidden
-Summary: News, Politics & Society creator Mongabay on YouTube and Mastodon.
+Category_Slug: news-society
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">News, Politics &amp; Society</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCnrubbmyCz8krGnpsbhJRYg" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://mastodon.green/@mongabay" target="_blank" rel="noopener noreferrer">@mongabay@mastodon.green</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>59,200</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>2733</strong></p>
-<p class="creator-profile__bio">Reader-supported news and inspiration from nature&#x27;s frontline. Mongabay is a non-profit.</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="mongabay@mastodon.green" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card"><button type="button" class="video-card__play" data-video-id="Idwui53Nipw" data-video-title="Can guns save a forest?" aria-label="Play: Can guns save a forest?"><img class="video-card__thumb" src="https://i.ytimg.com/vi/Idwui53Nipw/mqdefault.jpg" alt="" loading="lazy" width="320" height="180" /><span class="video-card__badge" aria-hidden="true">▶</span></button><div class="video-card__meta"><a class="video-card__title" href="https://www.youtube.com/watch?v=Idwui53Nipw" target="_blank" rel="noopener noreferrer">Can guns save a forest?</a><time datetime="2026-06-24">2026-06-24</time></div></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/KMSX0zlXvjo" target="_blank" rel="noopener noreferrer">How did these monkeys cross the Atlantic?</a><time datetime="2026-06-24">2026-06-24</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/HnrK6JsGofE" target="_blank" rel="noopener noreferrer">These bear cubs were for sale on Facebook</a><time datetime="2026-06-22">2026-06-22</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/8mIpICwDDyg" target="_blank" rel="noopener noreferrer">What happens after rescuing a trafficked pangolin?</a><time datetime="2026-06-20">2026-06-20</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/6MOOcS1xQ5U" target="_blank" rel="noopener noreferrer">Kenya&#x27;s overcrowded safaris: Wildlife for who?</a><time datetime="2026-06-17">2026-06-17</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="mongabay@mastodon.green" data-mastodon-url="https://mastodon.green/@mongabay"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/news-society.md"><span data-i18n="cat.news-society">News, Politics &amp; Society</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="en">Reader-supported news and inspiration from nature&#x27;s frontline. Mongabay is a non-profit.</p>
+<p><a href="https://mastodon.green/@mongabay" target="_blank" rel="noopener noreferrer">@mongabay@mastodon.green</a> · <a href="https://www.youtube.com/channel/UCnrubbmyCz8krGnpsbhJRYg" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="59200">59,200</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="2733">2,733</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="mongabay@mastodon.green" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="f_oo3e9Svuo" data-video-title="The global battle to save apes from extinction"><img src="https://i.ytimg.com/vi/f_oo3e9Svuo/mqdefault.jpg" alt="The global battle to save apes from extinction" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=f_oo3e9Svuo" target="_blank" rel="noopener noreferrer">The global battle to save apes from extinction</a><time datetime="2026-12-30">2026-12-30</time></li><li><button type="button" data-video-id="mcbaEaiU6r4" data-video-title="These fishers once supplied the world’s aquariums"><img src="https://i.ytimg.com/vi/mcbaEaiU6r4/mqdefault.jpg" alt="These fishers once supplied the world’s aquariums" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/mcbaEaiU6r4" target="_blank" rel="noopener noreferrer">These fishers once supplied the world’s aquariums</a><time datetime="2026-12-30">2026-12-30</time></li><li><button type="button" data-video-id="IJlMszUozTg" data-video-title="Conservation storytelling: lessons from the field"><img src="https://i.ytimg.com/vi/IJlMszUozTg/mqdefault.jpg" alt="Conservation storytelling: lessons from the field" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/IJlMszUozTg" target="_blank" rel="noopener noreferrer">Conservation storytelling: lessons from the field</a><time datetime="2026-12-28">2026-12-28</time></li><li><button type="button" data-video-id="gnl1eIFQ_6U" data-video-title="Why ‘storm’ is Japan’s kanji of the year"><img src="https://i.ytimg.com/vi/gnl1eIFQ_6U/mqdefault.jpg" alt="Why ‘storm’ is Japan’s kanji of the year" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/gnl1eIFQ_6U" target="_blank" rel="noopener noreferrer">Why ‘storm’ is Japan’s kanji of the year</a><time datetime="2026-12-26">2026-12-26</time></li><li><button type="button" data-video-id="8wv55OeVOnw" data-video-title="Jaguars are surprisingly social"><img src="https://i.ytimg.com/vi/8wv55OeVOnw/mqdefault.jpg" alt="Jaguars are surprisingly social" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/8wv55OeVOnw" target="_blank" rel="noopener noreferrer">Jaguars are surprisingly social</a><time datetime="2026-12-25">2026-12-25</time></li></ul>
+<section data-creator-live="mongabay@mastodon.green"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

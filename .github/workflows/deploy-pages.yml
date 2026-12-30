@@ -9,7 +9,7 @@ on:
       - ".github/workflows/deploy-pages.yml"
       - "content/**"
       - "data/**"
-      - "static/**"
+      - "tests/**"
       - "themes/**"
       - "scripts/**"
       - "pipeline/**"
@@ -62,10 +62,13 @@ jobs:
       - name: Install Node dependencies
         run: npm ci
 
-      - name: Test OAuth storage and page policies
+      - name: Run tests
         run: |
-          node --test tests/follow-storage.test.mjs
-          uv run python -X utf8 -m unittest discover -s tests -p test_csp.py
+          node --test "tests/*.test.mjs"
+          uv run python -X utf8 -m unittest discover -s tests
+
+      - name: Compile USWDS and the site's styles
+        run: npm run theme
 
       - name: Generate pages from data
         run: uv run python generate_pages.py
@@ -73,21 +76,13 @@ jobs:
       - name: Build production site
         run: uv run pelican content -o output -s publishconf.py
 
-      - name: Copy hand-crafted static pages into output
-        # static/ holds pages with complex client-side JS (e.g. the PKCE Mastodon
-        # follow tool) that are not Pelican content.  publishconf.py sets
-        # DELETE_OUTPUT_DIRECTORY=True, so we must copy these AFTER Pelican runs.
-        # {{SITEURL}} placeholders in HTML are substituted with the production base
-        # URL so CSS and nav links resolve correctly under the /youtuberfinder/ prefix.
-        run: uv run python scripts/copy_static.py /youtuberfinder
-
       - name: Add Content-Security-Policy
         run: uv run python scripts/add_csp.py
 
       - name: Run Python quality gates
         run: |
           uv run python scripts/check_pelican_artifacts.py --site-dir output --siteurl /youtuberfinder
-          uv run python scripts/check_links.py --site-dir output --internal-only --siteurl /youtuberfinder
+          uv run python scripts/check_links.py --site-dir output --internal-only --siteurl https://matthewdeanmartin.github.io/youtuberfinder
 
       - name: Run Node quality gates
         run: npm run quality

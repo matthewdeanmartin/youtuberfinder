@@ -1,25 +1,19 @@
 Title: Proof News
 Date: 2026-06-20
 Slug: proof-news
+Summary: Proof News on YouTube and Mastodon (@proofnews@mastodon.social).
+Topics: yes
 save_as: creator/proof-news/index.html
 url: creator/proof-news/
 status: hidden
-Summary: News, Politics & Society creator Proof News on YouTube and Mastodon.
+Category_Slug: news-society
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">News, Politics &amp; Society</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCFqxoOyLFpBzKw9CXAGnvQg" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://mastodon.social/@proofnews" target="_blank" rel="noopener noreferrer">@proofnews@mastodon.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>921</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>325</strong></p>
-<p class="creator-profile__bio">Proof is investigating the social impacts of AI.</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="proofnews@mastodon.social" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/hcNNK3hLfjo" target="_blank" rel="noopener noreferrer">Do you want AI listening to your therapy sessions?</a><time datetime="2026-06-24">2026-06-24</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/TTN7-xwPmvs" target="_blank" rel="noopener noreferrer">Can robots ease the nurse shortage?</a><time datetime="2026-06-12">2026-06-12</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/boTVU1ENXE4" target="_blank" rel="noopener noreferrer">An Uber or Hinge for nursing gigs?</a><time datetime="2026-06-02">2026-06-02</time></li><li class="video-card"><button type="button" class="video-card__play" data-video-id="MFGq_7T2wIk" data-video-title="An Uber-like app for nursing gigs?" aria-label="Play: An Uber-like app for nursing gigs?"><img class="video-card__thumb" src="https://i.ytimg.com/vi/MFGq_7T2wIk/mqdefault.jpg" alt="" loading="lazy" width="320" height="180" /><span class="video-card__badge" aria-hidden="true">▶</span></button><div class="video-card__meta"><a class="video-card__title" href="https://www.youtube.com/watch?v=MFGq_7T2wIk" target="_blank" rel="noopener noreferrer">An Uber-like app for nursing gigs?</a><time datetime="2026-06-02">2026-06-02</time></div></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/hOCFaw5Tttk" target="_blank" rel="noopener noreferrer">How hotel housekeepers fought back against robot bosses</a><time datetime="2026-05-21">2026-05-21</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="proofnews@mastodon.social" data-mastodon-url="https://mastodon.social/@proofnews"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/news-society.md"><span data-i18n="cat.news-society">News, Politics &amp; Society</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="en">Proof is investigating the social impacts of AI.</p>
+<p><a href="https://mastodon.social/@proofnews" target="_blank" rel="noopener noreferrer">@proofnews@mastodon.social</a> · <a href="https://www.youtube.com/channel/UCFqxoOyLFpBzKw9CXAGnvQg" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="921">921</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="325">325</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="proofnews@mastodon.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="S2gIaYGLMGs" data-video-title="Doctors are training AI — for $400 per hour"><img src="https://i.ytimg.com/vi/S2gIaYGLMGs/mqdefault.jpg" alt="Doctors are training AI — for $400 per hour" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/S2gIaYGLMGs" target="_blank" rel="noopener noreferrer">Doctors are training AI — for $400 per hour</a><time datetime="2026-12-18">2026-12-18</time></li><li><button type="button" data-video-id="lSFCQlFFF7o" data-video-title="AI is turning reporters into $24/hr &quot;bot-babysitters&quot;"><img src="https://i.ytimg.com/vi/lSFCQlFFF7o/mqdefault.jpg" alt="AI is turning reporters into $24/hr &quot;bot-babysitters&quot;" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/lSFCQlFFF7o" target="_blank" rel="noopener noreferrer">AI is turning reporters into $24/hr &quot;bot-babysitters&quot;</a><time datetime="2026-12-09">2026-12-09</time></li><li><button type="button" data-video-id="M1TRsgta6WA" data-video-title="​Therapy via text? Baltimore County Public Schools spent millions on the app Talkspace"><img src="https://i.ytimg.com/vi/M1TRsgta6WA/mqdefault.jpg" alt="​Therapy via text? Baltimore County Public Schools spent millions on the app Talkspace" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/M1TRsgta6WA" target="_blank" rel="noopener noreferrer">​Therapy via text? Baltimore County Public Schools spent millions on the app Talkspace</a><time datetime="2026-11-30">2026-11-30</time></li><li><button type="button" data-video-id="1wzFFZOLlq0" data-video-title="The Uberization of Elder Care"><img src="https://i.ytimg.com/vi/1wzFFZOLlq0/mqdefault.jpg" alt="The Uberization of Elder Care" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/1wzFFZOLlq0" target="_blank" rel="noopener noreferrer">The Uberization of Elder Care</a><time datetime="2026-11-23">2026-11-23</time></li><li><button type="button" data-video-id="dgRyZ1xo-vQ" data-video-title="Our work requires real, human reporting — and we need your help"><img src="https://i.ytimg.com/vi/dgRyZ1xo-vQ/mqdefault.jpg" alt="Our work requires real, human reporting — and we need your help" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/dgRyZ1xo-vQ" target="_blank" rel="noopener noreferrer">Our work requires real, human reporting — and we need your help</a><time datetime="2026-11-10">2026-11-10</time></li></ul>
+<section data-creator-live="proofnews@mastodon.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

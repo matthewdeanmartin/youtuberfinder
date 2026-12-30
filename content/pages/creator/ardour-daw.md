@@ -1,25 +1,19 @@
 Title: Ardour DAW
 Date: 2026-06-20
 Slug: ardour-daw
+Summary: Ardour DAW on YouTube and Mastodon (@ardour@fosstodon.org).
+Topics: yes
 save_as: creator/ardour-daw/index.html
 url: creator/ardour-daw/
 status: hidden
-Summary: Technology & Computing creator Ardour DAW on YouTube and Mastodon.
+Category_Slug: technology
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Technology &amp; Computing</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCqeg5vkTkH-DYxmOO9FJOHA" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://fosstodon.org/@ardour" target="_blank" rel="noopener noreferrer">@ardour@fosstodon.org</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>8,300</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>2703</strong></p>
-<p class="creator-profile__bio">Free/libre digital audio workstation. Record, edit, and mix on Linux, macOS, and Windows.</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="ardour@fosstodon.org" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/DBY_iki4giI" target="_blank" rel="noopener noreferrer">WIP: control surfaces now grouped by vendors #shorts</a><time datetime="2026-05-28">2026-05-28</time></li><li class="video-card"><button type="button" class="video-card__play" data-video-id="rKN1o_zM3_U" data-video-title="What&#x27;s new in Ardour 9.5" aria-label="Play: What&#x27;s new in Ardour 9.5"><img class="video-card__thumb" src="https://i.ytimg.com/vi/rKN1o_zM3_U/mqdefault.jpg" alt="" loading="lazy" width="320" height="180" /><span class="video-card__badge" aria-hidden="true">▶</span></button><div class="video-card__meta"><a class="video-card__title" href="https://www.youtube.com/watch?v=rKN1o_zM3_U" target="_blank" rel="noopener noreferrer">What&#x27;s new in Ardour 9.5</a><time datetime="2026-05-19">2026-05-19</time></div></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/SsK_taVkjtc" target="_blank" rel="noopener noreferrer">New in Ardour 9.1: MIDI note duplication</a><time datetime="2026-02-22">2026-02-22</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/i9bXGdvKyQc" target="_blank" rel="noopener noreferrer">New in Ardour 9.1: MIDI note chase</a><time datetime="2026-02-21">2026-02-21</time></li><li class="video-card"><button type="button" class="video-card__play" data-video-id="DEFFplnYbxA" data-video-title="What&#x27;s New in Ardour 9.0" aria-label="Play: What&#x27;s New in Ardour 9.0"><img class="video-card__thumb" src="https://i.ytimg.com/vi/DEFFplnYbxA/mqdefault.jpg" alt="" loading="lazy" width="320" height="180" /><span class="video-card__badge" aria-hidden="true">▶</span></button><div class="video-card__meta"><a class="video-card__title" href="https://www.youtube.com/watch?v=DEFFplnYbxA" target="_blank" rel="noopener noreferrer">What&#x27;s New in Ardour 9.0</a><time datetime="2026-02-06">2026-02-06</time></div></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="ardour@fosstodon.org" data-mastodon-url="https://fosstodon.org/@ardour"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/technology.md"><span data-i18n="cat.technology">Technology &amp; Computing</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="en">Free/libre digital audio workstation. Record, edit, and mix on Linux, macOS, and Windows.</p>
+<p><a href="https://fosstodon.org/@ardour" target="_blank" rel="noopener noreferrer">@ardour@fosstodon.org</a> · <a href="https://www.youtube.com/channel/UCqeg5vkTkH-DYxmOO9FJOHA" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="8300">8,300</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="2703">2,703</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="ardour@fosstodon.org" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="fkd4xojiH2c" data-video-title="New in Ardour 9.8: Key visualization and enforcement"><img src="https://i.ytimg.com/vi/fkd4xojiH2c/mqdefault.jpg" alt="New in Ardour 9.8: Key visualization and enforcement" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=fkd4xojiH2c" target="_blank" rel="noopener noreferrer">New in Ardour 9.8: Key visualization and enforcement</a><time datetime="2026-09-24">2026-09-24</time></li><li><button type="button" data-video-id="DBY_iki4giI" data-video-title="WIP: control surfaces now grouped by vendors #shorts"><img src="https://i.ytimg.com/vi/DBY_iki4giI/mqdefault.jpg" alt="WIP: control surfaces now grouped by vendors #shorts" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/DBY_iki4giI" target="_blank" rel="noopener noreferrer">WIP: control surfaces now grouped by vendors #shorts</a><time datetime="2026-05-28">2026-05-28</time></li><li><button type="button" data-video-id="rKN1o_zM3_U" data-video-title="What&#x27;s new in Ardour 9.5"><img src="https://i.ytimg.com/vi/rKN1o_zM3_U/mqdefault.jpg" alt="What&#x27;s new in Ardour 9.5" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=rKN1o_zM3_U" target="_blank" rel="noopener noreferrer">What&#x27;s new in Ardour 9.5</a><time datetime="2026-05-19">2026-05-19</time></li><li><button type="button" data-video-id="SsK_taVkjtc" data-video-title="New in Ardour 9.1: MIDI note duplication"><img src="https://i.ytimg.com/vi/SsK_taVkjtc/mqdefault.jpg" alt="New in Ardour 9.1: MIDI note duplication" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/SsK_taVkjtc" target="_blank" rel="noopener noreferrer">New in Ardour 9.1: MIDI note duplication</a><time datetime="2026-02-22">2026-02-22</time></li><li><button type="button" data-video-id="i9bXGdvKyQc" data-video-title="New in Ardour 9.1: MIDI note chase"><img src="https://i.ytimg.com/vi/i9bXGdvKyQc/mqdefault.jpg" alt="New in Ardour 9.1: MIDI note chase" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/i9bXGdvKyQc" target="_blank" rel="noopener noreferrer">New in Ardour 9.1: MIDI note chase</a><time datetime="2026-02-21">2026-02-21</time></li></ul>
+<section data-creator-live="ardour@fosstodon.org"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

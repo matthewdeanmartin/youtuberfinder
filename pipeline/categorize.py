@@ -54,6 +54,9 @@ TERMS = {
         "office suite": 5, "productivity suite": 5, "compiler": 5,
         "kernel": 5, "command line": 5, "terminal": 3, "git": 3,
         "プログラミング": 5, "ソフトウェア": 5, "ゲーム制作": 3,
+        "wikimedia": 4, "wikipedia": 4, "logiciel": 5, "logiciels": 5, "numérique": 4,
+        "informática": 5, "informatica": 5, "informatique": 5, "tecnología": 5,
+        "tecnologia": 5, "software libre": 5, "browser": 4,
     },
     "gaming": {
         "gaming": 5, "gamer": 5, "gameplay": 5, "video game": 5, "speedrun": 6,
@@ -84,11 +87,15 @@ TERMS = {
         "geology": 5, "ecology": 4, "professor": 4, "phd": 3, "doctoral": 4,
         "researcher": 4, "knowledge": 2, "learning": 3, "lifelong learning": 5,
         "研究": 3, "教育": 5,
+        "hochschule": 4, "wissenschaft": 4, "forschung": 4, "recherche": 3, "sciences": 4,
+        "ciencia": 4, "ciências": 4, "scienza": 4, "universidad": 4, "università": 4,
+        "universidade": 4, "stadtbibliothek": 4, "universitätsbibliothek": 5,
     },
     "music": {
         "music": 5, "musician": 5, "concert": 5, "band": 4, "guitar": 4,
         "audio": 3, "radio": 3, "record label": 5, "dj": 4, "singing": 3,
         "singer": 4, "歌": 4, "音楽": 5, "ギター": 4, "dtmer": 4, "作曲": 4,
+        "musik": 5, "musiker": 5, "musique": 5, "música": 5, "musica": 5, "punkrock": 5, "composer": 4,
     },
     "art-making": {
         "artist": 5, "illustrator": 5, "illustration": 5, "drawing": 4,
@@ -96,6 +103,7 @@ TERMS = {
         "maker": 4, "tinkerer": 3, "3d": 3, "animation": 4, "anime": 3,
         "art": 3, "craft": 4, "絵": 4, "イラスト": 5, "写真": 5, "漫画": 4,
         "アニメ": 4, "動画編集": 3,
+        "cartoonist": 5, "comics": 4, "artista": 5, "künstler": 5, "arte": 3,
     },
     "news-society": {
         "news": 6, "journalism": 5, "journalist": 5, "politics": 5,
@@ -116,6 +124,11 @@ TERMS = {
         "foundation": 3, "stiftung": 3, "regulator": 4, "regulatory": 4,
         "think tank": 5, "satire": 4, "newspaper": 5, "magazine": 2,
         "press": 2, "current affairs": 5, "public broadcaster": 5,
+        "politik": 5, "politique": 5, "política": 5, "politica": 5, "partei": 5, "partido": 5,
+        "partito": 5, "die linke": 5, "die grünen": 5, "bündnis 90": 5, "kreisverband": 5,
+        "nachrichten": 6, "noticias": 6, "notícias": 6, "notizie": 6, "actualité": 4,
+        "journalisme": 5, "journalismus": 5, "periodismo": 5, "giornalista": 5,
+        "syndicat": 5, "union syndicale": 5, "menschenrechte": 5, "mdb": 5,
         "共産党": 6, "民主党": 6, "弁護士": 5, "報道": 6,
     },
     "culture-entertainment": {
@@ -125,16 +138,37 @@ TERMS = {
         # Publishers, theatres, museums and the books world.
         "publisher": 4, "publishing": 4, "verlag": 4, "book": 3, "books": 3,
         "novel": 4, "literature": 4, "theatre": 4, "theater": 4,
-        "museum": 4, "gallery": 3, "festival": 3, "magazine": 4,
+        "museum": 4, "musée": 4, "museo": 4, "autorin": 4, "filmmaker": 5, "filmemacher": 5, "gallery": 3, "festival": 3, "magazine": 4,
     },
     "lifestyle-hobbies": {
         "travel": 5, "outdoors": 5, "cycling": 4, "food": 4, "cooking": 4,
         "beauty": 4, "fitness": 4, "horse": 4, "equestrian": 5, "camera": 3,
         "asmr": 3, "散歩": 4, "旅行": 5, "競馬": 5, "卓球": 5, "カメラ": 3,
         "gardening": 5, "hiking": 5, "recipe": 4, "vegan": 4, "knitting": 5,
-        "public transport": 4, "urbanism": 4, "urbanist": 5, "transit": 3,
+        "fahrrad": 5, "vélo": 5, "bicicleta": 5, "reisen": 4, "public transport": 4, "urbanism": 4, "urbanist": 5, "transit": 3,
         "sustainability": 3, "climate": 3, "environment": 3,
     },
+}
+
+
+# Latin letters and digits, accents included. Kana and kanji are left out on
+# purpose: "VTuberです" must still match "vtuber".
+_LATIN = "0-9a-z\u00c0-\u024f"
+# Terms this long may also start a longer word ("podcast" in "podcaster").
+_PREFIX_LENGTH = 6
+
+
+def _term_pattern(term: str) -> re.Pattern[str]:
+    """Match a term as a word, so that "art" is not found in "party"."""
+    if not re.search(f"[{_LATIN}]", term):
+        return re.compile(re.escape(term))  # Japanese has no spaces between words
+    ending = "" if len(term) >= _PREFIX_LENGTH else f"s?(?![{_LATIN}])"
+    return re.compile(f"(?<![{_LATIN}]){re.escape(term)}{ending}")
+
+
+TERM_PATTERNS = {
+    category: [(term, weight, _term_pattern(term)) for term, weight in terms.items()]
+    for category, terms in TERMS.items()
 }
 
 
@@ -187,24 +221,29 @@ class Classification:
 
 
 def classify(account: dict) -> Classification:
-    text = classification_text(account)
+    category, confidence, matched = classify_text(classification_text(account))
+    return Classification(category, confidence, matched, account_type(account))
+
+
+def classify_text(text: str) -> tuple[str, str, tuple[str, ...]]:
+    """Return ``(category, confidence, matched terms)`` for casefolded text."""
     scores: dict[str, int] = {}
     matches: dict[str, list[str]] = {}
-    for category, weighted_terms in TERMS.items():
-        for term, weight in weighted_terms.items():
-            if term in text:
+    for category, weighted_terms in TERM_PATTERNS.items():
+        for term, weight, pattern in weighted_terms:
+            if pattern.search(text):
                 scores[category] = scores.get(category, 0) + weight
                 matches.setdefault(category, []).append(term)
 
     if not scores:
-        return Classification("other", "low", (), account_type(account))
+        return "other", "low", ()
 
     ranked = sorted(scores.items(), key=lambda item: (-item[1], CATEGORY_SORTORDER.index(item[0])))
     category, score = ranked[0]
     runner_up = ranked[1][1] if len(ranked) > 1 else 0
     margin = score - runner_up
     confidence = "high" if score >= 8 and margin >= 3 else "medium" if score >= 4 else "low"
-    return Classification(category, confidence, tuple(matches.get(category, ())), account_type(account))
+    return category, confidence, tuple(matches[category])
 
 
 def classify_database(db: sqlite3.Connection) -> dict[str, int]:

@@ -1,24 +1,18 @@
 Title: metalamerica
 Date: 2026-06-20
 Slug: metalamerica
+Summary: metalamerica on YouTube and Mastodon (@metalamerica@mastodon.social).
+Topics: yes
 save_as: creator/metalamerica/index.html
 url: creator/metalamerica/
 status: hidden
-Summary: Other creator metalamerica on YouTube and Mastodon.
+Category_Slug: music
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Other</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCk31KuPS5EWxN4FrJgeCzeQ" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://mastodon.social/@metalamerica" target="_blank" rel="noopener noreferrer">@metalamerica@mastodon.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>5,170</strong></p>
-<p class="creator-profile__bio"></p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="metalamerica@mastodon.social" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/dPcbrkkR6CE" target="_blank" rel="noopener noreferrer">Financing Options</a><time datetime="2026-06-24">2026-06-24</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/FfpQA0rQ0Cg" target="_blank" rel="noopener noreferrer">Financing your metal building</a><time datetime="2026-06-23">2026-06-23</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/L29uIN0lT2Y" target="_blank" rel="noopener noreferrer">My husband: You don&#x27;t need more clothes</a><time datetime="2026-06-19">2026-06-19</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/Pgo2s855Uo0" target="_blank" rel="noopener noreferrer">Shop Tips</a><time datetime="2026-06-17">2026-06-17</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/0VOgcxRPblg" target="_blank" rel="noopener noreferrer">_Don&#x27;t you ever worry about him talking to other women__ (1)</a><time datetime="2026-06-15">2026-06-15</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="metalamerica@mastodon.social" data-mastodon-url="https://mastodon.social/@metalamerica"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/music.md"><span data-i18n="cat.music">Music</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p><a href="https://mastodon.social/@metalamerica" target="_blank" rel="noopener noreferrer">@metalamerica@mastodon.social</a> · <a href="https://www.youtube.com/channel/UCk31KuPS5EWxN4FrJgeCzeQ" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="5170">5,170</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="metalamerica@mastodon.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="WHbzBwxNSgM" data-video-title="Build Bigger and Lease Out the Rest | Red Iron Warehouse #Shorts"><img src="https://i.ytimg.com/vi/WHbzBwxNSgM/mqdefault.jpg" alt="Build Bigger and Lease Out the Rest | Red Iron Warehouse #Shorts" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/WHbzBwxNSgM" target="_blank" rel="noopener noreferrer">Build Bigger and Lease Out the Rest | Red Iron Warehouse #Shorts</a><time datetime="2026-12-30">2026-12-30</time></li><li><button type="button" data-video-id="R9m7Ka9aeCk" data-video-title="How a Metal Building Goes Up, Start to Finish #shorts"><img src="https://i.ytimg.com/vi/R9m7Ka9aeCk/mqdefault.jpg" alt="How a Metal Building Goes Up, Start to Finish #shorts" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/R9m7Ka9aeCk" target="_blank" rel="noopener noreferrer">How a Metal Building Goes Up, Start to Finish #shorts</a><time datetime="2026-12-29">2026-12-29</time></li><li><button type="button" data-video-id="iNTLsl1KTbQ" data-video-title="Dear Season"><img src="https://i.ytimg.com/vi/iNTLsl1KTbQ/mqdefault.jpg" alt="Dear Season" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/iNTLsl1KTbQ" target="_blank" rel="noopener noreferrer">Dear Season</a><time datetime="2026-12-28">2026-12-28</time></li><li><button type="button" data-video-id="7iNPtP4YpYY" data-video-title="Missed it by ONE foot 😬🎄 #shorts"><img src="https://i.ytimg.com/vi/7iNPtP4YpYY/mqdefault.jpg" alt="Missed it by ONE foot 😬🎄 #shorts" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/7iNPtP4YpYY" target="_blank" rel="noopener noreferrer">Missed it by ONE foot 😬🎄 #shorts</a><time datetime="2026-12-24">2026-12-24</time></li><li><button type="button" data-video-id="gMmZHHxbNbw" data-video-title="Pre-Engineered vs Weld-Up Steel Building: What&#x27;s the Difference? #Shorts"><img src="https://i.ytimg.com/vi/gMmZHHxbNbw/mqdefault.jpg" alt="Pre-Engineered vs Weld-Up Steel Building: What&#x27;s the Difference? #Shorts" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/gMmZHHxbNbw" target="_blank" rel="noopener noreferrer">Pre-Engineered vs Weld-Up Steel Building: What&#x27;s the Difference? #Shorts</a><time datetime="2026-12-23">2026-12-23</time></li></ul>
+<section data-creator-live="metalamerica@mastodon.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

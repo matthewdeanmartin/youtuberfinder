@@ -1,25 +1,19 @@
 Title: ProPublica
 Date: 2026-06-20
 Slug: propublica
+Summary: ProPublica on YouTube and Mastodon (@ProPublica@newsie.social).
+Topics: yes
 save_as: creator/propublica/index.html
 url: creator/propublica/
 status: hidden
-Summary: News, Politics & Society creator ProPublica on YouTube and Mastodon.
+Category_Slug: news-society
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">News, Politics &amp; Society</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCtCL58_DaVdVRmev3yHK7pg" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://newsie.social/@ProPublica" target="_blank" rel="noopener noreferrer">@ProPublica@newsie.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>189,000</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>182602</strong></p>
-<p class="creator-profile__bio">The official Mastodon page for ProPublica. Pursuing stories with moral force.</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="ProPublica@newsie.social" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/MF22aN9mPvc" target="_blank" rel="noopener noreferrer">He warned parents against vitamin K shots. Now he’s changed his mind.</a><time datetime="2026-06-23">2026-06-23</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/4s4YNX5Sr_s" target="_blank" rel="noopener noreferrer">A 5-year-old died. The crash is missing from the bus company’s safety record.</a><time datetime="2026-06-17">2026-06-17</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/LcXmGS1Mt0Q" target="_blank" rel="noopener noreferrer">The man behind Trump’s counterterrorism strategy</a><time datetime="2026-06-09">2026-06-09</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/QhmKhOTGeGk" target="_blank" rel="noopener noreferrer">Tell us about your experience with school vouchers</a><time datetime="2026-06-08">2026-06-08</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/eJFbVhAdTkg" target="_blank" rel="noopener noreferrer">Toxic Wastewater Is Spewing From Old Oil Wells</a><time datetime="2026-06-02">2026-06-02</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="ProPublica@newsie.social" data-mastodon-url="https://newsie.social/@ProPublica"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/news-society.md"><span data-i18n="cat.news-society">News, Politics &amp; Society</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="en">The official Mastodon page for ProPublica. Pursuing stories with moral force.</p>
+<p><a href="https://newsie.social/@ProPublica" target="_blank" rel="noopener noreferrer">@ProPublica@newsie.social</a> · <a href="https://www.youtube.com/channel/UCtCL58_DaVdVRmev3yHK7pg" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="189000">189,000</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="182602">182,602</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="ProPublica@newsie.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="UxU-r0-YG58" data-video-title="The U.S. Built a Blueprint to Avoid Civilian War Casualties. Pete Hegseth Scrapped It."><img src="https://i.ytimg.com/vi/UxU-r0-YG58/mqdefault.jpg" alt="The U.S. Built a Blueprint to Avoid Civilian War Casualties. Pete Hegseth Scrapped It." loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/UxU-r0-YG58" target="_blank" rel="noopener noreferrer">The U.S. Built a Blueprint to Avoid Civilian War Casualties. Pete Hegseth Scrapped It.</a><time datetime="2026-12-21">2026-12-21</time></li><li><button type="button" data-video-id="2TMREr2zqk8" data-video-title="Pete Hegseth Gutted an Effort to Save Civilian Lives in War Zones"><img src="https://i.ytimg.com/vi/2TMREr2zqk8/mqdefault.jpg" alt="Pete Hegseth Gutted an Effort to Save Civilian Lives in War Zones" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=2TMREr2zqk8" target="_blank" rel="noopener noreferrer">Pete Hegseth Gutted an Effort to Save Civilian Lives in War Zones</a><time datetime="2026-12-19">2026-12-19</time></li><li><button type="button" data-video-id="tMsYs5cJrOY" data-video-title="Help us report on U.S. military spending"><img src="https://i.ytimg.com/vi/tMsYs5cJrOY/mqdefault.jpg" alt="Help us report on U.S. military spending" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/tMsYs5cJrOY" target="_blank" rel="noopener noreferrer">Help us report on U.S. military spending</a><time datetime="2026-12-17">2026-12-17</time></li><li><button type="button" data-video-id="hrdUhh9hKxU" data-video-title="I was detained by ICE my senior year of high school"><img src="https://i.ytimg.com/vi/hrdUhh9hKxU/mqdefault.jpg" alt="I was detained by ICE my senior year of high school" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/hrdUhh9hKxU" target="_blank" rel="noopener noreferrer">I was detained by ICE my senior year of high school</a><time datetime="2026-12-11">2026-12-11</time></li><li><button type="button" data-video-id="eTQ_WiL68t8" data-video-title="The “Rape Club” in Dublin was just the beginning"><img src="https://i.ytimg.com/vi/eTQ_WiL68t8/mqdefault.jpg" alt="The “Rape Club” in Dublin was just the beginning" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/eTQ_WiL68t8" target="_blank" rel="noopener noreferrer">The “Rape Club” in Dublin was just the beginning</a><time datetime="2026-12-08">2026-12-08</time></li></ul>
+<section data-creator-live="ProPublica@newsie.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

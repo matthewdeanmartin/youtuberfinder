@@ -1,25 +1,19 @@
 Title: Lisa Badum
 Date: 2026-06-20
 Slug: lisa-badum
+Summary: Lisa Badum on YouTube and Mastodon (@badumlisa@gruene.social).
+Topics: yes
 save_as: creator/lisa-badum/index.html
 url: creator/lisa-badum/
 status: hidden
-Summary: Other creator Lisa Badum on YouTube and Mastodon.
+Category_Slug: news-society
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Other</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCEWjCdSFg5sjIkxmhezo2-A" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://gruene.social/@badumlisa" target="_blank" rel="noopener noreferrer">@badumlisa@gruene.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>151</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>1092</strong></p>
-<p class="creator-profile__bio">🌻 MdB | Sprecherin für Klimapolitik @ GrueneBundestag | Oberfranken, Bamberg, Forchheim</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="badumlisa@gruene.social" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/pJz2gVXILxI" target="_blank" rel="noopener noreferrer">Sie haben Angst</a><time datetime="2026-06-11">2026-06-11</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/R6jtrGNx9rk" target="_blank" rel="noopener noreferrer">Jetzt ist er da, der Referentenentwurf für das Teuer-Heizen-Gesetz der Merz-Regierung.</a><time datetime="2026-06-07">2026-06-07</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/0c2oOoia854" target="_blank" rel="noopener noreferrer">Bahn günstiger als Döner?</a><time datetime="2026-06-06">2026-06-06</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/TwUojTbEZl8" target="_blank" rel="noopener noreferrer">Außer Spesen nichts gewesen.</a><time datetime="2026-06-06">2026-06-06</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/zguN7F3UdPU" target="_blank" rel="noopener noreferrer">Bankrotterklärung der Bundesregierung.</a><time datetime="2026-06-05">2026-06-05</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="badumlisa@gruene.social" data-mastodon-url="https://gruene.social/@badumlisa"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/news-society.md"><span data-i18n="cat.news-society">News, Politics &amp; Society</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="de">🌻 MdB | Sprecherin für Klimapolitik @ GrueneBundestag | Oberfranken, Bamberg, Forchheim</p>
+<p><a href="https://gruene.social/@badumlisa" target="_blank" rel="noopener noreferrer">@badumlisa@gruene.social</a> · <a href="https://www.youtube.com/channel/UCEWjCdSFg5sjIkxmhezo2-A" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="151">151</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="1092">1,092</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="badumlisa@gruene.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="U0eucj7j9bg" data-video-title="Tankrabatt vorbei und jetzt?"><img src="https://i.ytimg.com/vi/U0eucj7j9bg/mqdefault.jpg" alt="Tankrabatt vorbei und jetzt?" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/U0eucj7j9bg" target="_blank" rel="noopener noreferrer">Tankrabatt vorbei und jetzt?</a><time datetime="2026-12-30">2026-12-30</time></li><li><button type="button" data-video-id="cG52H9Bf10A" data-video-title="Für Dich und Deine Liebsten"><img src="https://i.ytimg.com/vi/cG52H9Bf10A/mqdefault.jpg" alt="Für Dich und Deine Liebsten" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/cG52H9Bf10A" target="_blank" rel="noopener noreferrer">Für Dich und Deine Liebsten</a><time datetime="2026-12-24">2026-12-24</time></li><li><button type="button" data-video-id="u38Omxjd26c" data-video-title="Du machst den Unterschied!"><img src="https://i.ytimg.com/vi/u38Omxjd26c/mqdefault.jpg" alt="Du machst den Unterschied!" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/u38Omxjd26c" target="_blank" rel="noopener noreferrer">Du machst den Unterschied!</a><time datetime="2026-12-22">2026-12-22</time></li><li><button type="button" data-video-id="b19L0buuvYU" data-video-title="AfD-Doppelmoral aufgedeckt"><img src="https://i.ytimg.com/vi/b19L0buuvYU/mqdefault.jpg" alt="AfD-Doppelmoral aufgedeckt" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/b19L0buuvYU" target="_blank" rel="noopener noreferrer">AfD-Doppelmoral aufgedeckt</a><time datetime="2026-12-20">2026-12-20</time></li><li><button type="button" data-video-id="4HqRBwBPtx4" data-video-title="Zu viel Lobbydruck?"><img src="https://i.ytimg.com/vi/4HqRBwBPtx4/mqdefault.jpg" alt="Zu viel Lobbydruck?" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/4HqRBwBPtx4" target="_blank" rel="noopener noreferrer">Zu viel Lobbydruck?</a><time datetime="2026-12-12">2026-12-12</time></li></ul>
+<section data-creator-live="badumlisa@gruene.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

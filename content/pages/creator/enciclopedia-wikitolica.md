@@ -1,25 +1,18 @@
 Title: Enciclopedia Wikitólica
 Date: 2026-06-20
 Slug: enciclopedia-wikitolica
+Summary: Enciclopedia Wikitólica on YouTube and Mastodon (@wikitolica@mastodon.social).
+Topics: yes
 save_as: creator/enciclopedia-wikitolica/index.html
 url: creator/enciclopedia-wikitolica/
 status: hidden
-Summary: Other creator Enciclopedia Wikitólica on YouTube and Mastodon.
+Category_Slug: culture-entertainment
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Other</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCM044y84DJWNHz0KqOqW5gg" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://mastodon.social/@wikitolica" target="_blank" rel="noopener noreferrer">@wikitolica@mastodon.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>29</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>1</strong></p>
-<p class="creator-profile__bio">Wikitólica es la enciclopedia católica online y wiki de Fe, doctrina, tradición, santos, liturgia, papas, historia y magisterio de la Iglesia. :clippy: Disponible en www.wikitolica.com</p>
-
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/pSHeT4hxLvo" target="_blank" rel="noopener noreferrer">📜✝️ ¿Qué es un dogma y cuáles son los más importantes?</a><time datetime="2026-06-23">2026-06-23</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/pbDRvJyHYmc" target="_blank" rel="noopener noreferrer">📜✝️ ¿Qué es un dogma y cuáles son los más importantes?</a><time datetime="2026-06-23">2026-06-23</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/sozrBBMI7yA" target="_blank" rel="noopener noreferrer">Sigue 👉 @wikitolica</a><time datetime="2026-06-23">2026-06-23</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/LJZjFZ5zqv8" target="_blank" rel="noopener noreferrer">📜✝️ ¿Qué es un dogma y cuáles son los más importantes?</a><time datetime="2026-06-23">2026-06-23</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/6lHcoODpTXo" target="_blank" rel="noopener noreferrer">📜✝️ ¿Qué es un dogma y cuáles son los más importantes?</a><time datetime="2026-06-23">2026-06-23</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="wikitolica@mastodon.social" data-mastodon-url="https://mastodon.social/@wikitolica"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/culture-entertainment.md"><span data-i18n="cat.culture-entertainment">Culture &amp; Entertainment</span></a> · <span data-i18n="type.bot">Bot</span></p>
+<p lang="es">Wikitólica es la enciclopedia católica online y wiki de Fe, doctrina, tradición, santos, liturgia, papas, historia y magisterio de la Iglesia. :clippy: Disponible en www.wikitolica.com</p>
+<p><a href="https://mastodon.social/@wikitolica" target="_blank" rel="noopener noreferrer">@wikitolica@mastodon.social</a> · <a href="https://www.youtube.com/channel/UCM044y84DJWNHz0KqOqW5gg" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="29">29</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="1">1</span></dd></div></dl>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="Mztb-gpAb5g" data-video-title="¿Te toca velar de noche y nadie te ve?"><img src="https://i.ytimg.com/vi/Mztb-gpAb5g/mqdefault.jpg" alt="¿Te toca velar de noche y nadie te ve?" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/Mztb-gpAb5g" target="_blank" rel="noopener noreferrer">¿Te toca velar de noche y nadie te ve?</a><time datetime="2026-12-29">2026-12-29</time></li><li><button type="button" data-video-id="9phEFk4Sx4Y" data-video-title="¿Tu próxima inocentada… sabes a quién conmemora?"><img src="https://i.ytimg.com/vi/9phEFk4Sx4Y/mqdefault.jpg" alt="¿Tu próxima inocentada… sabes a quién conmemora?" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/9phEFk4Sx4Y" target="_blank" rel="noopener noreferrer">¿Tu próxima inocentada… sabes a quién conmemora?</a><time datetime="2026-12-27">2026-12-27</time></li><li><button type="button" data-video-id="2DesUSZDKEI" data-video-title="¿Tu familia tiene que ser perfecta para ser sagrada?"><img src="https://i.ytimg.com/vi/2DesUSZDKEI/mqdefault.jpg" alt="¿Tu familia tiene que ser perfecta para ser sagrada?" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/2DesUSZDKEI" target="_blank" rel="noopener noreferrer">¿Tu familia tiene que ser perfecta para ser sagrada?</a><time datetime="2026-12-26">2026-12-26</time></li><li><button type="button" data-video-id="MmcbHTpPrTk" data-video-title="Hoy celebramos a San Esteban"><img src="https://i.ytimg.com/vi/MmcbHTpPrTk/mqdefault.jpg" alt="Hoy celebramos a San Esteban" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/MmcbHTpPrTk" target="_blank" rel="noopener noreferrer">Hoy celebramos a San Esteban</a><time datetime="2026-12-25">2026-12-25</time></li><li><button type="button" data-video-id="_LanAv-Jwxo" data-video-title="¿Estás seguro de que Jesús nació un veinticinco de diciembre?"><img src="https://i.ytimg.com/vi/_LanAv-Jwxo/mqdefault.jpg" alt="¿Estás seguro de que Jesús nació un veinticinco de diciembre?" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/_LanAv-Jwxo" target="_blank" rel="noopener noreferrer">¿Estás seguro de que Jesús nació un veinticinco de diciembre?</a><time datetime="2026-12-24">2026-12-24</time></li></ul>
+<section data-creator-live="wikitolica@mastodon.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

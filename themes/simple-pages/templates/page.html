@@ -1,14 +1,8 @@
 {% extends "base.html" %}
 
-{% block title %}{{ page.title | e }} - {{ SITENAME | e }}{% endblock %}
+{% block title %}{{ page.title | striptags | e }} - {{ SITENAME | e }}{% endblock %}
 
 {% block content %}
-<article class="page">
-    <div class="page-heading">
-        <h1>{{ page.title | e }}</h1>
-    </div>
-    <div class="entry-content">
-        {{ page.content }}
-    </div>
-</article>
+<h1{% if page.i18n is defined %} data-i18n="{{ page.i18n }}"{% endif %}>{{ page.title | striptags | e }}</h1>
+{{ page.content }}
 {% endblock %}

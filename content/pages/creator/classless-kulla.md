@@ -1,25 +1,18 @@
 Title: classless Kulla
 Date: 2026-06-20
 Slug: classless-kulla
+Summary: classless Kulla on YouTube and Mastodon (@classless@mstdn.social).
+Topics: yes
 save_as: creator/classless-kulla/index.html
 url: creator/classless-kulla/
 status: hidden
-Summary: Technology & Computing creator classless Kulla on YouTube and Mastodon.
+Category_Slug: culture-entertainment
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Technology &amp; Computing</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCkorWUITYCI1Lykddx1zZSA" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://mstdn.social/@classless" target="_blank" rel="noopener noreferrer">@classless@mstdn.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>2</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>523</strong></p>
-<p class="creator-profile__bio">mostly English/Deutsch - travelling lecturer, writer, vocalist, dj - class struggle, ideology, altered states &amp; pleasure - always looking for gigs/shows - classless.org</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="classless@mstdn.social" hidden>Follow on Mastodon</button></p>
-</header>
-
-
-
-<section class="creator-live" data-creator-live data-mastodon-acct="classless@mstdn.social" data-mastodon-url="https://mstdn.social/@classless"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/culture-entertainment.md"><span data-i18n="cat.culture-entertainment">Culture &amp; Entertainment</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="en">mostly English/Deutsch - travelling lecturer, writer, vocalist, dj - class struggle, ideology, altered states &amp; pleasure - always looking for gigs/shows - classless.org</p>
+<p><a href="https://mstdn.social/@classless" target="_blank" rel="noopener noreferrer">@classless@mstdn.social</a> · <a href="https://www.youtube.com/channel/UCkorWUITYCI1Lykddx1zZSA" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="2">2</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="523">523</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="classless@mstdn.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<section data-creator-live="classless@mstdn.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

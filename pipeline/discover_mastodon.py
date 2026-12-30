@@ -136,6 +136,14 @@ def collect(args: argparse.Namespace) -> int:
     return 0
 
 
+def existing_evidence(creator: dict) -> list[tuple[str, str, str]]:
+    """Keep a published Wikidata link when its profile is stored again."""
+    source = str(creator.get("youtube_evidence_source") or "")
+    if not source.startswith("wikidata:"):
+        return []
+    return [(creator["youtube_url"], source, creator.get("platform") or "youtube")]
+
+
 def seed(args: argparse.Namespace) -> int:
     api = mastodon.client_from_env()
     db = mastodon_discovery.connect(args.db)
@@ -145,7 +153,8 @@ def seed(args: argparse.Namespace) -> int:
         try:
             account = mastodon.lookup_account(api, creator["mastodon_url"])
             acct, links = mastodon_discovery.store_account(
-                db, account, source_instance="seed", query="existing-directory"
+                db, account, source_instance="seed", query="existing-directory",
+                extra_links=existing_evidence(creator),
             )
             print(f"{creator['name']}: @{acct} ({links} YouTube channel link(s))")
         except (MastodonError, ValueError) as exc:
@@ -253,10 +262,13 @@ def audit(args: argparse.Namespace) -> int:
         try:
             account = mastodon.lookup_account(api, creator["mastodon_url"])
             mastodon_discovery.store_account(
-                db, account, source_instance="audit", query="existing-directory"
+                db, account, source_instance="audit", query="existing-directory",
+                extra_links=existing_evidence(creator),
             )
             links = mastodon_discovery.youtube_links(account)
-            if not links:
+            # Wikidata links the channel for creators whose profile does not.
+            from_wikidata = str(creator.get("youtube_evidence_source") or "").startswith("wikidata:")
+            if not links and not from_wikidata:
                 removed.append((creator, "Mastodon profile has no direct YouTube channel link"))
                 continue
             if not publish_candidates.is_active(account.get("last_status_at")):
@@ -340,7 +352,7 @@ def parser() -> argparse.ArgumentParser:
     wikidata_parser.set_defaults(func=seed_wikidata)
 
     audit_parser = commands.add_parser(
-        "audit", help="Keep only directory entries whose Mastodon profile links to YouTube."
+        "audit", help="Keep only directory entries with a channel link in the profile or in Wikidata."
     )
     audit_parser.add_argument("--write", action="store_true", help="Replace data/youtubers.json.")
     audit_parser.set_defaults(func=audit)

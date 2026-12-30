@@ -1,25 +1,19 @@
 Title: abgeordnetenwatch
 Date: 2026-06-20
 Slug: abgeordnetenwatch
+Summary: abgeordnetenwatch on YouTube and Mastodon (@a_watch@bewegung.social).
+Topics: yes
 save_as: creator/abgeordnetenwatch/index.html
 url: creator/abgeordnetenwatch/
 status: hidden
-Summary: Other creator abgeordnetenwatch on YouTube and Mastodon.
+Category_Slug: news-society
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Other</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCL2Ec5jtBlMoCKw8WdZJ66A" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://bewegung.social/@a_watch" target="_blank" rel="noopener noreferrer">@a_watch@bewegung.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>1,050</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>38367</strong></p>
-<p class="creator-profile__bio">Demokratie. Besser machen. Frageplattform, Recherchen, Petitionen. Datenschutz: <a href="https://www.abgeordnetenwatch.de/datenschu" target="_blank" rel="noopener noreferrer">https://www.abgeordnetenwatch.de/datenschu</a> tzerklaerung</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="a_watch@bewegung.social" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/tcyEcldfLkE" target="_blank" rel="noopener noreferrer">Wir haben eure Unterschriften ans Digitalministerium übergeben - Lobbyfussabdruck: Jetzt per Gesetz!</a><time datetime="2026-04-02">2026-04-02</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/BL3PxqgY7RM" target="_blank" rel="noopener noreferrer">Die Wahlhilfe für deine Erststimme in Rheinland-Pfalz - Mach den kandidierendencheck!</a><time datetime="2026-03-19">2026-03-19</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/hXfbdfIJrWk" target="_blank" rel="noopener noreferrer">Wähle weise. Mit dem kandidierendencheck zur Landtagswahl in Baden-Württemberg.</a><time datetime="2026-02-24">2026-02-24</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/AEPtLnfzPH0" target="_blank" rel="noopener noreferrer">kandidierendencheck zur Landtagswahl in Baden-Württemberg 2026</a><time datetime="2026-02-16">2026-02-16</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/mt8P5NDPJQU" target="_blank" rel="noopener noreferrer">Aktienanteile von Abgeordneten - 5% Regelung reicht nicht! abgeordnetenwatch zu Gast bei ZDF frontal</a><time datetime="2025-11-14">2025-11-14</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="a_watch@bewegung.social" data-mastodon-url="https://bewegung.social/@a_watch"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/news-society.md"><span data-i18n="cat.news-society">News, Politics &amp; Society</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="de">Demokratie. Besser machen. Frageplattform, Recherchen, Petitionen. Datenschutz: <a href="https://www.abgeordnetenwatch.de/datenschu" target="_blank" rel="noopener noreferrer">https://www.abgeordnetenwatch.de/datenschu</a> tzerklaerung</p>
+<p><a href="https://bewegung.social/@a_watch" target="_blank" rel="noopener noreferrer">@a_watch@bewegung.social</a> · <a href="https://www.youtube.com/channel/UCL2Ec5jtBlMoCKw8WdZJ66A" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="1050">1,050</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="38367">38,367</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="a_watch@bewegung.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="Mz1D8hckTaI" data-video-title="Dauerbaustelle Demokratie"><img src="https://i.ytimg.com/vi/Mz1D8hckTaI/mqdefault.jpg" alt="Dauerbaustelle Demokratie" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/Mz1D8hckTaI" target="_blank" rel="noopener noreferrer">Dauerbaustelle Demokratie</a><time datetime="2026-12-21">2026-12-21</time></li><li><button type="button" data-video-id="5XKpJyAKM3k" data-video-title="Ein Tag mit abgeordnetenwatch"><img src="https://i.ytimg.com/vi/5XKpJyAKM3k/mqdefault.jpg" alt="Ein Tag mit abgeordnetenwatch" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/5XKpJyAKM3k" target="_blank" rel="noopener noreferrer">Ein Tag mit abgeordnetenwatch</a><time datetime="2026-12-18">2026-12-18</time></li><li><button type="button" data-video-id="IO8D9awGCk8" data-video-title="ichcheckdas.jetzt"><img src="https://i.ytimg.com/vi/IO8D9awGCk8/mqdefault.jpg" alt="ichcheckdas.jetzt" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/IO8D9awGCk8" target="_blank" rel="noopener noreferrer">ichcheckdas.jetzt</a><time datetime="2026-08-31">2026-08-31</time></li><li><button type="button" data-video-id="tcyEcldfLkE" data-video-title="Wir haben eure Unterschriften ans Digitalministerium übergeben - Lobbyfussabdruck: Jetzt per Gesetz!"><img src="https://i.ytimg.com/vi/tcyEcldfLkE/mqdefault.jpg" alt="Wir haben eure Unterschriften ans Digitalministerium übergeben - Lobbyfussabdruck: Jetzt per Gesetz!" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/tcyEcldfLkE" target="_blank" rel="noopener noreferrer">Wir haben eure Unterschriften ans Digitalministerium übergeben - Lobbyfussabdruck: Jetzt per Gesetz!</a><time datetime="2026-04-02">2026-04-02</time></li><li><button type="button" data-video-id="BL3PxqgY7RM" data-video-title="Die Wahlhilfe für deine Erststimme in Rheinland-Pfalz - Mach den kandidierendencheck!"><img src="https://i.ytimg.com/vi/BL3PxqgY7RM/mqdefault.jpg" alt="Die Wahlhilfe für deine Erststimme in Rheinland-Pfalz - Mach den kandidierendencheck!" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/BL3PxqgY7RM" target="_blank" rel="noopener noreferrer">Die Wahlhilfe für deine Erststimme in Rheinland-Pfalz - Mach den kandidierendencheck!</a><time datetime="2026-03-19">2026-03-19</time></li></ul>
+<section data-creator-live="a_watch@bewegung.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

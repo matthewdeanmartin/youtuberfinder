@@ -35,14 +35,14 @@ class LiteEmbedTests(unittest.TestCase):
         out = generate_pages._lite_embed_html(video)
         self.assertIn('data-video-id="dQw4w9WgXcQ"', out)
         self.assertIn("i.ytimg.com/vi/dQw4w9WgXcQ/mqdefault.jpg", out)
-        self.assertIn("video-card__play", out)
+        self.assertIn("<button", out)
         # No iframe at build time — only loaded on click.
         self.assertNotIn("<iframe", out)
 
     def test_card_without_id_falls_back_to_link(self) -> None:
         video = Video(title="No id", url="https://example.com/x", published="")
         out = generate_pages._lite_embed_html(video)
-        self.assertIn("video-card--link", out)
+        self.assertNotIn("<button", out)
         self.assertIn("No id", out)
 
     def test_title_is_escaped(self) -> None:
@@ -72,18 +72,17 @@ class CreatorPageTests(unittest.TestCase):
         out = generate_pages.generate_creator_page(self._creator(), [])
         self.assertIn("save_as: creator/example-creator/index.html", out)
         self.assertIn("status: hidden", out)
-        self.assertIn("data-creator-live", out)
-        self.assertIn('data-mastodon-acct="example@mastodon.social"', out)
+        self.assertIn('data-creator-live="example@mastodon.social"', out)
         # Bio URL is linkified.
         self.assertIn('href="https://example.com"', out)
         # Native account gets a follow button.
-        self.assertIn("creator-follow", out)
+        self.assertIn('data-follow="example@mastodon.social"', out)
         # No second <h1> — the page template renders the title heading.
         self.assertNotIn("<h1>", out)
 
     def test_non_native_has_no_follow_button(self) -> None:
         out = generate_pages.generate_creator_page(self._creator(account_type="rss-feed"), [])
-        self.assertNotIn("creator-follow", out)
+        self.assertNotIn("data-follow", out)
 
     def test_creator_link_uses_filename_directive(self) -> None:
         url = generate_pages._creator_page_url(self._creator())
@@ -110,13 +109,27 @@ class PopularityScoreTests(unittest.TestCase):
         self.assertEqual(generate_pages.popularity_score({}), 0.0)
 
 
-class CategoryControlsTests(unittest.TestCase):
-    def test_controls_toolbar_has_search_and_sorts(self) -> None:
-        out = generate_pages._category_controls("native")
-        self.assertIn('data-controls="native"', out)
-        self.assertIn("data-controls-search", out)
+class DirectoryTests(unittest.TestCase):
+    def test_controls_have_search_language_and_sorts(self) -> None:
+        out = generate_pages._listing("", page_size=25)
+        self.assertIn('id="list-search"', out)
+        self.assertIn('id="list-language"', out)
         for mode in ("score", "subscribers", "followers", "alpha", "shuffle"):
-            self.assertIn(f'data-controls-sort="{mode}"', out)
+            self.assertIn(f'data-sort="{mode}"', out)
+
+    def test_address_comes_from_the_account_not_the_profile_url(self) -> None:
+        creator = {"mastodon_url": "https://fedi.example.org/@me", "mastodon_acct": "me@example.org"}
+        self.assertEqual(generate_pages._acct(creator), "me@example.org")
+        del creator["mastodon_acct"]
+        self.assertEqual(generate_pages._acct(creator), "me@fedi.example.org")
+
+    def test_follow_lists_start_with_at_most_fifty(self) -> None:
+        creators = [
+            {"name": f"C{n}", "account_type": "native", "mastodon_url": f"https://example.org/@c{n}"} for n in range(60)
+        ]
+        out = generate_pages._bulk_follow_block(creators, "all")
+        shown = out.split("<textarea", 1)[1].split("</textarea>")[0]
+        self.assertEqual(shown.count("@example.org"), 50)
 
     def test_creator_li_stamps_sort_attributes(self) -> None:
         generate_pages.compute_popularity_baselines(
@@ -133,7 +146,7 @@ class CategoryControlsTests(unittest.TestCase):
             "followers": 50,
             "language": "en",
         }
-        out = generate_pages._creator_li(creator, "Mastodon", [])
+        out = generate_pages._creator_li(creator, [])
         self.assertIn('data-name="zeta"', out)
         self.assertIn('data-subscribers="1000"', out)
         self.assertIn('data-followers="50"', out)

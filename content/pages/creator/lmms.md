@@ -1,25 +1,19 @@
 Title: LMMS
 Date: 2026-06-20
 Slug: lmms
+Summary: LMMS on YouTube and Mastodon (@LMMS@fosstodon.org).
+Topics: yes
 save_as: creator/lmms/index.html
 url: creator/lmms/
 status: hidden
-Summary: News, Politics & Society creator LMMS on YouTube and Mastodon.
+Category_Slug: news-society
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">News, Politics &amp; Society</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCzGxut7RTCfln1ym1Q-sXkQ" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://fosstodon.org/@LMMS" target="_blank" rel="noopener noreferrer">@LMMS@fosstodon.org</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>4,210</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>423</strong></p>
-<p class="creator-profile__bio">(Temporarily inactive again, as I stopped having time to run this account. We&#x27;ll be back shortly) Unofficial news about the free, cross-platform DAW. I report on changes in LMMS with a little summary and some thoughts, plus a link for the interested :) I also boost interesting posts about LMMS from …</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="LMMS@fosstodon.org" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (3)</h2><ul class="video-cards__grid"><li class="video-card"><button type="button" class="video-card__play" data-video-id="mQA5I8ENr4o" data-video-title="Getting Started with LMMS on Windows" aria-label="Play: Getting Started with LMMS on Windows"><img class="video-card__thumb" src="https://i.ytimg.com/vi/mQA5I8ENr4o/mqdefault.jpg" alt="" loading="lazy" width="320" height="180" /><span class="video-card__badge" aria-hidden="true">▶</span></button><div class="video-card__meta"><a class="video-card__title" href="https://www.youtube.com/watch?v=mQA5I8ENr4o" target="_blank" rel="noopener noreferrer">Getting Started with LMMS on Windows</a><time datetime="2019-02-27">2019-02-27</time></div></li><li class="video-card"><button type="button" class="video-card__play" data-video-id="W6tEolVz3_4" data-video-title="LMMS 1.1 | Official Promo Video" aria-label="Play: LMMS 1.1 | Official Promo Video"><img class="video-card__thumb" src="https://i.ytimg.com/vi/W6tEolVz3_4/mqdefault.jpg" alt="" loading="lazy" width="320" height="180" /><span class="video-card__badge" aria-hidden="true">▶</span></button><div class="video-card__meta"><a class="video-card__title" href="https://www.youtube.com/watch?v=W6tEolVz3_4" target="_blank" rel="noopener noreferrer">LMMS 1.1 | Official Promo Video</a><time datetime="2014-11-02">2014-11-02</time></div></li><li class="video-card"><button type="button" class="video-card__play" data-video-id="j1YmUm782dw" data-video-title="LMMS running on Apple OS X Mavericks" aria-label="Play: LMMS running on Apple OS X Mavericks"><img class="video-card__thumb" src="https://i.ytimg.com/vi/j1YmUm782dw/mqdefault.jpg" alt="" loading="lazy" width="320" height="180" /><span class="video-card__badge" aria-hidden="true">▶</span></button><div class="video-card__meta"><a class="video-card__title" href="https://www.youtube.com/watch?v=j1YmUm782dw" target="_blank" rel="noopener noreferrer">LMMS running on Apple OS X Mavericks</a><time datetime="2014-08-28">2014-08-28</time></div></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="LMMS@fosstodon.org" data-mastodon-url="https://fosstodon.org/@LMMS"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/news-society.md"><span data-i18n="cat.news-society">News, Politics &amp; Society</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="en">(Temporarily inactive again, as I stopped having time to run this account. We&#x27;ll be back shortly) Unofficial news about the free, cross-platform DAW. I report on changes in LMMS with a little summary and some thoughts, plus a link for the interested :) I also boost interesting posts about LMMS from …</p>
+<p><a href="https://fosstodon.org/@LMMS" target="_blank" rel="noopener noreferrer">@LMMS@fosstodon.org</a> · <a href="https://www.youtube.com/channel/UCzGxut7RTCfln1ym1Q-sXkQ" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="4210">4,210</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="423">423</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="LMMS@fosstodon.org" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="mQA5I8ENr4o" data-video-title="Getting Started with LMMS on Windows"><img src="https://i.ytimg.com/vi/mQA5I8ENr4o/mqdefault.jpg" alt="Getting Started with LMMS on Windows" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=mQA5I8ENr4o" target="_blank" rel="noopener noreferrer">Getting Started with LMMS on Windows</a><time datetime="2019-02-27">2019-02-27</time></li><li><button type="button" data-video-id="W6tEolVz3_4" data-video-title="LMMS 1.1 | Official Promo Video"><img src="https://i.ytimg.com/vi/W6tEolVz3_4/mqdefault.jpg" alt="LMMS 1.1 | Official Promo Video" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=W6tEolVz3_4" target="_blank" rel="noopener noreferrer">LMMS 1.1 | Official Promo Video</a><time datetime="2014-11-02">2014-11-02</time></li><li><button type="button" data-video-id="j1YmUm782dw" data-video-title="LMMS running on Apple OS X Mavericks"><img src="https://i.ytimg.com/vi/j1YmUm782dw/mqdefault.jpg" alt="LMMS running on Apple OS X Mavericks" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=j1YmUm782dw" target="_blank" rel="noopener noreferrer">LMMS running on Apple OS X Mavericks</a><time datetime="2014-08-28">2014-08-28</time></li></ul>
+<section data-creator-live="LMMS@fosstodon.org"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

@@ -1,25 +1,19 @@
 Title: Universität Jena
 Date: 2026-06-20
 Slug: universitat-jena
+Summary: Universität Jena on YouTube and Mastodon (@unijena@mastodon.social).
+Topics: yes
 save_as: creator/universitat-jena/index.html
 url: creator/universitat-jena/
 status: hidden
-Summary: Science & Education creator Universität Jena on YouTube and Mastodon.
+Category_Slug: science-education
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Science &amp; Education</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCRG-Rab5AUFFJxifJKuoePQ" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://mastodon.social/@unijena" target="_blank" rel="noopener noreferrer">@unijena@mastodon.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>4,730</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>1716</strong></p>
-<p class="creator-profile__bio">LIGHT. LIFE. LIBERTY. – Connecting People and Ideas</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="unijena@mastodon.social" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/lyk73hDV0iM" target="_blank" rel="noopener noreferrer">Lehramt studieren an der Uni Jena! #UniJena #Lehramt #Geographie #Französisch #StudierenImParadies</a><time datetime="2026-06-16">2026-06-16</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/j9KESWEhifs" target="_blank" rel="noopener noreferrer">Was macht das Leben aus? Wo beginnt es – und wie weit reicht es?</a><time datetime="2026-06-16">2026-06-16</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/kfn2cAvqK2I" target="_blank" rel="noopener noreferrer">Pflanzen-Raritätenbörse im Botanischen Garten der Uni Jena</a><time datetime="2026-06-10">2026-06-10</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/hA0Mv1VW7fk" target="_blank" rel="noopener noreferrer">Geographie in Jena studieren! 🌍🎓 #UniJena #StudierenImParadies #Geografie #StudyWithUs #CampusLife</a><time datetime="2026-06-08">2026-06-08</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/Jq-X49mqCeU" target="_blank" rel="noopener noreferrer">Projekt „Krebsdiagnostik und -therapie mittels RNA“</a><time datetime="2026-06-04">2026-06-04</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="unijena@mastodon.social" data-mastodon-url="https://mastodon.social/@unijena"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/science-education.md"><span data-i18n="cat.science-education">Science &amp; Education</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="en">LIGHT. LIFE. LIBERTY. – Connecting People and Ideas</p>
+<p><a href="https://mastodon.social/@unijena" target="_blank" rel="noopener noreferrer">@unijena@mastodon.social</a> · <a href="https://www.youtube.com/channel/UCRG-Rab5AUFFJxifJKuoePQ" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="4730">4,730</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="1716">1,716</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="unijena@mastodon.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="k4BRZz57I6w" data-video-title="Gemeinsam viel erreicht: Frohe Feiertage!"><img src="https://i.ytimg.com/vi/k4BRZz57I6w/mqdefault.jpg" alt="Gemeinsam viel erreicht: Frohe Feiertage!" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=k4BRZz57I6w" target="_blank" rel="noopener noreferrer">Gemeinsam viel erreicht: Frohe Feiertage!</a><time datetime="2026-12-17">2026-12-17</time></li><li><button type="button" data-video-id="PBPI8VGDKkg" data-video-title="Geowissenschaften an der Universität Jena studieren! #UniJena #Geowissenschaften #Studium"><img src="https://i.ytimg.com/vi/PBPI8VGDKkg/mqdefault.jpg" alt="Geowissenschaften an der Universität Jena studieren! #UniJena #Geowissenschaften #Studium" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/PBPI8VGDKkg" target="_blank" rel="noopener noreferrer">Geowissenschaften an der Universität Jena studieren! #UniJena #Geowissenschaften #Studium</a><time datetime="2026-12-08">2026-12-08</time></li><li><button type="button" data-video-id="y2TiQlsGmrQ" data-video-title="Gerta Monakhova erhält Lehrpreis 2026 für die beste Lehrveranstaltungskonzeption"><img src="https://i.ytimg.com/vi/y2TiQlsGmrQ/mqdefault.jpg" alt="Gerta Monakhova erhält Lehrpreis 2026 für die beste Lehrveranstaltungskonzeption" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=y2TiQlsGmrQ" target="_blank" rel="noopener noreferrer">Gerta Monakhova erhält Lehrpreis 2026 für die beste Lehrveranstaltungskonzeption</a><time datetime="2026-11-18">2026-11-18</time></li><li><button type="button" data-video-id="bYmHoUQAqRU" data-video-title="Prof. Dr. Jutta Hübner erhält Lehrpreis 2026 der Universität Jena für ihr besonderes Lehrkonzept!"><img src="https://i.ytimg.com/vi/bYmHoUQAqRU/mqdefault.jpg" alt="Prof. Dr. Jutta Hübner erhält Lehrpreis 2026 der Universität Jena für ihr besonderes Lehrkonzept!" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=bYmHoUQAqRU" target="_blank" rel="noopener noreferrer">Prof. Dr. Jutta Hübner erhält Lehrpreis 2026 der Universität Jena für ihr besonderes Lehrkonzept!</a><time datetime="2026-11-17">2026-11-17</time></li><li><button type="button" data-video-id="PcpRiS72uGA" data-video-title="What is the Digital Academy at the University of Jena?"><img src="https://i.ytimg.com/vi/PcpRiS72uGA/mqdefault.jpg" alt="What is the Digital Academy at the University of Jena?" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=PcpRiS72uGA" target="_blank" rel="noopener noreferrer">What is the Digital Academy at the University of Jena?</a><time datetime="2026-11-06">2026-11-06</time></li></ul>
+<section data-creator-live="unijena@mastodon.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

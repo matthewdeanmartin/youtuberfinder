@@ -1,25 +1,19 @@
 Title: Anne Applebaum
 Date: 2026-06-20
 Slug: anne-applebaum
+Summary: Anne Applebaum on YouTube and Mastodon (@anneapplebaum@journa.host).
+Topics: yes
 save_as: creator/anne-applebaum/index.html
 url: creator/anne-applebaum/
 status: hidden
-Summary: Culture & Entertainment creator Anne Applebaum on YouTube and Mastodon.
+Category_Slug: culture-entertainment
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Culture &amp; Entertainment</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCo87BX_Sst8xqLOSqj6DQgQ" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://journa.host/@anneapplebaum" target="_blank" rel="noopener noreferrer">@anneapplebaum@journa.host</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>12,400</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>60485</strong></p>
-<p class="creator-profile__bio">Staff writer at The Atlantic. Author of GULAG, IRON CURTAIN, RED FAMINE and TWILIGHT OF DEMOCRACY</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="anneapplebaum@journa.host" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/I8OHg3foogM" target="_blank" rel="noopener noreferrer">Two Possible Endings #substack #shorts</a><time datetime="2026-04-22">2026-04-22</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/Ve5Ac4PEH6I" target="_blank" rel="noopener noreferrer">Midterms won&#x27;t be automatic #substack #shorts</a><time datetime="2026-04-22">2026-04-22</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/MhkgM2Jnar0" target="_blank" rel="noopener noreferrer">Could It Get Worse? #substack #shorts</a><time datetime="2026-04-22">2026-04-22</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/qP3ZitVRF_E" target="_blank" rel="noopener noreferrer">Trump&#x27;s lack of strategy exposed #substack #shorts</a><time datetime="2026-04-22">2026-04-22</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/xD-kCVAW0KM" target="_blank" rel="noopener noreferrer">Did Bibi Drag Us Into War? #substack #shorts</a><time datetime="2026-04-07">2026-04-07</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="anneapplebaum@journa.host" data-mastodon-url="https://journa.host/@anneapplebaum"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/culture-entertainment.md"><span data-i18n="cat.culture-entertainment">Culture &amp; Entertainment</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="en">Staff writer at The Atlantic. Author of GULAG, IRON CURTAIN, RED FAMINE and TWILIGHT OF DEMOCRACY</p>
+<p><a href="https://journa.host/@anneapplebaum" target="_blank" rel="noopener noreferrer">@anneapplebaum@journa.host</a> · <a href="https://www.youtube.com/channel/UCo87BX_Sst8xqLOSqj6DQgQ" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="12400">12,400</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="60485">60,485</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="anneapplebaum@journa.host" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="EaP-fJ63s50" data-video-title="Ukraine Is About American Security #substack #shorts"><img src="https://i.ytimg.com/vi/EaP-fJ63s50/mqdefault.jpg" alt="Ukraine Is About American Security #substack #shorts" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/EaP-fJ63s50" target="_blank" rel="noopener noreferrer">Ukraine Is About American Security #substack #shorts</a><time datetime="2026-12-18">2026-12-18</time></li><li><button type="button" data-video-id="OatqA_dp3Pk" data-video-title="The Message Russia Needs to Hear #substack #shorts"><img src="https://i.ytimg.com/vi/OatqA_dp3Pk/mqdefault.jpg" alt="The Message Russia Needs to Hear #substack #shorts" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/OatqA_dp3Pk" target="_blank" rel="noopener noreferrer">The Message Russia Needs to Hear #substack #shorts</a><time datetime="2026-12-18">2026-12-18</time></li><li><button type="button" data-video-id="hX1G2wE42lc" data-video-title="Why That Pro-Russian Scene Mattered #substack #shorts"><img src="https://i.ytimg.com/vi/hX1G2wE42lc/mqdefault.jpg" alt="Why That Pro-Russian Scene Mattered #substack #shorts" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/hX1G2wE42lc" target="_blank" rel="noopener noreferrer">Why That Pro-Russian Scene Mattered #substack #shorts</a><time datetime="2026-12-18">2026-12-18</time></li><li><button type="button" data-video-id="0LLP7f0rTcQ" data-video-title="Why Europe Hesitates to Call Out Trump #substack #shorts"><img src="https://i.ytimg.com/vi/0LLP7f0rTcQ/mqdefault.jpg" alt="Why Europe Hesitates to Call Out Trump #substack #shorts" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/0LLP7f0rTcQ" target="_blank" rel="noopener noreferrer">Why Europe Hesitates to Call Out Trump #substack #shorts</a><time datetime="2026-12-18">2026-12-18</time></li><li><button type="button" data-video-id="fGtpRkgLadU" data-video-title="Chrystia Freeland and Anne Applebaum"><img src="https://i.ytimg.com/vi/fGtpRkgLadU/mqdefault.jpg" alt="Chrystia Freeland and Anne Applebaum" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=fGtpRkgLadU" target="_blank" rel="noopener noreferrer">Chrystia Freeland and Anne Applebaum</a><time datetime="2026-12-18">2026-12-18</time></li></ul>
+<section data-creator-live="anneapplebaum@journa.host"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

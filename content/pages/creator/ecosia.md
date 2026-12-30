@@ -1,25 +1,19 @@
 Title: Ecosia
 Date: 2026-06-20
 Slug: ecosia
+Summary: Ecosia on YouTube and Mastodon (@ecosia@mastodon.social).
+Topics: yes
 save_as: creator/ecosia/index.html
 url: creator/ecosia/
 status: hidden
-Summary: Lifestyle, Travel & Hobbies creator Ecosia on YouTube and Mastodon.
+Category_Slug: lifestyle-hobbies
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Lifestyle, Travel &amp; Hobbies</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UC1_up347GdfKBDVGqwjt7Aw" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://mastodon.social/@ecosia" target="_blank" rel="noopener noreferrer">@ecosia@mastodon.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>240,000</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>2764</strong></p>
-<p class="creator-profile__bio">Find what you need. Plant trees where they’re needed. Search with Ecosia and be climate active every day: <a href="http://ecosia.co/learnmore" target="_blank" rel="noopener noreferrer">http://ecosia.co/learnmore</a></p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="ecosia@mastodon.social" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/Kphus4g4ryQ" target="_blank" rel="noopener noreferrer">These trees helped protect a village from wildfire</a><time datetime="2026-07-09">2026-07-09</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/v9OfLVcizSM" target="_blank" rel="noopener noreferrer">You’re in control of how you search 🙂‍↕️</a><time datetime="2026-07-08">2026-07-08</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/tU44_59x6gM" target="_blank" rel="noopener noreferrer">urban trees can cool cities during heatwaves 🌡️🌲</a><time datetime="2026-07-03">2026-07-03</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/5TWtFYB8YW8" target="_blank" rel="noopener noreferrer">Your search, your choice.</a><time datetime="2026-07-02">2026-07-02</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/kdansiABi0k" target="_blank" rel="noopener noreferrer">From 5 lanes of traffic to a tree-lined boulevard 🌳</a><time datetime="2026-07-01">2026-07-01</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="ecosia@mastodon.social" data-mastodon-url="https://mastodon.social/@ecosia"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/lifestyle-hobbies.md"><span data-i18n="cat.lifestyle-hobbies">Lifestyle, Travel &amp; Hobbies</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="en">Find what you need. Plant trees where they’re needed. Search with Ecosia and be climate active every day: <a href="http://ecosia.co/learnmore" target="_blank" rel="noopener noreferrer">http://ecosia.co/learnmore</a></p>
+<p><a href="https://mastodon.social/@ecosia" target="_blank" rel="noopener noreferrer">@ecosia@mastodon.social</a> · <a href="https://www.youtube.com/channel/UC1_up347GdfKBDVGqwjt7Aw" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="240000">240,000</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="2764">2,764</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="ecosia@mastodon.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="I60NcAy7GkA" data-video-title="The year comes to an end, but the trees keep growing"><img src="https://i.ytimg.com/vi/I60NcAy7GkA/mqdefault.jpg" alt="The year comes to an end, but the trees keep growing" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/I60NcAy7GkA" target="_blank" rel="noopener noreferrer">The year comes to an end, but the trees keep growing</a><time datetime="2026-12-29">2026-12-29</time></li><li><button type="button" data-video-id="A5d0KreOhVE" data-video-title="we’re helping Scotland’s native woodlands grow, one seed island at a time"><img src="https://i.ytimg.com/vi/A5d0KreOhVE/mqdefault.jpg" alt="we’re helping Scotland’s native woodlands grow, one seed island at a time" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/A5d0KreOhVE" target="_blank" rel="noopener noreferrer">we’re helping Scotland’s native woodlands grow, one seed island at a time</a><time datetime="2026-11-25">2026-11-25</time></li><li><button type="button" data-video-id="gwLRWgOWhBs" data-video-title="The Solution That Could Transform Scotland"><img src="https://i.ytimg.com/vi/gwLRWgOWhBs/mqdefault.jpg" alt="The Solution That Could Transform Scotland" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=gwLRWgOWhBs" target="_blank" rel="noopener noreferrer">The Solution That Could Transform Scotland</a><time datetime="2026-11-20">2026-11-20</time></li><li><button type="button" data-video-id="rUbSRHQlvkQ" data-video-title="📍Nyeri Hill, Kenya"><img src="https://i.ytimg.com/vi/rUbSRHQlvkQ/mqdefault.jpg" alt="📍Nyeri Hill, Kenya" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/rUbSRHQlvkQ" target="_blank" rel="noopener noreferrer">📍Nyeri Hill, Kenya</a><time datetime="2026-11-18">2026-11-18</time></li><li><button type="button" data-video-id="2W1bUAQCjPU" data-video-title="115,000 mangrove seedlings planted by local community members along Kenya&#x27;s coastline 🌱"><img src="https://i.ytimg.com/vi/2W1bUAQCjPU/mqdefault.jpg" alt="115,000 mangrove seedlings planted by local community members along Kenya&#x27;s coastline 🌱" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/2W1bUAQCjPU" target="_blank" rel="noopener noreferrer">115,000 mangrove seedlings planted by local community members along Kenya&#x27;s coastline 🌱</a><time datetime="2026-11-12">2026-11-12</time></li></ul>
+<section data-creator-live="ecosia@mastodon.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

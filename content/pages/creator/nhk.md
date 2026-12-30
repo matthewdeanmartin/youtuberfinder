@@ -1,25 +1,18 @@
 Title: NHK
 Date: 2026-06-20
 Slug: nhk
+Summary: NHK on YouTube and Mastodon (@youtube_NHK@rss-mstdn.studiofreesia.com).
+Topics: yes
 save_as: creator/nhk/index.html
 url: creator/nhk/
 status: hidden
-Summary: News, Politics & Society creator NHK on YouTube and Mastodon.
+Category_Slug: news-society
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">News, Politics &amp; Society</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/@NHK" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://rss-mstdn.studiofreesia.com/@youtube_NHK" target="_blank" rel="noopener noreferrer">@youtube_NHK@rss-mstdn.studiofreesia.com</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>4,560,000</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>101</strong></p>
-<p class="creator-profile__bio">NHKが広報のために公開している動画のチャンネルです。 このアカウントはRSSフィードの内容を投稿するbotアカウントです。 このアカウントの投稿に関するお問い合わせは @ owner までお願いします。</p>
-
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/Jv7i1EeIaPI" target="_blank" rel="noopener noreferrer">上田綺世選手インタビュー【その２】自分に期待をかけ続けてくれた森保一監督について語っています　スウェーデン戦は26日(金)朝8時試合開始　FIFAワールドカップ2026 | NHK | #shorts</a><time datetime="2026-06-24">2026-06-24</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/H8YeSCe-vp0" target="_blank" rel="noopener noreferrer">チュニジア戦 2ゴールの活躍！上田綺世選手インタビュー🐦‍⬛【その１】1点目を自ら解説　「日本×チュニジア」2分ハイライトを配信中！ FIFAワールドカップ2026 | NHK | #shorts</a><time datetime="2026-06-24">2026-06-24</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/33hJjDfJEKM" target="_blank" rel="noopener noreferrer">チュニジア戦でゴールを決めた伊東純也選手がFIFA公式のインタビューに登場！「日本×チュニジア」2分ハイライトを配信中　FIFAワールドカップ2026 | NHK | #shorts</a><time datetime="2026-06-24">2026-06-24</time></li><li class="video-card"><button type="button" class="video-card__play" data-video-id="uOBUnT1XMds" data-video-title="[天てれ] はてなが進化！？ユノにグローが！イマジネ物語 第10話ダイジェスト【天才てれびくんgrow】| NHK" aria-label="Play: [天てれ] はてなが進化！？ユノにグローが！イマジネ物語 第10話ダイジェスト【天才てれびくんgrow】| NHK"><img class="video-card__thumb" src="https://i.ytimg.com/vi/uOBUnT1XMds/mqdefault.jpg" alt="" loading="lazy" width="320" height="180" /><span class="video-card__badge" aria-hidden="true">▶</span></button><div class="video-card__meta"><a class="video-card__title" href="https://www.youtube.com/watch?v=uOBUnT1XMds" target="_blank" rel="noopener noreferrer">[天てれ] はてなが進化！？ユノにグローが！イマジネ物語 第10話ダイジェスト【天才てれびくんgrow】| NHK</a><time datetime="2026-06-24">2026-06-24</time></div></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/7c_YDdMeo0w" target="_blank" rel="noopener noreferrer">夫を看取る選択 点滴を続けるかやめるか…相談相手はAIだった【クロ現】| NHK | #shorts</a><time datetime="2026-06-24">2026-06-24</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="youtube_NHK@rss-mstdn.studiofreesia.com" data-mastodon-url="https://rss-mstdn.studiofreesia.com/@youtube_NHK"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/news-society.md"><span data-i18n="cat.news-society">News, Politics &amp; Society</span></a> · <span data-i18n="type.feed">Automated feed</span></p>
+<p lang="ja">NHKが広報のために公開している動画のチャンネルです。 このアカウントはRSSフィードの内容を投稿するbotアカウントです。 このアカウントの投稿に関するお問い合わせは @ owner までお願いします。</p>
+<p><a href="https://rss-mstdn.studiofreesia.com/@youtube_NHK" target="_blank" rel="noopener noreferrer">@youtube_NHK@rss-mstdn.studiofreesia.com</a> · <a href="https://www.youtube.com/@NHK" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="4560000">4,560,000</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="101">101</span></dd></div></dl>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="VFFCMMCVnM8" data-video-title="【NHKスペシャル】世界を魅了する錦鯉 究極の色彩を生み出す職人たち | NHK"><img src="https://i.ytimg.com/vi/VFFCMMCVnM8/mqdefault.jpg" alt="【NHKスペシャル】世界を魅了する錦鯉 究極の色彩を生み出す職人たち | NHK" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=VFFCMMCVnM8" target="_blank" rel="noopener noreferrer">【NHKスペシャル】世界を魅了する錦鯉 究極の色彩を生み出す職人たち | NHK</a><time datetime="2026-12-28">2026-12-28</time></li><li><button type="button" data-video-id="n1hxwRQvH24" data-video-title="【NHKスペシャル】誰も住めなくなった「間垣の里」でつながる絆 | NHK"><img src="https://i.ytimg.com/vi/n1hxwRQvH24/mqdefault.jpg" alt="【NHKスペシャル】誰も住めなくなった「間垣の里」でつながる絆 | NHK" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=n1hxwRQvH24" target="_blank" rel="noopener noreferrer">【NHKスペシャル】誰も住めなくなった「間垣の里」でつながる絆 | NHK</a><time datetime="2026-12-28">2026-12-28</time></li><li><button type="button" data-video-id="htjtaEGoACs" data-video-title="午後LIVEニュースーン「大みそかスペシャル」| NHK"><img src="https://i.ytimg.com/vi/htjtaEGoACs/mqdefault.jpg" alt="午後LIVEニュースーン「大みそかスペシャル」| NHK" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=htjtaEGoACs" target="_blank" rel="noopener noreferrer">午後LIVEニュースーン「大みそかスペシャル」| NHK</a><time datetime="2026-12-28">2026-12-28</time></li><li><button type="button" data-video-id="IarjYV-gTis" data-video-title="名を残さずとも、我はここに生きる──「逆賊」として葬られた男・小栗忠順 | 主演：松坂桃李 | 2027年大河ドラマ「逆賊の幕臣」1分予告 第2弾 | NHK"><img src="https://i.ytimg.com/vi/IarjYV-gTis/mqdefault.jpg" alt="名を残さずとも、我はここに生きる──「逆賊」として葬られた男・小栗忠順 | 主演：松坂桃李 | 2027年大河ドラマ「逆賊の幕臣」1分予告 第2弾 | NHK" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=IarjYV-gTis" target="_blank" rel="noopener noreferrer">名を残さずとも、我はここに生きる──「逆賊」として葬られた男・小栗忠順 | 主演：松坂桃李 | 2027年大河ドラマ「逆賊の幕臣」1分予告 第2弾 | NHK</a><time datetime="2026-12-28">2026-12-28</time></li><li><button type="button" data-video-id="jOqjGVehazw" data-video-title="[ブラッサム] 次週予告 第14週「悋気に、挑む」1/4(月)～放送予定 | 朝ドラ | NHK"><img src="https://i.ytimg.com/vi/jOqjGVehazw/mqdefault.jpg" alt="[ブラッサム] 次週予告 第14週「悋気に、挑む」1/4(月)～放送予定 | 朝ドラ | NHK" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=jOqjGVehazw" target="_blank" rel="noopener noreferrer">[ブラッサム] 次週予告 第14週「悋気に、挑む」1/4(月)～放送予定 | 朝ドラ | NHK</a><time datetime="2026-12-25">2026-12-25</time></li></ul>
+<section data-creator-live="youtube_NHK@rss-mstdn.studiofreesia.com"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

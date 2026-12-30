@@ -1,25 +1,19 @@
 Title: Public Transport Users Assoc
 Date: 2026-06-20
 Slug: public-transport-users-assoc
+Summary: Public Transport Users Assoc on YouTube and Mastodon (@ptua@mastodon.social).
+Topics: yes
 save_as: creator/public-transport-users-assoc/index.html
 url: creator/public-transport-users-assoc/
 status: hidden
-Summary: Lifestyle, Travel & Hobbies creator Public Transport Users Assoc on YouTube and Mastodon.
+Category_Slug: lifestyle-hobbies
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Lifestyle, Travel &amp; Hobbies</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCvN7tPwWzZgeKc2jHoN5vew" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://mastodon.social/@ptua" target="_blank" rel="noopener noreferrer">@ptua@mastodon.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>474</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>444</strong></p>
-<p class="creator-profile__bio">Public Transport Users Association - campaigning for better public transport in Melbourne and around Victoria, Australia</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="ptua@mastodon.social" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/NuPHmfBkEPg" target="_blank" rel="noopener noreferrer">POV: Your connection was late and you missed the train. 39 minutes until the next one😧</a><time datetime="2026-06-28">2026-06-28</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/tHVj-q7KHS8" target="_blank" rel="noopener noreferrer">Myki top-up shouldn&#x27;t be this hard</a><time datetime="2026-06-22">2026-06-22</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/VyAboFF3KYE" target="_blank" rel="noopener noreferrer">Traffic light priority for trams - Melbourne can do better!</a><time datetime="2026-06-15">2026-06-15</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/Y3Ll0ZlLEJw" target="_blank" rel="noopener noreferrer">Myki Tap And Go needs an automatic weekly fare cap!</a><time datetime="2026-06-08">2026-06-08</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/gZf3B6BtE6w" target="_blank" rel="noopener noreferrer">Tap and Go fare payment for Melbourne and Victoria</a><time datetime="2026-06-05">2026-06-05</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="ptua@mastodon.social" data-mastodon-url="https://mastodon.social/@ptua"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/lifestyle-hobbies.md"><span data-i18n="cat.lifestyle-hobbies">Lifestyle, Travel &amp; Hobbies</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="en">Public Transport Users Association - campaigning for better public transport in Melbourne and around Victoria, Australia</p>
+<p><a href="https://mastodon.social/@ptua" target="_blank" rel="noopener noreferrer">@ptua@mastodon.social</a> · <a href="https://www.youtube.com/channel/UCvN7tPwWzZgeKc2jHoN5vew" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="474">474</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="444">444</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="ptua@mastodon.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="ThFtHtXrnzg" data-video-title="New non-accessible tram stops on route 57 in North Melbourne"><img src="https://i.ytimg.com/vi/ThFtHtXrnzg/mqdefault.jpg" alt="New non-accessible tram stops on route 57 in North Melbourne" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/ThFtHtXrnzg" target="_blank" rel="noopener noreferrer">New non-accessible tram stops on route 57 in North Melbourne</a><time datetime="2026-12-20">2026-12-20</time></li><li><button type="button" data-video-id="nwwcUsamD6s" data-video-title="10 minute trains would help keep Melburnians moving. Will both major parties commit to it?"><img src="https://i.ytimg.com/vi/nwwcUsamD6s/mqdefault.jpg" alt="10 minute trains would help keep Melburnians moving. Will both major parties commit to it?" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/nwwcUsamD6s" target="_blank" rel="noopener noreferrer">10 minute trains would help keep Melburnians moving. Will both major parties commit to it?</a><time datetime="2026-11-17">2026-11-17</time></li><li><button type="button" data-video-id="GTE8sL_L6fU" data-video-title="Marking 50 years of the Public Transport Users Association"><img src="https://i.ytimg.com/vi/GTE8sL_L6fU/mqdefault.jpg" alt="Marking 50 years of the Public Transport Users Association" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=GTE8sL_L6fU" target="_blank" rel="noopener noreferrer">Marking 50 years of the Public Transport Users Association</a><time datetime="2026-11-14">2026-11-14</time></li><li><button type="button" data-video-id="3LmzMD1EYRk" data-video-title="Town Hall station new exit direct to Fed Square #Melbourne"><img src="https://i.ytimg.com/vi/3LmzMD1EYRk/mqdefault.jpg" alt="Town Hall station new exit direct to Fed Square #Melbourne" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/3LmzMD1EYRk" target="_blank" rel="noopener noreferrer">Town Hall station new exit direct to Fed Square #Melbourne</a><time datetime="2026-10-29">2026-10-29</time></li><li><button type="button" data-video-id="nBOkC7k7XXY" data-video-title="Weekends are the busiest shopping days... so why do most bus routes have fewer services?"><img src="https://i.ytimg.com/vi/nBOkC7k7XXY/mqdefault.jpg" alt="Weekends are the busiest shopping days... so why do most bus routes have fewer services?" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/nBOkC7k7XXY" target="_blank" rel="noopener noreferrer">Weekends are the busiest shopping days... so why do most bus routes have fewer services?</a><time datetime="2026-10-18">2026-10-18</time></li></ul>
+<section data-creator-live="ptua@mastodon.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

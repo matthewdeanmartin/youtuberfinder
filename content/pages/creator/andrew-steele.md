@@ -1,25 +1,19 @@
 Title: Andrew Steele
 Date: 2026-06-20
 Slug: andrew-steele
+Summary: Andrew Steele on YouTube and Mastodon (@statto@mas.to).
+Topics: yes
 save_as: creator/andrew-steele/index.html
 url: creator/andrew-steele/
 status: hidden
-Summary: Culture & Entertainment creator Andrew Steele on YouTube and Mastodon.
+Category_Slug: science-education
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Culture &amp; Entertainment</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/DrAndrewSteele" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://mas.to/@statto" target="_blank" rel="noopener noreferrer">@statto@mas.to</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>53,500</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>697</strong></p>
-<p class="creator-profile__bio">Scientist, author, presenter, campaigner.</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="statto@mas.to" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/_vR8TrF2Ga8" target="_blank" rel="noopener noreferrer">The invisible health risk from heatwaves (it’s not the heat)</a><time datetime="2026-06-28">2026-06-28</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/xpGtOTmDcVE" target="_blank" rel="noopener noreferrer">Longevity scientist’s top 3 tips for a healthy 2026</a><time datetime="2025-12-24">2025-12-24</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/WgoAXLnh8Yg" target="_blank" rel="noopener noreferrer">I’m a @JohnHancockUSA Leader in Longevity!</a><time datetime="2025-11-04">2025-11-04</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/0q8RLtHUv8s" target="_blank" rel="noopener noreferrer">Could Ozempic slow down aging?!</a><time datetime="2025-08-04">2025-08-04</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/jKW-iLBbFoY" target="_blank" rel="noopener noreferrer">I’m in Don&#x27;t Die</a><time datetime="2025-01-07">2025-01-07</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="statto@mas.to" data-mastodon-url="https://mas.to/@statto"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/science-education.md"><span data-i18n="cat.science-education">Science &amp; Education</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="en">Scientist, author, presenter, campaigner.</p>
+<p><a href="https://mas.to/@statto" target="_blank" rel="noopener noreferrer">@statto@mas.to</a> · <a href="https://www.youtube.com/DrAndrewSteele" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="53500">53,500</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="697">697</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="statto@mas.to" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="WwrJUuOQS_8" data-video-title="Make Me Well by Xand van Tulleken is great!"><img src="https://i.ytimg.com/vi/WwrJUuOQS_8/mqdefault.jpg" alt="Make Me Well by Xand van Tulleken is great!" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/WwrJUuOQS_8" target="_blank" rel="noopener noreferrer">Make Me Well by Xand van Tulleken is great!</a><time datetime="2026-09-28">2026-09-28</time></li><li><button type="button" data-video-id="_vR8TrF2Ga8" data-video-title="The invisible health risk from heatwaves (it’s not the heat)"><img src="https://i.ytimg.com/vi/_vR8TrF2Ga8/mqdefault.jpg" alt="The invisible health risk from heatwaves (it’s not the heat)" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/_vR8TrF2Ga8" target="_blank" rel="noopener noreferrer">The invisible health risk from heatwaves (it’s not the heat)</a><time datetime="2026-06-28">2026-06-28</time></li><li><button type="button" data-video-id="xpGtOTmDcVE" data-video-title="Longevity scientist’s top 3 tips for a healthy 2026"><img src="https://i.ytimg.com/vi/xpGtOTmDcVE/mqdefault.jpg" alt="Longevity scientist’s top 3 tips for a healthy 2026" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/xpGtOTmDcVE" target="_blank" rel="noopener noreferrer">Longevity scientist’s top 3 tips for a healthy 2026</a><time datetime="2025-12-24">2025-12-24</time></li><li><button type="button" data-video-id="WgoAXLnh8Yg" data-video-title="I’m a @JohnHancockUSA Leader in Longevity!"><img src="https://i.ytimg.com/vi/WgoAXLnh8Yg/mqdefault.jpg" alt="I’m a @JohnHancockUSA Leader in Longevity!" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/WgoAXLnh8Yg" target="_blank" rel="noopener noreferrer">I’m a @JohnHancockUSA Leader in Longevity!</a><time datetime="2025-11-04">2025-11-04</time></li><li><button type="button" data-video-id="0q8RLtHUv8s" data-video-title="Could Ozempic slow down aging?!"><img src="https://i.ytimg.com/vi/0q8RLtHUv8s/mqdefault.jpg" alt="Could Ozempic slow down aging?!" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/0q8RLtHUv8s" target="_blank" rel="noopener noreferrer">Could Ozempic slow down aging?!</a><time datetime="2025-08-04">2025-08-04</time></li></ul>
+<section data-creator-live="statto@mas.to"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

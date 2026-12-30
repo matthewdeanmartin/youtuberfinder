@@ -1,0 +1,10 @@
+// USWDS settings. Compile warnings and notices are for people designing a theme.
+@forward "uswds-core" with (
+  $theme-image-path: "../uswds/img",
+  $theme-font-path: "../uswds/fonts",
+  $theme-show-notifications: false,
+  $theme-show-compile-warnings: false,
+  $theme-global-link-styles: true,
+  $theme-global-paragraph-styles: true,
+  $theme-global-content-styles: true
+);

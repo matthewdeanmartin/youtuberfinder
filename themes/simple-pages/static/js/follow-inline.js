@@ -1,149 +1,75 @@
-/* ================================================================
-   Inline "Follow on Mastodon" buttons (category & listing pages)
-   ----------------------------------------------------------------
-   Progressive enhancement over the per-creator buttons emitted by
-   generate_pages.py (<button class="creator-follow" data-mastodon-acct
-   hidden>). Requires window.MastodonFollow (follow-core.js), loaded
-   just before this script.
-
-   Behaviour (decided with the user):
-   • Token lives in sessionStorage — per browser tab. If the user
-     already connected in this tab, Follow happens inline.
-   • If not connected, clicking Follow connects IN PLACE: we prompt
-     for the instance if unknown, stash a pending follow, run OAuth
-     (which briefly leaves to the instance and returns to THIS page),
-     then auto-complete the follow on return. No redirect to the
-     dedicated tool.
-================================================================ */
+/* "Follow on Mastodon" buttons on topic and creator pages
+   (<button data-follow="user@server" hidden>, from generate_pages.py).
+   If the visitor is not logged in, a click logs in first, comes back to this
+   page and then completes the follow. */
 (function () {
   "use strict";
 
   var MF = window.MastodonFollow;
-  if (!MF) return;  // core failed to load; leave buttons hidden
+  var buttons = Array.from(document.querySelectorAll("[data-follow]"));
+  var LABELS = {
+    working: ["follow.working", "Following…"],
+    following: ["follow.done", "Following"],
+    already: ["follow.done", "Following"],
+    requested: ["follow.requested", "Follow requested"],
+    failed: ["follow.failed", "Could not follow. Try again"],
+  };
 
-  MF.init({
-    log: function (msg, level) {
-      if (level === "error") console.error(msg);
-      else console.log(msg);
-    },
-  });
-
-  function setButtonState(btn, text, disabled) {
-    btn.textContent = text;
-    btn.disabled = !!disabled;
+  function show(button, state) {
+    I18n.set(button, LABELS[state][0], LABELS[state][1]);
+    button.disabled = state !== "failed";
   }
 
-  function statusHandler(btn, acct) {
-    return function (state) {
-      if (state === "resolving")           setButtonState(btn, "Resolving…", true);
-      else if (state === "following")      setButtonState(btn, "Following…", true);
-      else if (state === "already")        markFollowing(btn);
-      else if (state === "following-done") markFollowing(btn);
-      else if (state === "requested")      markRequested(btn);
-      else if (state === "unknown")        setButtonState(btn, "Check Mastodon", false);
-    };
-  }
-
-  function markFollowing(btn) {
-    setButtonState(btn, "✓ Following", true);
-    btn.classList.add("creator-follow--following");
-  }
-  function markRequested(btn) {
-    setButtonState(btn, "⏳ Requested", true);
-    btn.classList.add("creator-follow--following");
-  }
-
-  function promptInstance() {
-    var current = MF.getInstance();
-    var answer = window.prompt(
-      "Which Mastodon instance are you on?\n(e.g. mastodon.social)",
-      current || ""
-    );
-    return answer || "";
-  }
-
-  async function onFollowClick(btn) {
-    var acct = btn.getAttribute("data-mastodon-acct");
-    if (!acct) return;
-    var reset = btn.textContent;
+  async function follow(button) {
+    show(button, "working");
+    button.title = "";
     try {
-      await MF.connectAndFollow(acct, {
-        onStatus: statusHandler(btn, acct),
-        promptInstance: promptInstance,
-      });
-      // If we reach here connected, the follow ran inline. If not connected,
-      // connectAndFollow has already navigated away to authorize.
-    } catch (err) {
-      console.error("Follow failed for @" + acct + ": " + err.message);
-      setButtonState(btn, "Retry follow", false);
-      btn.title = err.message;
-      setTimeout(function () { if (btn.textContent === "Retry follow") btn.textContent = reset; }, 4000);
+      show(button, await MF.follow(button.dataset.follow));
+    } catch (error) {
+      show(button, "failed");
+      button.title = error.message;
     }
   }
 
-  function wireButtons() {
-    var buttons = document.querySelectorAll(".creator-follow[data-mastodon-acct]");
-    buttons.forEach(function (btn) {
-      btn.hidden = false;  // reveal now that JS + core are available
-      btn.addEventListener("click", function () { onFollowClick(btn); });
-    });
-    return buttons;
+  async function onClick(button) {
+    if (MF.isConnected()) return follow(button);
+    var server = MF.getInstance() || window.prompt(
+      I18n.t("auth.server", "Your Mastodon server, for example mastodon.social")
+    );
+    if (!server || !MF.setInstance(server)) return;
+    show(button, "working");
+    try {
+      await MF.beginAuthorize(button.dataset.follow); // leaves the page
+    } catch (error) {
+      MF.logout(); // forget the server, so the next click asks again
+      show(button, "failed");
+      button.title = error.message;
+    }
   }
 
-  async function init() {
-    var buttons = wireButtons();
-
-    // Complete the OAuth handshake if we just came back from the instance,
-    // then resume any pending follow that triggered the connect.
+  async function start() {
+    buttons.forEach(function (button) {
+      button.hidden = false;
+      button.addEventListener("click", function () { onClick(button); });
+    });
     try {
       await MF.handleCallback();
-    } catch (err) {
-      console.error("OAuth callback error: " + err.message);
-      return;
+    } catch {
+      return; // the header shows the error
     }
     if (!MF.isConnected()) return;
 
     var pending = MF.getPendingFollow();
-    if (pending) {
-      var pendBtn = null;
-      buttons.forEach(function (b) {
-        if (b.getAttribute("data-mastodon-acct") === pending) pendBtn = b;
-      });
-      try {
-        await MF.resumePending(pendBtn ? statusHandler(pendBtn, pending) : undefined);
-      } catch (err) {
-        console.error("Pending follow failed: " + err.message);
-      }
-    }
+    MF.clearPendingFollow();
+    var waiting = pending && buttons.find(function (button) { return button.dataset.follow === pending; });
+    if (waiting) await follow(waiting);
+    if (!buttons.length) return;
 
-    // Pre-mark creators already followed in this account. One search per
-    // handle (locally-known only) + a single batched relationships call.
-    await markAlreadyFollowing(buttons);
-  }
-
-  async function markAlreadyFollowing(buttons) {
-    var byAcct = {};
-    var accts = [];
-    buttons.forEach(function (btn) {
-      var acct = btn.getAttribute("data-mastodon-acct");
-      if (acct) { byAcct[acct] = btn; accts.push(acct); }
+    var followed = new Set(await MF.alreadyFollowing(buttons.map(function (button) { return button.dataset.follow; })));
+    buttons.forEach(function (button) {
+      if (followed.has(button.dataset.follow)) show(button, "already");
     });
-    if (!accts.length) return;
-    try {
-      await MF.followStatuses(accts, function (acct, state) {
-        var btn = byAcct[acct];
-        if (!btn) return;
-        if (state === "following") markFollowing(btn);
-        else if (state === "requested") markRequested(btn);
-      });
-    } catch (err) {
-      console.error("Follow-status check failed: " + err.message);
-    }
   }
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", init);
-  } else {
-    init();
-  }
+  start().catch(function (error) { console.error("Could not load whom you follow:", error); });
 })();

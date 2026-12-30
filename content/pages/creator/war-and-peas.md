@@ -1,25 +1,19 @@
 Title: War and Peas 🧿
 Date: 2026-06-20
 Slug: war-and-peas
+Summary: War and Peas 🧿 on YouTube and Mastodon (@warandpeas@mastodon.social).
+Topics: yes
 save_as: creator/war-and-peas/index.html
 url: creator/war-and-peas/
 status: hidden
-Summary: Art, Design & Making creator War and Peas 🧿 on YouTube and Mastodon.
+Category_Slug: art-making
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Art, Design &amp; Making</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCFSMvWMxzeZ1U4n8NYM7VkA" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://mastodon.social/@warandpeas" target="_blank" rel="noopener noreferrer">@warandpeas@mastodon.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>3,920</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>116345</strong></p>
-<p class="creator-profile__bio">Comics</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="warandpeas@mastodon.social" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/23a4Clt0azw" target="_blank" rel="noopener noreferrer">Yee haw</a><time datetime="2026-06-30">2026-06-30</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/UUrMxxvAYzA" target="_blank" rel="noopener noreferrer">Good Lookin&#x27; Demon | War and Peas #Shorts</a><time datetime="2026-03-06">2026-03-06</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/iqV2zmUxaKI" target="_blank" rel="noopener noreferrer">Doggy Style | War and Peas #Shorts</a><time datetime="2026-02-13">2026-02-13</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/om-ce-eDRvU" target="_blank" rel="noopener noreferrer">Fall | War and Peas #Shorts</a><time datetime="2026-02-06">2026-02-06</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/4stQC_nE-hg" target="_blank" rel="noopener noreferrer">Human Costume | War and Peas #Shorts</a><time datetime="2026-01-29">2026-01-29</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="warandpeas@mastodon.social" data-mastodon-url="https://mastodon.social/@warandpeas"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/art-making.md"><span data-i18n="cat.art-making">Art, Design &amp; Making</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="en">Comics</p>
+<p><a href="https://mastodon.social/@warandpeas" target="_blank" rel="noopener noreferrer">@warandpeas@mastodon.social</a> · <a href="https://www.youtube.com/channel/UCFSMvWMxzeZ1U4n8NYM7VkA" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="3920">3,920</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="116345">116,345</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="warandpeas@mastodon.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="ycURwc-RKYg" data-video-title="schauraum Schaufenster – War and Peas – Ausstellung"><img src="https://i.ytimg.com/vi/ycURwc-RKYg/mqdefault.jpg" alt="schauraum Schaufenster – War and Peas – Ausstellung" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=ycURwc-RKYg" target="_blank" rel="noopener noreferrer">schauraum Schaufenster – War and Peas – Ausstellung</a><time datetime="2026-12-22">2026-12-22</time></li><li><button type="button" data-video-id="6Pct3ihXTM0" data-video-title="How We Plant the Funny Forest"><img src="https://i.ytimg.com/vi/6Pct3ihXTM0/mqdefault.jpg" alt="How We Plant the Funny Forest" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=6Pct3ihXTM0" target="_blank" rel="noopener noreferrer">How We Plant the Funny Forest</a><time datetime="2026-12-12">2026-12-12</time></li><li><button type="button" data-video-id="nuazjprAwjs" data-video-title="Become a patron, get a tree"><img src="https://i.ytimg.com/vi/nuazjprAwjs/mqdefault.jpg" alt="Become a patron, get a tree" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/nuazjprAwjs" target="_blank" rel="noopener noreferrer">Become a patron, get a tree</a><time datetime="2026-11-25">2026-11-25</time></li><li><button type="button" data-video-id="MzaGsKARaWE" data-video-title="Plant a forest with us?"><img src="https://i.ytimg.com/vi/MzaGsKARaWE/mqdefault.jpg" alt="Plant a forest with us?" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/MzaGsKARaWE" target="_blank" rel="noopener noreferrer">Plant a forest with us?</a><time datetime="2026-11-24">2026-11-24</time></li><li><button type="button" data-video-id="NlnJFL-SvDE" data-video-title="AI? No Thanks 🌞 | War and Peas"><img src="https://i.ytimg.com/vi/NlnJFL-SvDE/mqdefault.jpg" alt="AI? No Thanks 🌞 | War and Peas" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/NlnJFL-SvDE" target="_blank" rel="noopener noreferrer">AI? No Thanks 🌞 | War and Peas</a><time datetime="2026-11-04">2026-11-04</time></li></ul>
+<section data-creator-live="warandpeas@mastodon.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

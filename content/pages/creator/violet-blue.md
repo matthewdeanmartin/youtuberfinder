@@ -1,25 +1,19 @@
 Title: Violet Blue
 Date: 2026-06-20
 Slug: violet-blue
+Summary: Violet Blue on YouTube and Mastodon (@violetblue@mastodon.social).
+Topics: yes
 save_as: creator/violet-blue/index.html
 url: creator/violet-blue/
 status: hidden
-Summary: News, Politics & Society creator Violet Blue on YouTube and Mastodon.
+Category_Slug: news-society
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">News, Politics &amp; Society</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCiBob5eofBmm2tkSEm2EOCg" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://mastodon.social/@violetblue" target="_blank" rel="noopener noreferrer">@violetblue@mastodon.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>1,060</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>6757</strong></p>
-<p class="creator-profile__bio">Award-winning author, journalist. Shaped like the hole in your heart. Engadget, Popular Science, freelance reporter on hacking, privacy, sexuality, human rights. Previously SF Chronicle, ZDNet, CBS, O Magazine, many more. Six IPPY awards (2023 Gold); notable book appearance: Oprah; Advisor to Withou…</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="violetblue@mastodon.social" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/wEAD2zOf3DE" target="_blank" rel="noopener noreferrer">Harborside Market, Wellington, Aotearoa New Zealand #newzealand #wellington</a><time datetime="2026-05-10">2026-05-10</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/ZTVdXhPXXZU" target="_blank" rel="noopener noreferrer">Victoria University of Wellington campus, downtime between meetings #vuw #wellington #newzealand</a><time datetime="2026-05-06">2026-05-06</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/ZYZle7kYV5s" target="_blank" rel="noopener noreferrer">Wandering in Chinatown, Singapore #singapore #travel #chinatown</a><time datetime="2026-05-03">2026-05-03</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/W5pe7AMGpEM" target="_blank" rel="noopener noreferrer">sights and sounds in Singapore ❤️ #singapore #botanicalgarden</a><time datetime="2026-05-03">2026-05-03</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/PLVdJ6hflxo" target="_blank" rel="noopener noreferrer">My Little Pony (in flowers) at Floral Fantasy/Gardens By The Bay Singapore #mylittlepony #singapore</a><time datetime="2026-05-02">2026-05-02</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="violetblue@mastodon.social" data-mastodon-url="https://mastodon.social/@violetblue"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/news-society.md"><span data-i18n="cat.news-society">News, Politics &amp; Society</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="en">Award-winning author, journalist. Shaped like the hole in your heart. Engadget, Popular Science, freelance reporter on hacking, privacy, sexuality, human rights. Previously SF Chronicle, ZDNet, CBS, O Magazine, many more. Six IPPY awards (2023 Gold); notable book appearance: Oprah; Advisor to Withou…</p>
+<p><a href="https://mastodon.social/@violetblue" target="_blank" rel="noopener noreferrer">@violetblue@mastodon.social</a> · <a href="https://www.youtube.com/channel/UCiBob5eofBmm2tkSEm2EOCg" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="1060">1,060</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="6757">6,757</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="violetblue@mastodon.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="G14O3XWcknY" data-video-title="Cheesy Advent 11 and not 12 + Mecca Midnight"><img src="https://i.ytimg.com/vi/G14O3XWcknY/mqdefault.jpg" alt="Cheesy Advent 11 and not 12 + Mecca Midnight" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=G14O3XWcknY" target="_blank" rel="noopener noreferrer">Cheesy Advent 11 and not 12 + Mecca Midnight</a><time datetime="2026-12-13">2026-12-13</time></li><li><button type="button" data-video-id="yoArTBLl3Es" data-video-title="Cheesy Advent Calendar speedrun, days 7-10"><img src="https://i.ytimg.com/vi/yoArTBLl3Es/mqdefault.jpg" alt="Cheesy Advent Calendar speedrun, days 7-10" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=yoArTBLl3Es" target="_blank" rel="noopener noreferrer">Cheesy Advent Calendar speedrun, days 7-10</a><time datetime="2026-12-10">2026-12-10</time></li><li><button type="button" data-video-id="5lW_dP-IND0" data-video-title="Advent calendar adventures: days 5 and 6"><img src="https://i.ytimg.com/vi/5lW_dP-IND0/mqdefault.jpg" alt="Advent calendar adventures: days 5 and 6" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=5lW_dP-IND0" target="_blank" rel="noopener noreferrer">Advent calendar adventures: days 5 and 6</a><time datetime="2026-12-06">2026-12-06</time></li><li><button type="button" data-video-id="q_HoKk4EbHA" data-video-title="Advent Calendar ASMR Days 3 and 4"><img src="https://i.ytimg.com/vi/q_HoKk4EbHA/mqdefault.jpg" alt="Advent Calendar ASMR Days 3 and 4" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=q_HoKk4EbHA" target="_blank" rel="noopener noreferrer">Advent Calendar ASMR Days 3 and 4</a><time datetime="2026-12-04">2026-12-04</time></li><li><button type="button" data-video-id="31I_1Lbn-Eo" data-video-title="Advent Calendar ASMR Day 2"><img src="https://i.ytimg.com/vi/31I_1Lbn-Eo/mqdefault.jpg" alt="Advent Calendar ASMR Day 2" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=31I_1Lbn-Eo" target="_blank" rel="noopener noreferrer">Advent Calendar ASMR Day 2</a><time datetime="2026-12-02">2026-12-02</time></li></ul>
+<section data-creator-live="violetblue@mastodon.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

@@ -1,0 +1,93 @@
+// Page layout around the USWDS components. USWDS hides its own header menu
+// behind a button on phones, so this site has a plain menu that wraps instead.
+@use "settings" as *;
+
+[hidden] { display: none !important; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; overflow-wrap: anywhere; }
+main { flex: 1; padding-block: units(4) units(7); }
+main:focus { outline: none; }
+h1, h2, h3 { font-family: family("heading"); color: color("primary-darker"); line-height: 1.25; text-wrap: balance; }
+h1 { font-size: 2.1rem; margin: 0 0 units(2); }
+h2 { font-size: 1.45rem; margin: units(4) 0 units(1.5); }
+h3 { font-size: 1.15rem; }
+p { max-width: 68ch; }
+
+.wrap { width: min(72rem, 100% - 2rem); margin-inline: auto; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: units(1) units(2); }
+.row .usa-button { width: auto; margin: 0; }
+.usa-button { line-height: 1.2; }
+.row .usa-input, .row .usa-select { margin: 0; }
+
+.languages { background: color("base-lightest"); font-size: .9rem; }
+.languages ul, .site-nav ul { display: flex; flex-wrap: wrap; list-style: none; margin-block: 0; padding: 0; }
+.languages button { font: inherit; color: color("primary"); background: none; border: 0; padding: units(1) 10px; cursor: pointer; text-decoration: underline; }
+.languages li:first-child button { padding-inline-start: 0; }
+.languages button:hover { color: color("primary-dark"); }
+.languages button[aria-pressed="true"] { color: color("ink"); font-weight: 700; text-decoration: none; }
+
+.masthead { justify-content: space-between; padding-block: units(2); }
+.site-title { display: flex; align-items: center; gap: units(1.5); font-size: 1.5rem; font-weight: 700; line-height: 1.2; text-decoration: none; }
+.site-title, .site-title:visited, .site-title:hover { color: color("primary-darker"); }
+.masthead p { margin: units(.5) 0 0; color: color("base-dark"); }
+.account img { border-radius: 50%; vertical-align: middle; margin-inline-end: units(1); }
+
+.site-nav { background: color("primary-darker"); }
+.site-nav a, .site-nav a:visited { display: block; padding: 13px units(2) 9px; color: color("white"); font-weight: 700; text-decoration: none; border-bottom: 4px solid transparent; }
+.site-nav a:hover, .site-nav a[aria-current] { background: color("primary-dark"); border-color: color("accent-warm"); }
+.site-nav a:focus { outline-offset: -4px; }
+
+.with-topics { display: grid; gap: units(4) units(6); }
+.with-topics > * { min-width: 0; }
+@media (min-width: 64em) {
+  .with-topics { grid-template-columns: 15rem minmax(0, 1fr); }
+  .with-topics .content { order: 2; }
+}
+.with-topics h2 { font-size: 1.15rem; margin-top: 0; }
+.with-topics .content h2 { font-size: 1.45rem; margin-top: units(4); }
+
+.toolbar { background: color("base-lightest"); padding: units(2); margin-block: units(3); }
+.toolbar .fields { align-items: end; }
+.toolbar .fields > div { flex: 1 1 14rem; max-width: 24rem; }
+.toolbar .usa-label { margin-top: 0; }
+.toolbar .sorts { margin-top: units(2); gap: units(1); }
+.toolbar .sorts .usa-button { padding: 10px 14px; }
+.listing:focus { outline: none; }
+.usa-collection__item .follow-line { margin: units(1.5) 0 0; }
+.usa-collection__meta-item { display: inline-block; margin-inline: 0 units(2); }
+.usa-pagination__button { cursor: pointer; background: none; }
+.usa-pagination__link { background: none; border: 0; cursor: pointer; font: inherit; }
+
+.topic-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); gap: units(2); list-style: none; margin: units(2) 0; padding: 0; max-width: none; }
+.topic-cards > li { margin: 0; max-width: none; padding: units(2); border: 2px solid color("base-lighter"); border-top: 5px solid color("accent-warm"); border-radius: 4px; }
+.topic-cards h3 { margin: 0 0 units(.5); }
+.topic-cards p { margin: units(1) 0 0; }
+
+.videos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); gap: units(3); list-style: none; margin: 0; padding: 0; max-width: none; }
+.videos > li { margin: 0; max-width: none; }
+.videos img, .videos iframe { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0; object-fit: cover; }
+.videos button { position: relative; display: block; width: 100%; padding: 0; border: 0; background: color("ink"); cursor: pointer; }
+.videos button:focus { outline: 4px solid color("blue-40v"); }
+.videos button span { position: absolute; inset: 0; margin: auto; width: 3.5rem; height: 2.6rem; line-height: 2.6rem; color: color("white"); background: color("primary-darker"); border-radius: 4px; }
+.videos button:hover span { background: color("primary"); }
+.videos a { display: block; margin-top: units(1); font-weight: 700; }
+.videos time { color: color("base-dark"); font-size: .93rem; }
+.stats { display: flex; flex-wrap: wrap; gap: units(1) units(4); margin: units(2) 0; }
+.stats dt { color: color("base-dark"); font-size: .93rem; }
+.stats dd { margin: 0; font-size: 1.45rem; font-weight: 700; }
+.posts { list-style: none; padding: 0; margin: 0; }
+.posts > li { max-width: none; padding-block: units(2); border-top: 1px solid color("base-lighter"); }
+.posts .invisible { font-size: 0; }
+
+.pick { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); gap: 0 units(3); list-style: none; padding: 0; margin: 0; }
+// USWDS moves the real checkbox off the left edge, which scrolls in Arabic.
+[dir="rtl"] .usa-checkbox__input { left: auto; right: -999em; }
+.pick li { max-width: none; margin: 0; }
+.pick small { display: block; color: color("base-dark"); font-size: .9rem; }
+.pick .state { color: color("primary-dark"); font-weight: 700; }
+.usa-textarea.handles { max-width: 40rem; height: 14rem; font-family: family("mono"); font-size: .9rem; }
+.usa-table { width: 100%; }
+.scroll { overflow-x: auto; }
+
+footer { background: color("base-lightest"); border-top: 1px solid color("base-lighter"); font-size: .93rem; }
+footer .wrap { padding-block: units(2); }
+footer p { margin: units(.5) 0; }

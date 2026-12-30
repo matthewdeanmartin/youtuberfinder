@@ -2,8 +2,8 @@
    YouTubers on Mastodon — shared follow core
    ----------------------------------------------------------------
    One implementation of the Mastodon PKCE OAuth + resolve + follow
-   flow, used by BOTH the dedicated /mastodon-follow/ tool and the
-   inline "Follow" buttons on category/listing pages.
+   flow, used by the /mastodon-follow/ tool, the "Follow" buttons on
+   topic and creator pages, and the login in the header.
 
    Security model:
    • PKCE: a random code_verifier (sessionStorage, transient) is
@@ -24,7 +24,9 @@
      redirect_uri = the current page. When a Follow is requested while
      no token exists, the target account is stashed as a "pending
      follow" in sessionStorage, OAuth runs, the browser returns to the
-     SAME page, and resumePending() completes the follow automatically.
+     SAME page, and follow-inline.js completes the follow.
+   • Several scripts on a page wait for handleCallback(). The code in
+     the URL works only once, so they all share one exchange.
 ================================================================ */
 (function (global) {
   "use strict";
@@ -33,17 +35,15 @@
   var APP_WEBSITE = "https://matthewdeanmartin.github.io/youtuberfinder/";
   var DEFAULT_SCOPES = "profile read:accounts read:search read:statuses read:follows write:follows";
 
-  var noop = function () {};
-  var _log = noop;
-
-  function log(msg, level) { try { _log(msg, level || "info"); } catch (e) {} }
-
   /* ── Instance (kept in memory + sessionStorage, no DOM dependency) ── */
   var INSTANCE_KEY = "mf-pack:lastInstance";
   var _instance = "";
 
+  /* The server name in "server", "https://server/@me", "me@server" or
+     "@me@server". Returns "" if there is none. */
   function normalizeInstance(raw) {
-    return (raw || "").trim().replace(/^https?:\/\//i, "").replace(/\/+$/g, "");
+    var text = (raw || "").trim().replace(/^https?:\/\//i, "").split("/")[0].split("@").pop();
+    try { return text ? new URL("https://" + text).host : ""; } catch { return ""; }
   }
   function setInstance(raw) {
     _instance = normalizeInstance(raw);
@@ -61,9 +61,6 @@
   }
 
   function redirectUri() {
-    if (location.origin === "null") {
-      return location.href.split("?")[0].split("#")[0];
-    }
     return location.origin + location.pathname;
   }
 
@@ -76,7 +73,7 @@
     Object.keys(localStorage).forEach(function (key) {
       if (/^mf-pack:.+:app$/.test(key)) localStorage.removeItem(key);
     });
-  } catch (e) { /* storage blocked; nothing to clean */ }
+  } catch { /* storage blocked; nothing to clean */ }
 
   function getApp(inst) {
     var raw = sessionStorage.getItem(appKey(inst));
@@ -96,7 +93,10 @@
   }
   function clearToken(inst) {
     sessionStorage.removeItem("mf-pack:" + inst + ":token");
+    sessionStorage.removeItem(followingKey(inst));
   }
+
+  function followingKey(inst) { return "mf-pack:" + inst + ":following"; }
 
   function getVerifier() { return sessionStorage.getItem("mf-pack:pkce:verifier"); }
   function setVerifier(v) { sessionStorage.setItem("mf-pack:pkce:verifier", v); }
@@ -127,18 +127,23 @@
   }
 
   /* ── API fetch ───────────────────────────────────────────────── */
-  async function apiFetch(path, options) {
-    options = options || {};
-    var url = path.indexOf("http") === 0 ? path : instanceBase() + path;
-    var res = await fetch(url, options);
+  /* Errors carry the HTTP status, so callers can tell a revoked login (401)
+     or a rate limit (429) from a passing problem. */
+  async function apiRequest(path, options) {
+    var res = await fetch(instanceBase() + path, options);
     var text = await res.text();
     var data = null;
-    try { data = text ? JSON.parse(text) : null; } catch (e) { data = text; }
+    try { data = text ? JSON.parse(text) : null; } catch { data = text; }
     if (!res.ok) {
-      var detail = (typeof data === "object" && data && data.error) ? data.error : text;
-      throw new Error(res.status + " " + res.statusText + ": " + detail);
+      var detail = data && data.error ? data.error_description || data.error : res.statusText;
+      var error = new Error(res.status + " " + detail);
+      error.status = res.status;
+      throw error;
     }
-    return data;
+    return { data: data, link: res.headers.get("Link") || "" };
+  }
+  async function apiFetch(path, options) {
+    return (await apiRequest(path, options)).data;
   }
 
   /* ── App registration ────────────────────────────────────────── */
@@ -169,12 +174,12 @@
       scopes: DEFAULT_SCOPES,
     };
     setApp(inst, record);
-    log("App registered on " + inst + " (client credentials cached).");
     return record;
   }
 
   /* ── Authorize (leaves the page) ─────────────────────────────── */
-  async function beginAuthorize() {
+  /* pendingAcct: an account to follow as soon as the visitor is back. */
+  async function beginAuthorize(pendingAcct) {
     var inst = getInstance();
     if (!inst) throw new Error("Set an instance first.");
     var app = await ensureAppRegistered(inst);
@@ -183,6 +188,8 @@
     var state = crypto.randomUUID();
     setVerifier(verifier);
     setOAuthState(state);
+    if (pendingAcct) setPendingFollow(pendingAcct);
+    else clearPendingFollow(); // left over from a login that was abandoned
     var params = new URLSearchParams({
       response_type: "code",
       client_id: app.client_id,
@@ -192,22 +199,40 @@
       code_challenge: challenge,
       code_challenge_method: "S256",
     });
-    log("Redirecting to Mastodon authorization…");
     location.href = "https://" + inst + "/oauth/authorize?" + params;
   }
 
   /* ── Handle the OAuth callback (exchange code for token) ─────── */
-  async function handleCallback() {
-    var url = new URL(location.href);
-    var code = url.searchParams.get("code");
-    if (!code) return false;
+  var callback = null;
+  function handleCallback() {
+    if (!callback) {
+      callback = exchangeCode().catch(function (error) {
+        clearPendingFollow();
+        throw error;
+      });
+    }
+    return callback;
+  }
+
+  async function exchangeCode() {
+    var query = new URL(location.href).searchParams;
+    var code = query.get("code");
+    var denied = query.get("error");
+    if (!code && !denied) return false;
+
+    // The code works once. Without it in the address, a reload does no harm.
+    history.replaceState({}, document.title, redirectUri());
+    if (denied) {
+      clearVerifier(); clearOAuthState();
+      throw new Error(query.get("error_description") || denied);
+    }
 
     var inst = getInstance();
     var expectedState = getOAuthState();
-    var returnedState = url.searchParams.get("state");
+    var returnedState = query.get("state");
     if (!expectedState || returnedState !== expectedState) {
       clearVerifier(); clearOAuthState();
-      throw new Error("OAuth state mismatch – possible CSRF. Aborting.");
+      throw new Error("This login was not started in this tab. Please log in again.");
     }
     var verifier = getVerifier();
     if (!verifier) throw new Error("PKCE verifier missing from session. Please connect again.");
@@ -238,8 +263,6 @@
     });
     clearVerifier();
     clearOAuthState();
-    history.replaceState({}, document.title, redirectUri());
-    log("Authorization successful. Token stored in session (this tab only).", "ok");
     return true;
   }
 
@@ -249,27 +272,39 @@
     return { Authorization: "Bearer " + token.access_token };
   }
 
-  async function verifyCredentials() {
-    var acct = await apiFetch("/api/v1/accounts/verify_credentials", { headers: authHeaders() });
-    log("Logged in as @" + acct.acct + " on " + getInstance() + ".", "ok");
-    return acct;
+  var me = null;
+  function verifyCredentials() {
+    if (!me) {
+      me = apiFetch("/api/v1/accounts/verify_credentials", { headers: authHeaders() });
+      me.catch(function () { me = null; }); // ask again next time
+    }
+    return me;
   }
 
   /* ── Resolve & follow ────────────────────────────────────────── */
+  /* Servers leave the domain off their own accounts. */
+  function fullHandle(acct) {
+    return (acct.includes("@") ? acct : acct + "@" + getInstance()).toLowerCase();
+  }
+
+  /* Whether an account from the API is the wanted user@domain. A server can run
+     at a subdomain of the domain in its handles: fedi.example.org for
+     @me@example.org. That matters only for accounts on the visitor's server. */
+  function isSameAccount(handle, wanted) {
+    wanted = wanted.toLowerCase();
+    if (handle === wanted) return true;
+    var domain = wanted.split("@")[1];
+    return handle === wanted.split("@")[0] + "@" + getInstance() && getInstance().endsWith("." + domain);
+  }
+
   async function resolveAccount(acct) {
-    var params = new URLSearchParams({ q: acct, type: "accounts", resolve: "true", limit: "5" });
+    var params = new URLSearchParams({ q: "@" + acct, type: "accounts", resolve: "true", limit: "5" });
     var result = await apiFetch("/api/v2/search?" + params, { headers: authHeaders() });
-    var accounts = result.accounts || [];
-    var wanted = acct.toLowerCase();
-    var exact = accounts.find(function (a) {
-      return String(a.acct || "").toLowerCase() === wanted ||
-        String(a.url || "").toLowerCase().indexOf("/@" + wanted.split("@")[0]) !== -1;
+    var found = (result.accounts || []).find(function (account) {
+      return isSameAccount(fullHandle(account.acct), acct);
     });
-    if (!exact) {
-      var cands = accounts.map(function (a) { return a.acct; }).filter(Boolean).join(", ");
-      throw new Error("Could not resolve @" + acct + (cands ? ". Candidates: " + cands : ""));
-    }
-    return exact;
+    if (!found) throw new Error("@" + acct + " was not found on " + getInstance());
+    return found;
   }
 
   async function accountStatuses(id, opts) {
@@ -277,7 +312,7 @@
     var params = new URLSearchParams({
       limit: String(opts.limit || 10),
       exclude_replies: "true",
-      exclude_reblogs: "false",
+      exclude_reblogs: "true",
     });
     return apiFetch(
       "/api/v1/accounts/" + encodeURIComponent(id) + "/statuses?" + params,
@@ -299,135 +334,91 @@
     return rels[0] || null;
   }
 
-  /* Resolve a handle WITHOUT forcing the home instance to fetch it remotely
-     (resolve=false). This only returns accounts the instance already knows —
-     crucially, every account you already follow — so it is cheap enough to run
-     for a whole page on load. Returns the matching account or null. */
-  async function resolveKnown(acct) {
-    var params = new URLSearchParams({ q: acct, type: "accounts", resolve: "false", limit: "5" });
-    var result = await apiFetch("/api/v2/search?" + params, { headers: authHeaders() });
-    var accounts = result.accounts || [];
-    var wanted = acct.toLowerCase();
-    return accounts.find(function (a) {
-      return String(a.acct || "").toLowerCase() === wanted ||
-        String(a.url || "").toLowerCase().indexOf("/@" + wanted.split("@")[0]) !== -1;
-    }) || null;
+  /* Everyone the visitor follows, as full handles. Reading this list takes one
+     request per 80 accounts, however many creators are on the page. It is kept
+     for a few minutes, so that moving between pages costs nothing. */
+  var FOLLOWING_MAX_AGE = 10 * 60 * 1000;
+  var FOLLOWING_MAX_PAGES = 50;
+
+  function cachedFollowing() {
+    var saved = JSON.parse(sessionStorage.getItem(followingKey(getInstance())) || "null");
+    return saved && Date.now() - saved.time < FOLLOWING_MAX_AGE ? saved : null;
   }
 
-  /* For a list of handles, return a map acct -> "following" | "requested" | null.
-     Used on page load (when connected) to pre-mark creators you already follow.
-     Resolves only locally-known accounts and batches the relationships call, so
-     the cost is one search per handle plus a single relationships request.
-     Never throws: on any error a handle is simply reported as null (unknown). */
-  async function followStatuses(accts, onResolve) {
-    onResolve = onResolve || noop;
-    var result = {};
-    var idToAcct = {};
-    var ids = [];
-    for (var i = 0; i < accts.length; i++) {
-      var acct = accts[i];
-      result[acct] = null;
-      try {
-        var account = await resolveKnown(acct);
-        if (account && account.id) {
-          idToAcct[account.id] = acct;
-          ids.push(account.id);
-        }
-      } catch (e) { /* leave as null */ }
+  async function loadFollowing() {
+    var saved = cachedFollowing();
+    if (saved) return saved.handles;
+    var account = await verifyCredentials();
+    var handles = [];
+    var next = "";
+    for (var page = 0; page < FOLLOWING_MAX_PAGES; page++) {
+      var result = await apiRequest(
+        "/api/v1/accounts/" + encodeURIComponent(account.id) + "/following?limit=80" + next,
+        { headers: authHeaders() }
+      );
+      result.data.forEach(function (item) { handles.push(fullHandle(item.acct)); });
+      var older = result.link.match(/[?&]max_id=([^&>]+)[^>]*>;\s*rel="next"/);
+      if (!older) break;
+      next = "&max_id=" + older[1];
     }
-    if (!ids.length) return result;
-    try {
-      var params = new URLSearchParams();
-      ids.forEach(function (id) { params.append("id[]", id); });
-      var rels = await apiFetch("/api/v1/accounts/relationships?" + params, { headers: authHeaders() });
-      (rels || []).forEach(function (rel) {
-        var acct = idToAcct[rel.id];
-        if (!acct) return;
-        var state = rel.following ? "following" : rel.requested ? "requested" : null;
-        result[acct] = state;
-        onResolve(acct, state);
-      });
-    } catch (e) { /* leave resolved-but-unknown as null */ }
-    return result;
+    sessionStorage.setItem(followingKey(getInstance()), JSON.stringify({ time: Date.now(), handles: handles }));
+    return handles;
   }
 
-  /* Resolve + follow a handle. Returns a status string:
-     "following" | "requested" | "already" | "unknown". Throws on error. */
-  async function follow(acct, onStatus) {
-    onStatus = onStatus || noop;
-    onStatus("resolving");
+  function rememberFollowing(acct) {
+    var saved = cachedFollowing();
+    if (!saved) return;
+    saved.handles.push(acct.toLowerCase());
+    sessionStorage.setItem(followingKey(getInstance()), JSON.stringify(saved));
+  }
+
+  /* The handles in `accts` that the visitor already follows. */
+  async function alreadyFollowing(accts) {
+    var known = new Set(await loadFollowing());
+    var instance = getInstance();
+    return accts.filter(function (acct) {
+      return known.has(acct.toLowerCase()) ||
+        isSameAccount(acct.toLowerCase().split("@")[0] + "@" + instance, acct) &&
+        known.has(acct.toLowerCase().split("@")[0] + "@" + instance);
+    });
+  }
+
+  /* Follow a handle. Returns "following", "requested" or "already". */
+  async function follow(acct) {
     var account = await resolveAccount(acct);
     var before = await getRelationship(account.id);
     if (before && before.following) {
-      onStatus("already");
-      log("Already following @" + acct, "ok");
+      rememberFollowing(acct);
       return "already";
     }
-    onStatus("following");
-    var rel = await followAccountId(account.id);
-    if (rel.following) {
-      log("Followed @" + acct, "ok");
-      onStatus("following-done");
+    if (before && before.requested) return "requested";
+    var after = await followAccountId(account.id);
+    if (after.following) {
+      rememberFollowing(acct);
       return "following";
     }
-    if (rel.requested) {
-      log("Follow request sent to @" + acct, "warn");
-      onStatus("requested");
-      return "requested";
-    }
-    log("Unexpected relationship for @" + acct + ": " + JSON.stringify(rel), "warn");
-    onStatus("unknown");
-    return "unknown";
-  }
-
-  /* Connect-in-place: ensure we have a token, then follow `acct`.
-     If no token, stash the pending follow and start OAuth (this
-     navigates away and returns to the same page). */
-  async function connectAndFollow(acct, opts) {
-    opts = opts || {};
-    if (isConnected()) {
-      return follow(acct, opts.onStatus);
-    }
-    var inst = getInstance();
-    if (!inst && typeof opts.promptInstance === "function") {
-      inst = setInstance(await opts.promptInstance());
-    }
-    if (!inst) throw new Error("A Mastodon instance is required to follow.");
-    setPendingFollow(acct);
-    await beginAuthorize();
-    // (page navigates away here)
+    if (after.requested) return "requested";
+    throw new Error("The server did not confirm the follow");
   }
 
   function logout() {
     var inst = getInstance();
+    me = null;
     if (!inst) return;
     clearToken(inst);
     clearVerifier();
     clearOAuthState();
     clearPendingFollow();
     sessionStorage.removeItem(appKey(inst));
-    log("Session and cached app credentials cleared for " + inst + ".");
-  }
-
-  /* After a callback, finish any pending follow. Returns the acct (or null). */
-  async function resumePending(onStatus) {
-    var acct = getPendingFollow();
-    if (!acct || !isConnected()) return null;
-    clearPendingFollow();
-    await follow(acct, onStatus);
-    return acct;
+    sessionStorage.removeItem(INSTANCE_KEY);
+    _instance = "";
   }
 
   /* ── Public API ──────────────────────────────────────────────── */
   global.MastodonFollow = {
-    DEFAULT_SCOPES: DEFAULT_SCOPES,
-    init: function (opts) { if (opts && opts.log) _log = opts.log; },
     normalizeInstance: normalizeInstance,
     setInstance: setInstance,
     getInstance: getInstance,
-    instanceBase: instanceBase,
-    redirectUri: redirectUri,
-    getApp: getApp,
     isConnected: isConnected,
     beginAuthorize: beginAuthorize,
     handleCallback: handleCallback,
@@ -435,9 +426,7 @@
     resolveAccount: resolveAccount,
     accountStatuses: accountStatuses,
     follow: follow,
-    followStatuses: followStatuses,
-    connectAndFollow: connectAndFollow,
-    resumePending: resumePending,
+    alreadyFollowing: alreadyFollowing,
     getPendingFollow: getPendingFollow,
     clearPendingFollow: clearPendingFollow,
     logout: logout,

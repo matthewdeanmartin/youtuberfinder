@@ -1,25 +1,19 @@
 Title: vgt.austria
 Date: 2026-06-20
 Slug: vgt-austria
+Summary: vgt.austria on YouTube and Mastodon (@vgt_austria@wien.rocks).
+Topics: yes
 save_as: creator/vgt-austria/index.html
 url: creator/vgt-austria/
 status: hidden
-Summary: Art, Design & Making creator vgt.austria on YouTube and Mastodon.
+Category_Slug: news-society
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Art, Design &amp; Making</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UC7AM9qxFFOZmOmacuPYUDMA" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://wien.rocks/@vgt_austria" target="_blank" rel="noopener noreferrer">@vgt_austria@wien.rocks</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>13,300</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>160</strong></p>
-<p class="creator-profile__bio">Official Account of VEREIN GEGEN TIERFABRIKEN: advocates # animal rights, exposes abuse, negotiates with politicial parties &amp; economic interest groups. www.vgt.at</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="vgt_austria@wien.rocks" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/L9NrMJKXi4c" target="_blank" rel="noopener noreferrer">Stadttauben brauchen Wasser | Teil 3 (mit @AnneEck )</a><time datetime="2026-07-10">2026-07-10</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/N05jOl9RSsk" target="_blank" rel="noopener noreferrer">Brot macht Tauben krank | Teil 2 (mit @AnneEck)</a><time datetime="2026-07-03">2026-07-03</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/l4xJFwE33vo" target="_blank" rel="noopener noreferrer">Tauben helfen | Teil 1 (mit @AnneEck) 💚</a><time datetime="2026-07-02">2026-07-02</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/3pvGQfldeQI" target="_blank" rel="noopener noreferrer">Sollten Pferde wirklich jeden Tag Kutschen ziehen? #tierschutz #österreich #fiaker</a><time datetime="2026-07-01">2026-07-01</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/Wyo-C5kmsa8" target="_blank" rel="noopener noreferrer">Wir brauchen DEINE Hilfe‼️ #hitzefrei #fiaker #wien</a><time datetime="2026-07-01">2026-07-01</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="vgt_austria@wien.rocks" data-mastodon-url="https://wien.rocks/@vgt_austria"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/news-society.md"><span data-i18n="cat.news-society">News, Politics &amp; Society</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="en">Official Account of VEREIN GEGEN TIERFABRIKEN: advocates # animal rights, exposes abuse, negotiates with politicial parties &amp; economic interest groups. www.vgt.at</p>
+<p><a href="https://wien.rocks/@vgt_austria" target="_blank" rel="noopener noreferrer">@vgt_austria@wien.rocks</a> · <a href="https://www.youtube.com/channel/UC7AM9qxFFOZmOmacuPYUDMA" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="13300">13,300</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="160">160</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="vgt_austria@wien.rocks" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="WaFtufDXOrs" data-video-title="Karpfen in Wien werden immer noch gequält 😣 #tierschutz #fische #wien"><img src="https://i.ytimg.com/vi/WaFtufDXOrs/mqdefault.jpg" alt="Karpfen in Wien werden immer noch gequält 😣 #tierschutz #fische #wien" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/WaFtufDXOrs" target="_blank" rel="noopener noreferrer">Karpfen in Wien werden immer noch gequält 😣 #tierschutz #fische #wien</a><time datetime="2026-12-21">2026-12-21</time></li><li><button type="button" data-video-id="GEppAkBdxd0" data-video-title="Unermüdlich für die Schweine 🐷🏁 #vollspaltenboden #tierschutz"><img src="https://i.ytimg.com/vi/GEppAkBdxd0/mqdefault.jpg" alt="Unermüdlich für die Schweine 🐷🏁 #vollspaltenboden #tierschutz" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/GEppAkBdxd0" target="_blank" rel="noopener noreferrer">Unermüdlich für die Schweine 🐷🏁 #vollspaltenboden #tierschutz</a><time datetime="2026-12-15">2026-12-15</time></li><li><button type="button" data-video-id="gThCkCsJm4M" data-video-title="Wieder stürzt ein Pferd in Wien 😨 #tierschutz #pferde #fiaker"><img src="https://i.ytimg.com/vi/gThCkCsJm4M/mqdefault.jpg" alt="Wieder stürzt ein Pferd in Wien 😨 #tierschutz #pferde #fiaker" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/gThCkCsJm4M" target="_blank" rel="noopener noreferrer">Wieder stürzt ein Pferd in Wien 😨 #tierschutz #pferde #fiaker</a><time datetime="2026-12-11">2026-12-11</time></li><li><button type="button" data-video-id="7LZhwnU8JyA" data-video-title="Animal Rights Lectures 2026 mit DDr. Martin Balluch - Death by Professionalism"><img src="https://i.ytimg.com/vi/7LZhwnU8JyA/mqdefault.jpg" alt="Animal Rights Lectures 2026 mit DDr. Martin Balluch - Death by Professionalism" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=7LZhwnU8JyA" target="_blank" rel="noopener noreferrer">Animal Rights Lectures 2026 mit DDr. Martin Balluch - Death by Professionalism</a><time datetime="2026-12-11">2026-12-11</time></li><li><button type="button" data-video-id="Ps1xLwRInF8" data-video-title="Heftiger Wind bläst sogar die Decke vom Rücken #tierschutz #fiaker #wien"><img src="https://i.ytimg.com/vi/Ps1xLwRInF8/mqdefault.jpg" alt="Heftiger Wind bläst sogar die Decke vom Rücken #tierschutz #fiaker #wien" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/Ps1xLwRInF8" target="_blank" rel="noopener noreferrer">Heftiger Wind bläst sogar die Decke vom Rücken #tierschutz #fiaker #wien</a><time datetime="2026-12-10">2026-12-10</time></li></ul>
+<section data-creator-live="vgt_austria@wien.rocks"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

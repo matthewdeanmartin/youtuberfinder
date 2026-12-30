@@ -8,8 +8,16 @@ import unicodedata
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
-from pipeline import categorize, mastodon_discovery, youtuber_store
+from pipeline import categorize, mastodon_discovery, removals, youtuber_store
 from pipeline.language import detect_language
+
+# Filled in by scripts/fetch_youtube_stats.py; kept while the channel is the same.
+STATS_FIELDS = (
+    "youtube_channel_id", "subscriber_count", "hidden_subscriber_count",
+    "video_count", "view_count", "stats_fetched_at",
+)
+# A new catalog smaller than this share of the old one needs --allow-shrink.
+MIN_KEPT = 0.8
 
 CATEGORY_OVERRIDES_PATH = Path(__file__).parent.parent / "data" / "category_overrides.json"
 
@@ -98,10 +106,15 @@ def build_catalog(db: sqlite3.Connection) -> list[dict]:
         item["mastodon_url"].casefold(): item
         for item in youtuber_store.load()
     }
+    removed = removals.load()
+    # Ids are page addresses, so a new creator must not take an existing one.
+    published_ids = {item["id"] for item in existing_by_mastodon.values()}
     used_ids: set[str] = set()
     catalog: list[dict] = []
     inactive_dropped = 0
     for acct, account_rows in grouped.items():
+        if removals.is_removed(acct, removed):
+            continue
         row = choose_youtube(account_rows)
         # Exclude accounts with no post in the last year — if they haven't
         # posted, they aren't really reachable on Mastodon. A manual language
@@ -120,7 +133,7 @@ def build_catalog(db: sqlite3.Connection) -> list[dict]:
         base_id = old.get("id") or slugify(name)
         creator_id = base_id
         suffix = 2
-        while creator_id in used_ids:
+        while creator_id in used_ids or (not old and creator_id in published_ids):
             creator_id = f"{base_id}-{suffix}"
             suffix += 1
         used_ids.add(creator_id)
@@ -128,10 +141,10 @@ def build_catalog(db: sqlite3.Connection) -> list[dict]:
             "id": creator_id,
             "name": old.get("name") or name,
             "category": category,
-            "category_confidence": "curated" if override else row["confidence"],
+            "category_confidence": "curated" if override.get("category") else row["confidence"],
             "category_evidence": (
                 [override["reason"]]
-                if override.get("reason")
+                if override.get("category") and override.get("reason")
                 else json.loads(row["matched_terms_json"])
             ),
             "account_type": row["account_type"],
@@ -146,23 +159,17 @@ def build_catalog(db: sqlite3.Connection) -> list[dict]:
             "reviewed": old.get("reviewed", False),
             "review_slug": old.get("review_slug", creator_id),
         }
-        # A manual language override on the existing entry wins; otherwise detect.
-        entry["language"] = old.get("language") or detect_language(entry)
+        # Every language is listed. This is only a label for the site's filter.
+        entry["language"] = override.get("language") or detect_language(entry)
+        if old.get("youtube_url") == entry["youtube_url"]:
+            entry.update({field: old[field] for field in STATS_FIELDS if field in old})
         catalog.append(entry)
 
-    # Executive decision: the directory is English-only. Most visitors read one
-    # language, so non-English accounts are suppressed at the source rather than
-    # merely hidden client-side. Manual `language` overrides in youtubers.json
-    # are respected, so an account can be force-kept by setting "language": "en".
     if inactive_dropped:
         print(f"Dropped {inactive_dropped} inactive accounts (no post in the last year).")
 
-    english_only = [item for item in catalog if item.get("language") == "en"]
-    dropped = len(catalog) - len(english_only)
-    if dropped:
-        print(f"Dropped {dropped} non-English accounts (English-only directory).")
     return sorted(
-        english_only,
+        catalog,
         key=lambda item: (
             categorize.CATEGORY_SORTORDER.index(item["category"]),
             item["account_type"] != "native",
@@ -175,6 +182,9 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Publish categorized YouTube-linked Mastodon profiles.")
     parser.add_argument("--db", type=Path, default=mastodon_discovery.DEFAULT_DB_PATH)
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument(
+        "--allow-shrink", action="store_true", help="Publish even if many current creators would disappear"
+    )
     args = parser.parse_args()
     db = mastodon_discovery.connect(args.db)
     catalog = build_catalog(db)
@@ -185,6 +195,13 @@ def main() -> int:
             counts[key] = counts.get(key, 0) + 1
         print(json.dumps({f"{k[0]}:{k[1]}": v for k, v in counts.items()}, indent=2))
     else:
+        current = {item["mastodon_acct"].casefold() for item in youtuber_store.load()}
+        kept = current & {item["mastodon_acct"].casefold() for item in catalog}
+        if len(kept) < MIN_KEPT * len(current) and not args.allow_shrink:
+            raise SystemExit(
+                f"Not published: only {len(kept)} of {len(current)} current creators are in {args.db}. "
+                "Run `just seed-mastodon` first, or pass --allow-shrink if that is intended."
+            )
         youtuber_store.save(catalog)
         print(f"Published {len(catalog)} categorized profiles to {youtuber_store.YOUTUBERS_PATH}")
     return 0

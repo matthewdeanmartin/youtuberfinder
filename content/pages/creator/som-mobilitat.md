@@ -1,25 +1,19 @@
 Title: Som Mobilitat
 Date: 2026-06-20
 Slug: som-mobilitat
+Summary: Som Mobilitat on YouTube and Mastodon (@sommobilitat@mastodon.social).
+Topics: yes
 save_as: creator/som-mobilitat/index.html
 url: creator/som-mobilitat/
 status: hidden
-Summary: Art, Design & Making creator Som Mobilitat on YouTube and Mastodon.
+Category_Slug: lifestyle-hobbies
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Art, Design &amp; Making</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCSlJ0Nz3mS3-QnIECjs2o0A" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://mastodon.social/@sommobilitat" target="_blank" rel="noopener noreferrer">@sommobilitat@mastodon.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>260</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>184</strong></p>
-<p class="creator-profile__bio">Treballem per una mobilitat +sostenible. Mobilitat elèctrica compartida al teu barri. Fes-te&#x27;n sòcia!</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="sommobilitat@mastodon.social" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/voBZw3ZT85Q" target="_blank" rel="noopener noreferrer">Artijoc aposta pels serveis de Som Energia, Som Connexió i Som Mobilitat.</a><time datetime="2026-06-08">2026-06-08</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/BOoYs9qjcDI" target="_blank" rel="noopener noreferrer">Com conduir un elèctric - Onboarding</a><time datetime="2026-03-19">2026-03-19</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/h6HXIuK6A2c" target="_blank" rel="noopener noreferrer">Bon ús i convivència - Onboarding</a><time datetime="2025-11-11">2025-11-11</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/kUHZZfeuRM4" target="_blank" rel="noopener noreferrer">Finalitzar el viatge - Onboarding</a><time datetime="2025-11-11">2025-11-11</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/x5zD4TdPBfw" target="_blank" rel="noopener noreferrer">Recarregar el vehicle - Onboarding</a><time datetime="2025-11-11">2025-11-11</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="sommobilitat@mastodon.social" data-mastodon-url="https://mastodon.social/@sommobilitat"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/lifestyle-hobbies.md"><span data-i18n="cat.lifestyle-hobbies">Lifestyle, Travel &amp; Hobbies</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="ca">Treballem per una mobilitat +sostenible. Mobilitat elèctrica compartida al teu barri. Fes-te&#x27;n sòcia!</p>
+<p><a href="https://mastodon.social/@sommobilitat" target="_blank" rel="noopener noreferrer">@sommobilitat@mastodon.social</a> · <a href="https://www.youtube.com/channel/UCSlJ0Nz3mS3-QnIECjs2o0A" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="260">260</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="184">184</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="sommobilitat@mastodon.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="5yaEJixAI6c" data-video-title="Inauguració de la nova Seu de Som Mobilitat - Festa 10 anys"><img src="https://i.ytimg.com/vi/5yaEJixAI6c/mqdefault.jpg" alt="Inauguració de la nova Seu de Som Mobilitat - Festa 10 anys" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/5yaEJixAI6c" target="_blank" rel="noopener noreferrer">Inauguració de la nova Seu de Som Mobilitat - Festa 10 anys</a><time datetime="2026-12-21">2026-12-21</time></li><li><button type="button" data-video-id="voBZw3ZT85Q" data-video-title="Artijoc aposta pels serveis de Som Energia, Som Connexió i Som Mobilitat."><img src="https://i.ytimg.com/vi/voBZw3ZT85Q/mqdefault.jpg" alt="Artijoc aposta pels serveis de Som Energia, Som Connexió i Som Mobilitat." loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/voBZw3ZT85Q" target="_blank" rel="noopener noreferrer">Artijoc aposta pels serveis de Som Energia, Som Connexió i Som Mobilitat.</a><time datetime="2026-06-08">2026-06-08</time></li><li><button type="button" data-video-id="BOoYs9qjcDI" data-video-title="Com conduir un elèctric - Onboarding"><img src="https://i.ytimg.com/vi/BOoYs9qjcDI/mqdefault.jpg" alt="Com conduir un elèctric - Onboarding" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/BOoYs9qjcDI" target="_blank" rel="noopener noreferrer">Com conduir un elèctric - Onboarding</a><time datetime="2026-03-19">2026-03-19</time></li><li><button type="button" data-video-id="h6HXIuK6A2c" data-video-title="Bon ús i convivència - Onboarding"><img src="https://i.ytimg.com/vi/h6HXIuK6A2c/mqdefault.jpg" alt="Bon ús i convivència - Onboarding" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/h6HXIuK6A2c" target="_blank" rel="noopener noreferrer">Bon ús i convivència - Onboarding</a><time datetime="2025-11-11">2025-11-11</time></li><li><button type="button" data-video-id="kUHZZfeuRM4" data-video-title="Finalitzar el viatge - Onboarding"><img src="https://i.ytimg.com/vi/kUHZZfeuRM4/mqdefault.jpg" alt="Finalitzar el viatge - Onboarding" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/kUHZZfeuRM4" target="_blank" rel="noopener noreferrer">Finalitzar el viatge - Onboarding</a><time datetime="2025-11-11">2025-11-11</time></li></ul>
+<section data-creator-live="sommobilitat@mastodon.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

@@ -1,25 +1,19 @@
 Title: funk
 Date: 2026-06-20
 Slug: funk
+Summary: funk on YouTube and Mastodon (@funk@social.funk.net).
+Topics: yes
 save_as: creator/funk/index.html
 url: creator/funk/
 status: hidden
-Summary: News, Politics & Society creator funk on YouTube and Mastodon.
+Category_Slug: news-society
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">News, Politics &amp; Society</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCOgPGtSnFR6GM-AkzCnxqMQ" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://social.funk.net/@funk" target="_blank" rel="noopener noreferrer">@funk@social.funk.net</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>247,000</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>3197</strong></p>
-<p class="creator-profile__bio">Wir machen Content 💜</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="funk@social.funk.net" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/edOTd_Oh5Sk" target="_blank" rel="noopener noreferrer">Die Amis laufen NICHT zum Stadion!</a><time datetime="2026-06-24">2026-06-24</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/Up4cW_NFolY" target="_blank" rel="noopener noreferrer">Leider falsch getippt</a><time datetime="2026-06-23">2026-06-23</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/PIDoyfXMiTE" target="_blank" rel="noopener noreferrer">Top 5 WM Songs ⚽🎶</a><time datetime="2026-06-15">2026-06-15</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/sHFcpG40s5I" target="_blank" rel="noopener noreferrer">Macht diese Boomerwörter wieder groß 🗣️</a><time datetime="2026-06-12">2026-06-12</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/NMXIK2vB6hE" target="_blank" rel="noopener noreferrer">Mindestlohn für SCHÜLER? 🎒💰</a><time datetime="2026-06-11">2026-06-11</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="funk@social.funk.net" data-mastodon-url="https://social.funk.net/@funk"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/news-society.md"><span data-i18n="cat.news-society">News, Politics &amp; Society</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="de">Wir machen Content 💜</p>
+<p><a href="https://social.funk.net/@funk" target="_blank" rel="noopener noreferrer">@funk@social.funk.net</a> · <a href="https://www.youtube.com/channel/UCOgPGtSnFR6GM-AkzCnxqMQ" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="247000">247,000</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="3197">3,197</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="funk@social.funk.net" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="XrBlWtN0TD0" data-video-title="😳 2027 wird mein Jahr ...(oder so)"><img src="https://i.ytimg.com/vi/XrBlWtN0TD0/mqdefault.jpg" alt="😳 2027 wird mein Jahr ...(oder so)" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/XrBlWtN0TD0" target="_blank" rel="noopener noreferrer">😳 2027 wird mein Jahr ...(oder so)</a><time datetime="2026-12-30">2026-12-30</time></li><li><button type="button" data-video-id="HpfQRHOy_kw" data-video-title="Ich kann das alles nicht mehr 🥴"><img src="https://i.ytimg.com/vi/HpfQRHOy_kw/mqdefault.jpg" alt="Ich kann das alles nicht mehr 🥴" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/HpfQRHOy_kw" target="_blank" rel="noopener noreferrer">Ich kann das alles nicht mehr 🥴</a><time datetime="2026-12-29">2026-12-29</time></li><li><button type="button" data-video-id="EoRocSuAkLY" data-video-title="Wie ist es gerade bei euch? 😮‍💨"><img src="https://i.ytimg.com/vi/EoRocSuAkLY/mqdefault.jpg" alt="Wie ist es gerade bei euch? 😮‍💨" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/EoRocSuAkLY" target="_blank" rel="noopener noreferrer">Wie ist es gerade bei euch? 😮‍💨</a><time datetime="2026-12-27">2026-12-27</time></li><li><button type="button" data-video-id="dsuL3HfRg2A" data-video-title="Wie viel Grad sind bei euch grad so? 🥶"><img src="https://i.ytimg.com/vi/dsuL3HfRg2A/mqdefault.jpg" alt="Wie viel Grad sind bei euch grad so? 🥶" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/dsuL3HfRg2A" target="_blank" rel="noopener noreferrer">Wie viel Grad sind bei euch grad so? 🥶</a><time datetime="2026-12-25">2026-12-25</time></li><li><button type="button" data-video-id="9V0rfR4C2oI" data-video-title="❌ Sollte geprüft werden, ob man die Partei AfD verbieten kann?"><img src="https://i.ytimg.com/vi/9V0rfR4C2oI/mqdefault.jpg" alt="❌ Sollte geprüft werden, ob man die Partei AfD verbieten kann?" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/9V0rfR4C2oI" target="_blank" rel="noopener noreferrer">❌ Sollte geprüft werden, ob man die Partei AfD verbieten kann?</a><time datetime="2026-12-22">2026-12-22</time></li></ul>
+<section data-creator-live="funk@social.funk.net"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

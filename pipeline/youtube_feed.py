@@ -50,11 +50,11 @@ _ATOM_NS = {
 _CHANNEL_ID_RE = re.compile(r"UC[0-9A-Za-z_-]{22}")
 
 
-_VIDEO_ID_RE = re.compile(r"[?&]v=([0-9A-Za-z_-]{11})")
+_VIDEO_ID_RE = re.compile(r"(?:[?&]v=|/(?:shorts|live|embed)/)([0-9A-Za-z_-]{11})(?![0-9A-Za-z_-])")
 
 
 def video_id_from_url(url: str) -> str | None:
-    """Extract the 11-char YouTube video id from a watch / youtu.be URL."""
+    """Extract the 11-char YouTube video id from a watch, Shorts, live, embed or youtu.be URL."""
     if not url:
         return None
     match = _VIDEO_ID_RE.search(url)
@@ -131,16 +131,16 @@ def channel_id_from_url(youtube_url: str) -> str | None:
     response = _get(youtube_url)
     if response is None:
         return None
-    # The channel page embeds the canonical id in several places; the
-    # "externalId":"UC..." / "channelId":"UC..." JSON blobs are the most stable.
-    for pattern in (r'"channelId":"(UC[0-9A-Za-z_-]{22})"', r'"externalId":"(UC[0-9A-Za-z_-]{22})"'):
+    # "externalId" and the canonical link name the page's own channel. A page
+    # also mentions other channels, so a bare "channelId" is the last resort.
+    for pattern in (
+        r'"externalId":"(UC[0-9A-Za-z_-]{22})"',
+        r'<link rel="canonical" href="https://www\.youtube\.com/channel/(UC[0-9A-Za-z_-]{22})"',
+        r'"channelId":"(UC[0-9A-Za-z_-]{22})"',
+    ):
         found = re.search(pattern, response.text)
         if found:
             return found.group(1)
-    # Fall back to the canonical <link rel="canonical"> URL.
-    canonical = re.search(r'<link rel="canonical" href="https://www\.youtube\.com/channel/(UC[0-9A-Za-z_-]{22})"', response.text)
-    if canonical:
-        return canonical.group(1)
     return None
 
 
@@ -169,13 +169,13 @@ def _parse_feed(xml_text: str, limit: int) -> list[Video]:
     return videos
 
 
-def recent_videos(youtube_url: str, limit: int = 5) -> list[Video]:
+def recent_videos(youtube_url: str, limit: int = 5, channel_id: str | None = None) -> list[Video]:
     """Return up to ``limit`` most recent videos for a creator's channel.
 
     Always returns a list; on any resolution or network failure it returns
     ``[]`` so the caller can simply omit the widget.
     """
-    channel_id = channel_id_from_url(youtube_url)
+    channel_id = channel_id or channel_id_from_url(youtube_url)
     if not channel_id:
         return []
     response = _get(FEED_URL.format(channel_id=channel_id))

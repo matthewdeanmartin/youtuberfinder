@@ -1,34 +1,9 @@
 Title: About
 Date: 2026-06-20
 Slug: about
-sortorder: 3
-Summary: About the YouTubers on Mastodon directory.
+Summary: Mastodon is spread over many servers, so it is hard to know whether your favorite YouTuber is there, and which account is real.
+I18n: nav.about
 
-## Why this exists
-
-Finding a YouTuber's post-Twitter home is surprisingly awkward. Mastodon is distributed across
-many servers, usernames are not globally obvious, and channel feed bots can look like creator-run
-accounts.
-
-**YouTubers on Mastodon** starts from Mastodon profiles and looks for direct links to YouTube
-channels. That provides auditable evidence connecting each profile to a channel.
-
-## Inclusion and labeling
-
-A profile qualifies when its Mastodon bio or profile fields contain a direct YouTube channel URL.
-That evidence does not prove that every account is personally operated by the creator, so the site
-also labels native accounts, RSS feeds, bots, and bridges separately.
-
-Topic categories are inferred from profile names, bios, and profile fields. Each classification
-stores its matched terms and confidence in the local discovery database so maintainers can review
-and override imperfect automated guesses.
-
-## Future scope
-
-Threads and Bluesky handles may be added later. For now, the goal is a useful, honest Mastodon
-directory with enough creators to browse and a clear distinction between conversation and feeds.
-
-## Technical setup
-
-The site is generated with Pelican. Discovery data and classification evidence live in a local,
-gitignored SQLite database; the publishable catalog lives in `data/youtubers.json`.
+<div>
+<h2 data-i18n="about.why">Why this exists</h2><p data-i18n="about.why_text">Mastodon is spread over many servers, so it is hard to know whether your favorite YouTuber is there, and which account is real.</p><h2 data-i18n="about.rule">Who is listed</h2><p data-i18n="about.rule_text">A creator is listed when a video channel is linked to their Mastodon account, either in the Mastodon profile itself or in Wikidata. This does not prove that the creator runs the account personally.</p><h2 data-i18n="about.language">Languages and topics</h2><p data-i18n="about.language_text">Creators in every language are welcome. Languages and topics are partly guessed from the profile text, so some are wrong.</p><h2 data-i18n="about.remove">Removal and corrections</h2><p data-i18n="about.remove_text">If you are listed and do not want to be, or something is wrong, send a private message to our Mastodon account. You can also open an issue on GitHub, but that is public. Removed accounts are not added again.</p><ul class="usa-list"><li><a class="usa-link" rel="me" href="https://mastodon.social/@youtuberfinder">@youtuberfinder@mastodon.social</a></li><li><a class="usa-link" href="https://github.com/matthewdeanmartin/youtuberfinder"><span data-i18n="about.source">Source code and issues on GitHub</span></a></li></ul>
+</div>

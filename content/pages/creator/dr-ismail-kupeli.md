@@ -1,25 +1,18 @@
 Title: Dr. Ismail Küpeli
 Date: 2026-06-20
 Slug: dr-ismail-kupeli
+Summary: Dr. Ismail Küpeli on YouTube and Mastodon (@ismail_kupeli@digitalcourage.social).
+Topics: yes
 save_as: creator/dr-ismail-kupeli/index.html
 url: creator/dr-ismail-kupeli/
 status: hidden
-Summary: Other creator Dr. Ismail Küpeli on YouTube and Mastodon.
+Category_Slug: news-society
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Other</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UC4rMv4-u2QYvlnN4IA7lpHQ" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://digitalcourage.social/@ismail_kupeli" target="_blank" rel="noopener noreferrer">@ismail_kupeli@digitalcourage.social</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>45</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>2684</strong></p>
-<p class="creator-profile__bio">Politikwissenschaftler | ismail.kuepeli@ruhr-uni-bochum.de | <a href="https://ismail-kuepeli.de" target="_blank" rel="noopener noreferrer">https://ismail-kuepeli.de</a></p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="ismail_kupeli@digitalcourage.social" hidden>Follow on Mastodon</button></p>
-</header>
-
-
-
-<section class="creator-live" data-creator-live data-mastodon-acct="ismail_kupeli@digitalcourage.social" data-mastodon-url="https://digitalcourage.social/@ismail_kupeli"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/news-society.md"><span data-i18n="cat.news-society">News, Politics &amp; Society</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="de">Politikwissenschaftler | ismail.kuepeli@ruhr-uni-bochum.de | <a href="https://ismail-kuepeli.de" target="_blank" rel="noopener noreferrer">https://ismail-kuepeli.de</a></p>
+<p><a href="https://digitalcourage.social/@ismail_kupeli" target="_blank" rel="noopener noreferrer">@ismail_kupeli@digitalcourage.social</a> · <a href="https://www.youtube.com/channel/UC4rMv4-u2QYvlnN4IA7lpHQ" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="45">45</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="2684">2,684</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="ismail_kupeli@digitalcourage.social" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<section data-creator-live="ismail_kupeli@digitalcourage.social"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

@@ -1,74 +1,70 @@
+{%- macro t(key) -%}<span data-i18n="{{ key }}">{{ STRINGS[key] | e }}</span>{%- endmacro -%}
+{%- set slug = page.slug if page is defined else "" -%}
 <!DOCTYPE html>
-<html lang="{{ DEFAULT_LANG }}">
+<html lang="en">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{% block title %}{{ SITENAME | e }}{% endblock %}</title>
-    <link rel="stylesheet" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/style.css" />
+    {% if page is defined %}
+    <meta name="description" content="{{ page.summary | striptags | e }}" />
+    <meta property="og:title" content="{{ page.title | striptags | e }}" />
+    <meta property="og:description" content="{{ page.summary | striptags | e }}" />
+    {% endif %}
+    <meta property="og:site_name" content="{{ SITENAME | e }}" />
+    <link rel="icon" type="image/svg+xml" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/favicon.svg" />
+    <link rel="stylesheet" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/uswds.css?v={{ BUILD_ID }}" />
+    <link rel="stylesheet" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/site.css?v={{ BUILD_ID }}" />
 </head>
 <body>
-    {% set current_slug = page.slug if page is defined else article.slug if article is defined else "" %}
-    <div class="site-shell">
-        <header class="site-header">
-            <div class="site-header__inner">
-                <div class="site-branding">
-                    <a class="site-title" href="{{ SITEURL }}/">{{ SITENAME | e }}</a>
-                    <p class="site-tagline">{{ SITESUBTITLE | default("Find YouTube creators and channel feeds on Mastodon.") | e }}</p>
-                </div>
-                <nav class="top-nav" aria-label="Primary">
-                    <a{% if page is defined and (page.slug == "home" or not page.url) %} class="active"{% endif %} href="{{ SITEURL }}/">Home</a>
-                    {% for cat in SIDEBAR_CATEGORIES if cat.slug in TOP_NAV_CATEGORIES %}
-                    <a{% if current_slug == cat.slug %} class="active"{% endif %} href="{{ SITEURL }}/{{ cat.slug }}/">{{ TOP_NAV_CATEGORIES[cat.slug] | e }}</a>
-                    {% endfor %}
-                    <a{% if page is defined and page.slug == "youtubers" %} class="active"{% endif %} href="{{ SITEURL }}/youtubers/">All YouTubers</a>
-                    <a{% if page is defined and page.slug == "collections" %} class="active"{% endif %} href="{{ SITEURL }}/collections/">Collections</a>
-                    <a{% if page is defined and page.slug == "bulk-follow" %} class="active"{% endif %} href="{{ SITEURL }}/bulk-follow/">Bulk Follow</a>
-                    <a{% if page is defined and page.slug == "mastodon-follow" %} class="active"{% endif %} href="{{ SITEURL }}/mastodon-follow/">Follow on Mastodon</a>
-                </nav>
-                <div id="header-auth" class="header-auth" aria-live="polite"></div>
-            </div>
-        </header>
-
-        <div class="site-content">
-            <aside class="site-sidebar" aria-label="Site">
-                <nav class="section-nav" aria-label="Section">
-                    <p class="section-nav__title">Topics</p>
-                    <ul>
-                        {% for cat in SIDEBAR_CATEGORIES %}
-                        <li{% if current_slug == cat.slug %} class="active"{% endif %}><a href="{{ SITEURL }}/{{ cat.slug }}/">{{ cat.label | e }}</a></li>
-                        {% endfor %}
-                    </ul>
-
-                    <p class="section-nav__title">Browse</p>
-                    <ul>
-                        <li{% if page is defined and page.slug == "youtubers" %} class="active"{% endif %}><a href="{{ SITEURL }}/youtubers/">All YouTubers</a></li>
-                        <li{% if page is defined and page.slug == "collections" %} class="active"{% endif %}><a href="{{ SITEURL }}/collections/">Mastodon Collections</a></li>
-                        <li{% if page is defined and page.slug == "bots" %} class="active"{% endif %}><a href="{{ SITEURL }}/bots/">Automated Feeds &amp; Bots</a></li>
-                        <li{% if page is defined and page.slug == "bulk-follow" %} class="active"{% endif %}><a href="{{ SITEURL }}/bulk-follow/">Bulk Follow Guide</a></li>
-                        <li{% if page is defined and page.slug == "mastodon-follow" %} class="active"{% endif %}><a href="{{ SITEURL }}/mastodon-follow/">Follow on Mastodon</a></li>
-                        <li{% if page is defined and page.slug == "about" %} class="active"{% endif %}><a href="{{ SITEURL }}/about/">About</a></li>
-                    </ul>
-                </nav>
-            </aside>
-            <main class="site-main">
-                {% block content %}{% endblock %}
-            </main>
+<a class="usa-skipnav" href="#content" data-i18n="site.skip">{{ STRINGS["site.skip"] }}</a>
+<div class="languages" data-languages role="group" aria-label="{{ STRINGS["site.language"] }}" data-i18n-aria-label="site.language" hidden>
+    <ul class="wrap">
+        {% for code, name in LANGUAGES %}
+        <li><button type="button" data-set-language="{{ code }}" lang="{{ code }}" aria-pressed="false">{{ name }}</button></li>
+        {% endfor %}
+    </ul>
+</div>
+<header>
+    <div class="wrap row masthead">
+        <div>
+            <a class="site-title" href="{{ SITEURL }}/"><img src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/favicon.svg" alt="" width="40" height="40" />{{ SITENAME | e }}</a>
+            <p data-i18n="site.tagline">{{ STRINGS["site.tagline"] }}</p>
         </div>
-
-        <footer class="site-footer">
-            <div class="site-footer__inner">
-                <p>&copy; {{ CURRENTYEAR }} {{ AUTHOR }}. Built with <a href="https://getpelican.com/">Pelican</a>. <a rel="me" href="https://mastodon.social/@youtuberfinder">Mastodon</a></p>
-                <p>Generated {{ GENERATED_DATE }}.</p>
-            </div>
-        </footer>
+        <div class="row account" id="account"></div>
     </div>
-    {# ?v=GENERATED_DATE busts the browser cache on every build, so a deploy
-       never serves a stale follow-core.js missing newly added API methods. #}
-    <script src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/js/lang-filter.js?v={{ GENERATED_DATE }}"></script>
-    <script src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/js/category-controls.js?v={{ GENERATED_DATE }}"></script>
-    <script src="{{ SITEURL }}/mastodon-follow/follow-core.js?v={{ GENERATED_DATE }}"></script>
-    <script src="{{ SITEURL }}/mastodon-follow/header-auth.js?v={{ GENERATED_DATE }}"></script>
-    <script src="{{ SITEURL }}/mastodon-follow/creator-profile.js?v={{ GENERATED_DATE }}"></script>
-    <script src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/js/follow-inline.js?v={{ GENERATED_DATE }}"></script>
+    <nav class="site-nav" aria-label="{{ STRINGS["site.nav"] }}" data-i18n-aria-label="site.nav">
+        <ul class="wrap">
+            {% for page_slug, path, key in NAVIGATION %}
+            <li><a href="{{ SITEURL }}/{{ path }}"{% if slug == page_slug %} aria-current="page"{% endif %}>{{ t(key) }}</a></li>
+            {% endfor %}
+        </ul>
+    </nav>
+</header>
+<main class="wrap{% if page is defined and page.topics is defined %} with-topics{% endif %}" id="content" tabindex="-1">
+    <div class="content">
+        {% block content %}{% endblock %}
+    </div>
+    {% if page is defined and page.topics is defined %}
+    <nav aria-labelledby="topics-title">
+        <h2 id="topics-title" data-i18n="nav.topics">{{ STRINGS["nav.topics"] }}</h2>
+        <ul class="usa-sidenav">
+            {% for topic in TOPICS %}
+            <li class="usa-sidenav__item"><a href="{{ SITEURL }}/{{ topic }}/"{% if topic == slug %} class="usa-current" aria-current="page"{% elif topic == page.category_slug %} class="usa-current"{% endif %}>{{ t("cat." ~ topic) }}</a></li>
+            {% endfor %}
+        </ul>
+    </nav>
+    {% endif %}
+</main>
+<footer>
+    <div class="wrap">
+        <p><a class="usa-link" rel="me" href="https://mastodon.social/@youtuberfinder">@youtuberfinder@mastodon.social</a> · <a class="usa-link" href="{{ SITEURL }}/about/">{{ t("nav.about") }}</a> · <a class="usa-link" href="https://github.com/matthewdeanmartin/youtuberfinder">GitHub</a></p>
+        <p><span data-i18n="site.updated" data-i18n-vars='{"date": "{{ GENERATED_DATE }}"}'>{{ STRINGS["site.updated"].format(date=GENERATED_DATE) }}</span> <span data-translation-note data-i18n="site.translation" hidden>{{ STRINGS["site.translation"] }}</span></p>
+    </div>
+</footer>
+{# BUILD_ID changes on every build, so a deploy never mixes old and new scripts. #}
+{% for script in ["i18n", "listing", "bulk-follow", "follow-core", "header-auth", "creator-profile", "follow-inline"] + (["follow-page"] if slug == "mastodon-follow" else []) %}
+<script src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/js/{{ script }}.js?v={{ BUILD_ID }}"></script>
+{% endfor %}
 </body>
 </html>

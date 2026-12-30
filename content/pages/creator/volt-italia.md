@@ -1,25 +1,19 @@
 Title: Volt Italia
 Date: 2026-06-20
 Slug: volt-italia
+Summary: Volt Italia on YouTube and Mastodon (@VoltItalia@vivaldi.net).
+Topics: yes
 save_as: creator/volt-italia/index.html
 url: creator/volt-italia/
 status: hidden
-Summary: News, Politics & Society creator Volt Italia on YouTube and Mastodon.
+Category_Slug: news-society
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">News, Politics &amp; Society</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCqyeY71x6DQhcmvynLlxDPg" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://social.vivaldi.net/@VoltItalia" target="_blank" rel="noopener noreferrer">@VoltItalia@social.vivaldi.net</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>1,260</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>311</strong></p>
-<p class="creator-profile__bio">Partito progressista paneuropeo 💜🇪🇺 | Parte di Volt Europa | Per destinarci il tuo 2x1000, scrivi Y59 | Per unirti a Volt e altri link utili 👉🏻 linktr.ee/VoltItalia</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="VoltItalia@social.vivaldi.net" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/ivGYp-naod0" target="_blank" rel="noopener noreferrer">Brexit: dieci anni di fallimento</a><time datetime="2026-06-24">2026-06-24</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/Xt31yBgvCnI" target="_blank" rel="noopener noreferrer">L’euro digitale avanza 💜🇪🇺</a><time datetime="2026-06-24">2026-06-24</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/LEAbtlGqzqk" target="_blank" rel="noopener noreferrer">Brexit: dieci anni di fallimento</a><time datetime="2026-06-24">2026-06-24</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/mPdpZCAGO0c" target="_blank" rel="noopener noreferrer">Destinazione: Europa Federale 💜🇪🇺</a><time datetime="2026-06-22">2026-06-22</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/rj7eImV37cI" target="_blank" rel="noopener noreferrer">Meloni, il ponte è crollato</a><time datetime="2026-06-21">2026-06-21</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="VoltItalia@social.vivaldi.net" data-mastodon-url="https://social.vivaldi.net/@VoltItalia"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/news-society.md"><span data-i18n="cat.news-society">News, Politics &amp; Society</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="it">Partito progressista paneuropeo 💜🇪🇺 | Parte di Volt Europa | Per destinarci il tuo 2x1000, scrivi Y59 | Per unirti a Volt e altri link utili 👉🏻 linktr.ee/VoltItalia</p>
+<p><a href="https://social.vivaldi.net/@VoltItalia" target="_blank" rel="noopener noreferrer">@VoltItalia@vivaldi.net</a> · <a href="https://www.youtube.com/channel/UCqyeY71x6DQhcmvynLlxDPg" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="1260">1,260</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="311">311</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="VoltItalia@vivaldi.net" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="OyAvQi_S3gs" data-video-title="300 euro per curare una sanità in crisi?"><img src="https://i.ytimg.com/vi/OyAvQi_S3gs/mqdefault.jpg" alt="300 euro per curare una sanità in crisi?" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/OyAvQi_S3gs" target="_blank" rel="noopener noreferrer">300 euro per curare una sanità in crisi?</a><time datetime="2026-12-30">2026-12-30</time></li><li><button type="button" data-video-id="JKns0FSoHeg" data-video-title="GPA: il pregiudizio che diventa legge"><img src="https://i.ytimg.com/vi/JKns0FSoHeg/mqdefault.jpg" alt="GPA: il pregiudizio che diventa legge" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/JKns0FSoHeg" target="_blank" rel="noopener noreferrer">GPA: il pregiudizio che diventa legge</a><time datetime="2026-12-29">2026-12-29</time></li><li><button type="button" data-video-id="Z-tPVXAMPS4" data-video-title="Il sessismo nelle parole"><img src="https://i.ytimg.com/vi/Z-tPVXAMPS4/mqdefault.jpg" alt="Il sessismo nelle parole" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/Z-tPVXAMPS4" target="_blank" rel="noopener noreferrer">Il sessismo nelle parole</a><time datetime="2026-12-28">2026-12-28</time></li><li><button type="button" data-video-id="Du98UJ2gekE" data-video-title="Natalità: le promesse di Meloni alla prova dei fatti"><img src="https://i.ytimg.com/vi/Du98UJ2gekE/mqdefault.jpg" alt="Natalità: le promesse di Meloni alla prova dei fatti" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/Du98UJ2gekE" target="_blank" rel="noopener noreferrer">Natalità: le promesse di Meloni alla prova dei fatti</a><time datetime="2026-12-27">2026-12-27</time></li><li><button type="button" data-video-id="6gwwq6PGHFs" data-video-title="Quarant’anni di bullismo e silenzi"><img src="https://i.ytimg.com/vi/6gwwq6PGHFs/mqdefault.jpg" alt="Quarant’anni di bullismo e silenzi" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/6gwwq6PGHFs" target="_blank" rel="noopener noreferrer">Quarant’anni di bullismo e silenzi</a><time datetime="2026-12-26">2026-12-26</time></li></ul>
+<section data-creator-live="VoltItalia@vivaldi.net"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

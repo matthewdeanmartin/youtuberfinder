@@ -1,25 +1,19 @@
 Title: Bruxelles Mobilité
 Date: 2026-06-20
 Slug: bruxelles-mobilite
+Summary: Bruxelles Mobilité on YouTube and Mastodon (@bruxellesmobilite@info.mobilite-mobiliteit.brussels).
+Topics: yes
 save_as: creator/bruxelles-mobilite/index.html
 url: creator/bruxelles-mobilite/
 status: hidden
-Summary: Other creator Bruxelles Mobilité on YouTube and Mastodon.
+Category_Slug: news-society
 
-<article class="creator-profile" data-lang="en">
-<header class="creator-profile__header">
-<p class="creator-profile__category">Other</p>
-<p class="creator-profile__links">
-<a href="https://www.youtube.com/channel/UCOqNCpOTojmSVmugEfjBT9A" target="_blank" rel="noopener noreferrer">YouTube channel</a>
- · <a href="https://info.mobilite-mobiliteit.brussels/@bruxellesmobilite" target="_blank" rel="noopener noreferrer">@bruxellesmobilite@info.mobilite-mobiliteit.brussels</a>
-</p>
-<p class="creator-stat">YouTube subscribers: <strong>1,590</strong></p>
-<p class="creator-stat">Mastodon followers: <strong>216</strong></p>
-<p class="creator-profile__bio">🚲🚶🚗🚇 Les actualités de Bruxelles Mobilité 🦣</p>
-<p class="creator-follow-line"><button type="button" class="creator-follow" data-mastodon-acct="bruxellesmobilite@info.mobilite-mobiliteit.brussels" hidden>Follow on Mastodon</button></p>
-</header>
-
-<section class="video-cards"><h2>Recent uploads (5)</h2><ul class="video-cards__grid"><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/r_UjmpIQzKY" target="_blank" rel="noopener noreferrer">🔍 Demystificatie: betonblokken</a><time datetime="2026-05-21">2026-05-21</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/-triTLJ3bQc" target="_blank" rel="noopener noreferrer">🔍 Démystification : les blocs de béton</a><time datetime="2026-05-21">2026-05-21</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/29-SGL0qVc4" target="_blank" rel="noopener noreferrer">🔍 Demystificatie: microprojecten</a><time datetime="2026-04-17">2026-04-17</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/4rI8hm6xn0Y" target="_blank" rel="noopener noreferrer">🔍 Démystification : les micro-projets</a><time datetime="2026-04-17">2026-04-17</time></li><li class="video-card video-card--link"><a href="https://www.youtube.com/shorts/q9ar5q7PLTo" target="_blank" rel="noopener noreferrer">🔍 Demystificatie: de renovatie van de metrostations</a><time datetime="2026-02-13">2026-02-13</time></li></ul></section>
-
-<section class="creator-live" data-creator-live data-mastodon-acct="bruxellesmobilite@info.mobilite-mobiliteit.brussels" data-mastodon-url="https://info.mobilite-mobiliteit.brussels/@bruxellesmobilite"><h2>Recent posts on Mastodon</h2><p class="creator-live__hint" data-creator-live-hint>Log in (top-right) to load this creator's recent Mastodon posts.</p><div class="creator-live__feed" data-creator-live-feed hidden></div></section>
-</article>
+<div>
+<p><a class="usa-link" href="{filename}/pages/news-society.md"><span data-i18n="cat.news-society">News, Politics &amp; Society</span></a> · <span data-i18n="type.native">Mastodon account</span></p>
+<p lang="fr">🚲🚶🚗🚇 Les actualités de Bruxelles Mobilité 🦣</p>
+<p><a href="https://info.mobilite-mobiliteit.brussels/@bruxellesmobilite" target="_blank" rel="noopener noreferrer">@bruxellesmobilite@info.mobilite-mobiliteit.brussels</a> · <a href="https://www.youtube.com/channel/UCOqNCpOTojmSVmugEfjBT9A" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.channel">Video channel</span></a></p>
+<dl class="stats"><div><dt data-i18n="creator.subscribers">YouTube subscribers</dt><dd><span data-number="1590">1,590</span></dd></div><div><dt data-i18n="creator.followers">Mastodon followers</dt><dd><span data-number="216">216</span></dd></div></dl>
+<p class="follow-line"><button type="button" class="usa-button" data-follow="bruxellesmobilite@info.mobilite-mobiliteit.brussels" data-i18n="follow.button" hidden>Follow on Mastodon</button></p>
+<h2 data-i18n="creator.uploads">Recent uploads</h2><ul class="videos"><li><button type="button" data-video-id="6PbpQEmB0ms" data-video-title="Ervaring Zichtbaarheid"><img src="https://i.ytimg.com/vi/6PbpQEmB0ms/mqdefault.jpg" alt="Ervaring Zichtbaarheid" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=6PbpQEmB0ms" target="_blank" rel="noopener noreferrer">Ervaring Zichtbaarheid</a><time datetime="2026-12-16">2026-12-16</time></li><li><button type="button" data-video-id="g8vBFlqsTl4" data-video-title="XP Visibilité"><img src="https://i.ytimg.com/vi/g8vBFlqsTl4/mqdefault.jpg" alt="XP Visibilité" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/watch?v=g8vBFlqsTl4" target="_blank" rel="noopener noreferrer">XP Visibilité</a><time datetime="2026-12-16">2026-12-16</time></li><li><button type="button" data-video-id="r_UjmpIQzKY" data-video-title="🔍 Demystificatie: betonblokken"><img src="https://i.ytimg.com/vi/r_UjmpIQzKY/mqdefault.jpg" alt="🔍 Demystificatie: betonblokken" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/r_UjmpIQzKY" target="_blank" rel="noopener noreferrer">🔍 Demystificatie: betonblokken</a><time datetime="2026-05-21">2026-05-21</time></li><li><button type="button" data-video-id="-triTLJ3bQc" data-video-title="🔍 Démystification : les blocs de béton"><img src="https://i.ytimg.com/vi/-triTLJ3bQc/mqdefault.jpg" alt="🔍 Démystification : les blocs de béton" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/-triTLJ3bQc" target="_blank" rel="noopener noreferrer">🔍 Démystification : les blocs de béton</a><time datetime="2026-05-21">2026-05-21</time></li><li><button type="button" data-video-id="29-SGL0qVc4" data-video-title="🔍 Demystificatie: microprojecten"><img src="https://i.ytimg.com/vi/29-SGL0qVc4/mqdefault.jpg" alt="🔍 Demystificatie: microprojecten" loading="lazy" width="320" height="180" /><span aria-hidden="true">&#9654;</span></button><a href="https://www.youtube.com/shorts/29-SGL0qVc4" target="_blank" rel="noopener noreferrer">🔍 Demystificatie: microprojecten</a><time datetime="2026-04-17">2026-04-17</time></li></ul>
+<section data-creator-live="bruxellesmobilite@info.mobilite-mobiliteit.brussels"><h2 data-i18n="creator.posts">Recent posts on Mastodon</h2><p data-hint data-i18n="creator.posts_login">Log in to load recent posts.</p><ul class="posts" data-feed hidden></ul></section>
+</div>

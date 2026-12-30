@@ -293,3 +293,6 @@ __marimo__/
 /data/*.sqlite-wal
 .idea
 /dossiers/
+# Built from npm packages by scripts/build_theme.mjs
+/themes/simple-pages/static/css/
+/themes/simple-pages/static/uswds/

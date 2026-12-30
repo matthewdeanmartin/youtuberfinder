@@ -3,17 +3,20 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "theme": "node scripts/build_theme.mjs",
     "quality:html": "html-validate \"output/**/*.html\"",
     "quality:browser": "node scripts/check_browser_support.mjs output",
     "quality:a11y": "node scripts/check_a11y.mjs output",
     "quality": "npm run quality:html && npm run quality:browser && npm run quality:a11y"
   },
   "devDependencies": {
+    "@uswds/uswds": "^3.14.0",
     "doiuse": "^6.0.6",
     "glob": "^11.1.0",
     "html-validate": "^9.7.2",
     "pa11y": "^9.1.1",
-    "postcss": "^8.5.35"
+    "postcss": "^8.5.35",
+    "sass": "^1.109.0"
   },
   "browserslist": [
     "> 0.5%",

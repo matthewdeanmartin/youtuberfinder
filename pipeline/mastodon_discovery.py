@@ -133,11 +133,16 @@ def canonical_peertube_url(url: str) -> str | None:
         return None
     path = _strip_path(parsed)
     segments = [s for s in path.split("/") if s]
-    # Accept either a known flagship instance or any host whose path matches
-    # PeerTube's channel/account permalink shape.
-    if host not in PEERTUBE_HOSTS and not _looks_like_peertube_path(segments):
-        return None
     if not _looks_like_peertube_path(segments):
+        return None
+    # Lemmy communities are also /c/<name>, so on an unknown host the short
+    # forms need a second sign: a "tube" or "video" host name, or a PeerTube tab.
+    if (
+        host not in PEERTUBE_HOSTS
+        and segments[0].lower() != "video-channels"
+        and not re.search(r"tube|video", host)
+        and not (len(segments) > 2 and segments[2].lower() in {"videos", "video-channels", "video-playlists"})
+    ):
         return None
     # Normalise to the channel/account permalink, dropping a trailing /videos.
     if segments[-1].lower() == "videos":

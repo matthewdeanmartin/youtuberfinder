@@ -10,7 +10,9 @@ profiles from automated channel feeds.
 ## Features
 
 - **Topic categories**: Browse technology, gaming, education, music, art, news, culture, and hobbies.
-- **Bulk Follow lists**: Copy-paste handle lists or download a CSV to upload directly to Mastodon.
+- **Every language**: Creators are listed whatever language they use, and can be filtered by it.
+- **Translated interface**: English, Spanish, French, German, Portuguese, Japanese, Chinese, Russian and Arabic.
+- **Follow tool and lists**: Follow, copy or download at most 50 accounts at a time.
 - **Mastodon Collections**: Nine topic Collections of up to 25 recently active creators.
 - **Honest account labels**: Native profiles are separated from RSS feeds, bots, and bridges.
 - **Comprehensive Quality Gates**: Built-in HTML validation, link checking, browser compatibility audit, and accessibility (WCAG2AA) verification.
@@ -21,7 +23,9 @@ This site is built with:
 - **[Pelican](https://getpelican.com/)**: Python static site generator.
 - **Mastodon-first discovery**: profile searches are collected into a local SQLite evidence store.
 - **Curated JSON directory**: `data/youtubers.json` contains only publishable creators.
-- **Vanilla CSS**: Premium dark/light themes without utility classes.
+- **[USWDS](https://designsystem.digital.gov/)**: the official npm package, compiled with Sass. Colors and
+  fonts are set in `themes/simple-pages/scss/_settings.scss`, and page layout in `site.scss`.
+- **Vanilla JavaScript** in `themes/simple-pages/static/js`, with no inline scripts.
 
 ## Development Tasks
 
@@ -47,6 +51,21 @@ just devserver
 # Run all quality checks (HTML, CSS compatibility, Links, a11y)
 just quality
 ```
+
+### Updating USWDS
+
+```bash
+npm update @uswds/uswds
+just build
+just quality
+```
+
+### Translations
+
+All interface text is in `themes/simple-pages/static/i18n/`, one file per language. `en.json` is the
+source for the generated HTML, and `i18n.js` swaps in the other languages in the browser. To add a
+language, add its file there and a line to `LANGUAGES` in `pelicanconf.py`. The translations were
+machine-made and need review by native speakers.
 
 ## Mastodon-first discovery pipeline
 
@@ -89,9 +108,8 @@ just seed-wikidata --max-items 200      # cap how many items to process
 ```
 
 The Wikidata YouTube channel is only used as fallback evidence — a channel link
-found in the profile itself always wins. Non-English and inactive accounts (e.g.
-the many German institutional accounts Wikidata surfaces) are pruned by the
-existing publish gates, so no manual filtering is required.
+found in the profile itself always wins. Accounts without a post in the last year
+are left out. Language is only a label: it never excludes anyone.
 
 Candidates are stored in `data/mastodon_candidates.sqlite`, including the raw Mastodon account,
 the query that found it, and the exact bio/profile-field evidence for each YouTube channel link.
@@ -101,7 +119,21 @@ packs; automated channel feeds remain discoverable in the directory but are clea
 
 Automatic categories are intentionally reviewable. Add durable human corrections to
 `data/category_overrides.json`, keyed by the full `user@server` Mastodon address; publishing marks
-those classifications as `curated`.
+those classifications as `curated`. An entry can also correct a wrongly guessed `language`.
+
+Publishing stops if more than a fifth of the current creators would disappear, which usually means the
+local database is incomplete. Run `just seed-mastodon` first, or pass `--allow-shrink`.
+
+## Removing someone
+
+```bash
+just forget user@server
+just build
+```
+
+This deletes the entry and adds a SHA-256 hash of the address to `data/removed_accounts.json`, so that
+publishing never adds the account again. The hash hides the name from casual readers only: anyone can
+hash a known address and compare. Earlier entries also remain in the git history.
 
 ## Mastodon Collections
 
